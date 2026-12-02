@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Rain at the bus stop</title>
+  <!-- Dialectio scene, CC0 -->
+  <defs>
+    <style>
+      .o{stroke:#2d2a3e;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+      .l{fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#9fb3c8"/>
+  <!-- clouds -->
+  <g fill="#6f7f93"><ellipse cx="160" cy="50" rx="140" ry="40"/><ellipse cx="420" cy="40" rx="160" ry="44"/><ellipse cx="680" cy="55" rx="150" ry="40"/></g>
+  <!-- houses far away -->
+  <g fill="#7f93a8"><rect x="0" y="150" width="120" height="200"/><rect x="130" y="190" width="90" height="160"/><rect x="560" y="170" width="110" height="180"/><rect x="680" y="140" width="120" height="210"/></g>
+  <!-- road and pavement -->
+  <rect y="350" width="800" height="150" fill="#5a6270"/>
+  <rect y="350" width="800" height="40" fill="#b8bcc4"/>
+  <path d="M0 450 h60 M120 450 h60 M240 450 h60 M360 450 h60 M480 450 h60 M600 450 h60 M720 450 h60" stroke="#f5f5f5" stroke-width="6"/>
+  <!-- bus stop shelter -->
+  <rect x="230" y="200" width="260" height="14" fill="#2f6fb3" class="o"/>
+  <rect x="240" y="214" width="8" height="160" fill="#2d2a3e"/>
+  <rect x="472" y="214" width="8" height="160" fill="#2d2a3e"/>
+  <rect x="250" y="220" width="220" height="110" fill="#d7ecff" opacity=".55"/>
+  <rect x="270" y="330" width="140" height="12" fill="#8b5a3c" class="o"/>
+  <circle cx="520" cy="190" r="22" fill="#ffd54a" class="o"/>
+  <text x="510" y="198" font-family="sans-serif" font-weight="bold" font-size="22" fill="#2d2a3e">A</text>
+  <rect x="517" y="212" width="6" height="160" fill="#2d2a3e"/>
+  <!-- mother and child under the shelter -->
+  <g transform="translate(320 378)">
+    <path d="M-10 0 L-8 -50 M10 0 L8 -50" class="o l" stroke-width="11"/>
+    <path d="M-10 0 L-8 -50 M10 0 L8 -50" class="l" stroke="#4b4b63" stroke-width="8"/>
+    <path d="M-26 -44 l6 -76 h40 l6 76z" fill="#e85d75" class="o"/>
+    <path d="M18 -110 L40 -70" class="o l" stroke-width="10"/>
+    <path d="M18 -110 L40 -70" class="l" stroke="#e85d75" stroke-width="7"/>
+    <circle cx="0" cy="-138" r="20" fill="#e0ac83" class="o"/>
+    <path d="M-22 -136 q0 -30 22 -30 q22 0 22 30 l2 30 q-8 -8 -6 -30 q-18 -10 -36 0 q2 22 -6 30z" fill="#2d2a3e"/>
+    <path d="M-7 -140 h1 M7 -140 h1" stroke="#2d2a3e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-6 -128 h12" stroke="#2d2a3e" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(372 378)">
+    <path d="M-6 0 V-28 M6 0 V-28" class="o l" stroke-width="9"/>
+    <path d="M-6 0 V-28 M6 0 V-28" class="l" stroke="#e8433a" stroke-width="6"/>
+    <rect x="-16" y="-68" width="32" height="44" rx="10" fill="#ffd54a" class="o"/>
+    <path d="M-14 -60 L-30 -80" class="o l" stroke-width="8"/>
+    <path d="M-14 -60 L-30 -80" class="l" stroke="#ffd54a" stroke-width="5"/>
+    <circle cx="0" cy="-84" r="15" fill="#e0ac83" class="o"/>
+    <path d="M-16 -86 q16 -26 32 0z" fill="#ffd54a" class="o"/>
+    <path d="M-5 -84 h1 M5 -84 h1" stroke="#2d2a3e" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <!-- man whose umbrella turned inside out -->
+  <g transform="translate(130 380)">
+    <path d="M-10 0 L-14 -48 M10 0 L18 -46" class="o l" stroke-width="11"/>
+    <path d="M-10 0 L-14 -48 M10 0 L18 -46" class="l" stroke="#3b3b4f" stroke-width="8"/>
+    <rect x="-22" y="-108" width="44" height="66" rx="12" fill="#8a6d4b" class="o"/>
+    <path d="M16 -98 L40 -150" class="o l" stroke-width="10"/>
+    <path d="M16 -98 L40 -150" class="l" stroke="#8a6d4b" stroke-width="7"/>
+    <path d="M-16 -96 L-40 -70" class="o l" stroke-width="10"/>
+    <path d="M-16 -96 L-40 -70" class="l" stroke="#8a6d4b" stroke-width="7"/>
+    <circle cx="0" cy="-128" r="19" fill="#f1c7a3" class="o"/>
+    <path d="M-19 -134 q19 -22 38 0z" fill="#9aa5b1" class="o"/>
+    <circle cx="-6" cy="-128" r="3" fill="#2d2a3e"/><circle cx="7" cy="-128" r="3" fill="#2d2a3e"/>
+    <ellipse cx="0" cy="-116" rx="5" ry="6" fill="#2d2a3e"/>
+    <!-- the umbrella blown upwards -->
+    <path d="M40 -150 V-185" stroke="#2d2a3e" stroke-width="4"/>
+    <path d="M0 -230 q40 40 40 45 q0 -5 40 -45 q-10 20 -40 20 q-30 0 -40 -20z" fill="#e94b3c" class="o"/>
+    <path d="M40 -185 L10 -224 M40 -185 L70 -224" class="l" stroke="#2d2a3e" stroke-width="2"/>
+  </g>
+  <!-- bus coming and splashing a puddle -->
+  <g transform="translate(560 270)">
+    <rect x="0" y="0" width="240" height="110" rx="16" fill="#f2c94c" class="o"/>
+    <rect x="16" y="14" width="44" height="40" fill="#bfe3ff" class="o"/>
+    <rect x="70" y="14" width="44" height="40" fill="#bfe3ff" class="o"/>
+    <rect x="124" y="14" width="44" height="40" fill="#bfe3ff" class="o"/>
+    <rect x="178" y="14" width="44" height="40" fill="#bfe3ff" class="o"/>
+    <circle cx="50" cy="110" r="20" fill="#2d2a3e"/><circle cx="190" cy="110" r="20" fill="#2d2a3e"/>
+    <circle cx="6" cy="86" r="7" fill="#fff" class="o"/>
+  </g>
+  <ellipse cx="560" cy="392" rx="60" ry="10" fill="#7fa6c9"/>
+  <path d="M540 382 q-20 -40 -40 -30 M555 380 q-10 -50 -30 -50 M570 382 q0 -40 -14 -44" class="l" stroke="#bfe3ff" stroke-width="5"/>
+  <!-- rain -->
+  <g stroke="#e6f2ff" stroke-width="2.5" stroke-linecap="round" opacity=".9">
+    <path d="M30 90 l-8 22 M90 130 l-8 22 M60 260 l-8 22 M200 110 l-8 22 M230 160 l-8 22 M320 90 l-8 22 M380 140 l-8 22 M440 100 l-8 22 M520 120 l-8 22 M600 100 l-8 22 M650 150 l-8 22 M720 110 l-8 22 M770 170 l-8 22 M180 260 l-8 22 M560 220 l-8 22 M700 230 l-8 22 M20 320 l-8 22 M110 220 l-8 22"/>
+  </g>
+</svg>
