@@ -1,0 +1,468 @@
+"""The "Where is this voice from?" game (docs/voice-game.md).
+
+A member records how they describe a scene (a picture) in their own words and says where they
+are from; players listen and mark on the map where they think the speaker is from. Points come
+in steps of distance, stretched for languages spoken over a wider area (`SCALE`). A player's
+first mark on a recording is final: the answer is only revealed by it.
+"""
+
+import time
+import uuid
+from collections import defaultdict, deque
+from typing import Annotated
+
+from fastapi import APIRouter, File, Form, HTTPException, Query, Request, UploadFile, status
+from pydantic import BaseModel, Field
+from sqlalchemy import func, select, text
+from sqlalchemy.orm import Session
+
+from app.api.accounts import current_user, require_member
+from app.api.contribute import AUDIO_TYPES, find_place
+from app.api.gold import voter_hash
+from app.api.lexicon import SessionDep
+from app.api.points import km_between, region_centers
+from app.config import MEDIA_DIR, MEDIA_URL_PREFIX
+from app.models import VOICE_LANGUAGES, Region, ScoreEvent, User, VoiceGuess, VoiceRecording
+from app.models.voice import GUESS
+from app.turnstile import require_human
+
+router = APIRouter(prefix="/api/voice", tags=["voice"])
+
+# The pictures to describe: frontend/public/scenes/<scene>.svg
+SCENES = ("football", "market", "kitchen", "rain")
+ROUND_SIZE = 5
+MIN_SECONDS, MAX_SECONDS = 5, 90
+MAX_VOICE_BYTES = 3_000_000  # 90 s of compressed speech is well under this
+VOICE_AUDIO_TYPES = {k: v for k, v in AUDIO_TYPES.items() if k != "audio/wav"}
+RECORDINGS_PER_HOUR = 5
+
+# Points for a mark within each distance (km, on the language's scale)
+STEPS = ((50, 100), (100, 75), (250, 50), (500, 25), (1000, 10))
+COUNTRY_BONUS = 10
+# Distances stretch with the area a language is spoken in (≈ √(area / Ukraine's area)), so a
+# guess in the US is not judged as strictly as one in Ukraine
+SCALE = {"ukr": 1.0, "pol": 1.0, "deu": 1.0, "fra": 1.5, "spa": 3.0, "eng": 3.5}
+
+LANGUAGE = f"^({'|'.join(VOICE_LANGUAGES)})$"
+
+_recent: dict[int, deque[float]] = defaultdict(deque)
+
+
+def points_for(distance_km: float, language: str, same_country: bool) -> int:
+    scaled = distance_km / SCALE.get(language, 1.0)
+    points = next((p for limit, p in STEPS if scaled <= limit), 0)
+    return points + (COUNTRY_BONUS if same_country else 0)
+
+
+def player_of(request: Request, session: Session, voter: str) -> tuple[str, User | None]:
+    """The member ("user:<id>"), else the guest's hashed browser id."""
+    user = current_user(request, session)
+    return (f"user:{user.id}", user) if user else (voter_hash(voter), None)
+
+
+def check_rate(user_id: int) -> None:
+    now = time.monotonic()
+    window = _recent[user_id]
+    while window and now - window[0] > 3600:
+        window.popleft()
+    if len(window) >= RECORDINGS_PER_HOUR:
+        raise HTTPException(status.HTTP_429_TOO_MANY_REQUESTS, "Too many recordings")
+    window.append(now)
+
+
+def audio_url(recording: VoiceRecording) -> str:
+    return f"{MEDIA_URL_PREFIX}/{recording.audio}"
+
+
+def delete_audio(recording: VoiceRecording) -> None:
+    (MEDIA_DIR / recording.audio).unlink(missing_ok=True)
+
+
+COUNTRY_AT = text("""
+    SELECT id FROM region
+    WHERE level = 'country' AND ST_Intersects(geom, ST_SetSRID(ST_Point(:lng, :lat), 4326))
+    LIMIT 1
+""")
+
+
+def country_of(region: Region) -> int:
+    return region.parent_id if region.level != "country" and region.parent_id else region.id
+
+
+def names_of(region: Region) -> dict[str, str]:
+    names = {**(region.names or {}), "en": region.name_en}
+    if region.name_uk:
+        names["uk"] = region.name_uk
+    return names
+
+
+# --- recording ---
+
+
+class Scenes(BaseModel):
+    scenes: list[str]
+
+
+@router.get("/scenes")
+def scenes() -> Scenes:
+    return Scenes(scenes=list(SCENES))
+
+
+class Created(BaseModel):
+    id: int
+
+
+@router.post("/recordings", status_code=status.HTTP_201_CREATED)
+async def record(
+    request: Request,
+    session: SessionDep,
+    language: Annotated[str, Form(pattern=LANGUAGE)],
+    scene: Annotated[str, Form(max_length=40)],
+    duration_s: Annotated[int, Form(ge=MIN_SECONDS, le=MAX_SECONDS)],
+    # Consent to keep and play the voice, and that the speaker is 16 or older
+    consent: Annotated[bool, Form()],
+    adult: Annotated[bool, Form()],
+    audio: Annotated[UploadFile, File()],
+    # Allows the recording in the open corpus (CC BY 4.0)
+    corpus: Annotated[bool, Form()] = False,
+    settlement_id: Annotated[int | None, Form()] = None,
+    region: Annotated[str, Form(max_length=10)] = "",
+    captcha: Annotated[str, Form(max_length=2048)] = "",
+) -> Created:
+    member = require_member(request, session)
+    if not (consent and adult):
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, "Consent is required")
+    if scene not in SCENES:
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, "Unknown scene")
+    settlement, where = find_place(session, settlement_id, region)
+    if where is None:
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, "Where are you from?")
+    check_rate(member.id)
+    require_human(request, captcha)
+
+    content_type = (audio.content_type or "").split(";")[0].strip()
+    extension = VOICE_AUDIO_TYPES.get(content_type)
+    if extension is None:
+        raise HTTPException(status.HTTP_415_UNSUPPORTED_MEDIA_TYPE, "Unsupported audio")
+    data = await audio.read(MAX_VOICE_BYTES + 1)
+    if len(data) > MAX_VOICE_BYTES:
+        raise HTTPException(status.HTTP_413_CONTENT_TOO_LARGE, "Recording is too long")
+
+    if settlement is not None:
+        lng, lat = session.execute(
+            select(func.ST_X(settlement.geom), func.ST_Y(settlement.geom))
+        ).one()
+    else:
+        _, _, _, lng, lat, _ = region_centers(session, {where.id})[where.id]
+
+    path = f"voice/{uuid.uuid4().hex}.{extension}"
+    (MEDIA_DIR / "voice").mkdir(parents=True, exist_ok=True)
+    (MEDIA_DIR / path).write_bytes(data)
+    recording = VoiceRecording(
+        user_id=member.id,
+        language=language,
+        scene=scene,
+        settlement=settlement,
+        region=where,
+        lng=lng,
+        lat=lat,
+        audio=path,
+        duration_s=duration_s,
+        corpus=corpus,
+    )
+    session.add(recording)
+    session.commit()
+    return Created(id=recording.id)
+
+
+@router.delete("/recordings/{recording_id}", status_code=status.HTTP_204_NO_CONTENT)
+def delete_recording(recording_id: int, request: Request, session: SessionDep) -> None:
+    member = require_member(request, session)
+    recording = session.get(VoiceRecording, recording_id)
+    if recording is None or recording.user_id != member.id:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
+    delete_audio(recording)
+    session.delete(recording)
+    session.commit()
+
+
+def delete_member_recordings(session: Session, user_id: int) -> None:
+    """The files of a member's recordings, before the account (and rows) go."""
+    for recording in session.scalars(
+        select(VoiceRecording).where(VoiceRecording.user_id == user_id)
+    ):
+        delete_audio(recording)
+
+
+# --- playing ---
+
+
+class Card(BaseModel):
+    """A recording as players see it before their mark: no place."""
+
+    id: int
+    language: str
+    scene: str
+    audio: str
+    duration_s: int
+
+
+class Round(BaseModel):
+    cards: list[Card]
+    # The map view to start from: [west, south, east, north] of the language's recordings
+    bounds: list[float] | None
+
+
+def card(recording: VoiceRecording) -> Card:
+    return Card(
+        id=recording.id,
+        language=recording.language,
+        scene=recording.scene,
+        audio=audio_url(recording),
+        duration_s=recording.duration_s,
+    )
+
+
+@router.get("/round")
+def play_round(
+    request: Request,
+    session: SessionDep,
+    language: Annotated[str, Query(pattern=LANGUAGE)],
+    voter: Annotated[str, Query(min_length=8, max_length=64)],
+) -> Round:
+    """Up to ROUND_SIZE recordings the player hasn't marked yet (nor recorded), less played
+    ones more often."""
+    player, user = player_of(request, session, voter)
+    guesses = (
+        select(func.count(VoiceGuess.id))
+        .where(VoiceGuess.recording_id == VoiceRecording.id)
+        .scalar_subquery()
+    )
+    marked = select(VoiceGuess.recording_id).where(VoiceGuess.player == player)
+    query = (
+        select(VoiceRecording)
+        .where(
+            VoiceRecording.language == language,
+            VoiceRecording.status == "visible",
+            VoiceRecording.id.not_in(marked),
+        )
+        .order_by(func.random() * (1 + guesses))
+        .limit(ROUND_SIZE)
+    )
+    if user is not None:
+        query = query.where(VoiceRecording.user_id != user.id)
+    recordings = session.scalars(query).all()
+    bounds = session.execute(
+        select(
+            func.min(VoiceRecording.lng),
+            func.min(VoiceRecording.lat),
+            func.max(VoiceRecording.lng),
+            func.max(VoiceRecording.lat),
+        ).where(VoiceRecording.language == language, VoiceRecording.status == "visible")
+    ).one()
+    return Round(
+        cards=[card(r) for r in recordings],
+        bounds=list(bounds) if bounds[0] is not None else None,
+    )
+
+
+class GuessIn(BaseModel):
+    recording_id: int
+    voter: str = Field(min_length=8, max_length=64)
+    lng: float = Field(ge=-180, le=180)
+    lat: float = Field(ge=-90, le=90)
+
+
+class Answer(BaseModel):
+    lng: float
+    lat: float
+    # The settlement's names, else the region's
+    place_names: dict[str, str]
+    region_names: dict[str, str]
+
+
+class Mark(BaseModel):
+    lng: float
+    lat: float
+    distance_km: float
+    points: int
+
+
+class GuessOut(BaseModel):
+    answer: Answer
+    mark: Mark
+    # The player had marked it before: this is their first mark, nothing new was counted
+    repeated: bool
+
+
+def answer_of(recording: VoiceRecording) -> Answer:
+    region_names = names_of(recording.region)
+    if recording.settlement is not None:
+        place = {**recording.settlement.names, "en": recording.settlement.name}
+        place.setdefault("uk", recording.settlement.name)
+    else:
+        place = region_names
+    return Answer(
+        lng=recording.lng, lat=recording.lat, place_names=place, region_names=region_names
+    )
+
+
+@router.post("/guesses")
+def guess(data: GuessIn, request: Request, session: SessionDep) -> GuessOut:
+    recording = session.get(VoiceRecording, data.recording_id)
+    if recording is None or recording.status != "visible":
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
+    player, user = player_of(request, session, data.voter)
+    if user is not None and recording.user_id == user.id:
+        raise HTTPException(status.HTTP_403_FORBIDDEN, "own_recording")
+
+    earlier = session.scalar(
+        select(VoiceGuess).where(
+            VoiceGuess.recording_id == recording.id, VoiceGuess.player == player
+        )
+    )
+    if earlier is not None:
+        mark = Mark(
+            lng=earlier.lng,
+            lat=earlier.lat,
+            distance_km=earlier.distance_km,
+            points=earlier.points,
+        )
+        return GuessOut(answer=answer_of(recording), mark=mark, repeated=True)
+
+    distance = km_between((data.lng, data.lat), (recording.lng, recording.lat))
+    country = session.scalar(COUNTRY_AT, {"lng": data.lng, "lat": data.lat})
+    points = points_for(distance, recording.language, country == country_of(recording.region))
+    session.add(
+        VoiceGuess(
+            recording_id=recording.id,
+            player=player,
+            lng=data.lng,
+            lat=data.lat,
+            distance_km=round(distance, 1),
+            points=points,
+        )
+    )
+    if user is not None and points > 0:
+        session.add(
+            ScoreEvent(
+                user_id=user.id,
+                kind=GUESS,
+                language=recording.language,
+                points=points,
+                ref_id=recording.id,
+            )
+        )
+    session.commit()
+    mark = Mark(lng=data.lng, lat=data.lat, distance_km=round(distance, 1), points=points)
+    return GuessOut(answer=answer_of(recording), mark=mark, repeated=False)
+
+
+class RecordingPage(BaseModel):
+    card: Card
+    guesses: int
+    # Shown to the speaker and to players who have marked it
+    answer: Answer | None
+    mark: Mark | None
+    mine: bool
+    # Average distance of the players' marks, once there are some
+    average_km: float | None
+
+
+@router.get("/recordings/{recording_id}")
+def recording_page(
+    recording_id: int,
+    request: Request,
+    session: SessionDep,
+    voter: Annotated[str, Query(min_length=8, max_length=64)],
+) -> RecordingPage:
+    recording = session.get(VoiceRecording, recording_id)
+    if recording is None:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
+    player, user = player_of(request, session, voter)
+    mine = user is not None and recording.user_id == user.id
+    if recording.status != "visible" and not mine:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
+    count, average = session.execute(
+        select(func.count(VoiceGuess.id), func.avg(VoiceGuess.distance_km)).where(
+            VoiceGuess.recording_id == recording.id
+        )
+    ).one()
+    own = session.scalar(
+        select(VoiceGuess).where(
+            VoiceGuess.recording_id == recording.id, VoiceGuess.player == player
+        )
+    )
+    mark = (
+        Mark(lng=own.lng, lat=own.lat, distance_km=own.distance_km, points=own.points)
+        if own
+        else None
+    )
+    return RecordingPage(
+        card=card(recording),
+        guesses=count,
+        answer=answer_of(recording) if (mine or own) else None,
+        mark=mark,
+        mine=mine,
+        average_km=round(average) if average is not None and (mine or own) else None,
+    )
+
+
+class MyRecording(BaseModel):
+    id: int
+    language: str
+    scene: str
+    audio: str
+    status: str
+    corpus: bool
+    guesses: int
+    created_at: str
+
+
+@router.get("/mine")
+def my_recordings(request: Request, session: SessionDep) -> list[MyRecording]:
+    member = require_member(request, session)
+    guesses = (
+        select(func.count(VoiceGuess.id))
+        .where(VoiceGuess.recording_id == VoiceRecording.id)
+        .scalar_subquery()
+    )
+    rows = session.execute(
+        select(VoiceRecording, guesses)
+        .where(VoiceRecording.user_id == member.id)
+        .order_by(VoiceRecording.created_at.desc())
+    ).all()
+    return [
+        MyRecording(
+            id=r.id,
+            language=r.language,
+            scene=r.scene,
+            audio=audio_url(r),
+            status=r.status,
+            corpus=r.corpus,
+            guesses=n,
+            created_at=r.created_at.isoformat(),
+        )
+        for r, n in rows
+    ]
+
+
+class MyScore(BaseModel):
+    total: int
+    by_language: dict[str, int]
+
+
+@router.get("/score")
+def my_score(request: Request, session: SessionDep) -> MyScore | None:
+    user = current_user(request, session)
+    if user is None:
+        return None
+    rows = session.execute(
+        select(ScoreEvent.language, func.sum(ScoreEvent.points))
+        .where(ScoreEvent.user_id == user.id)
+        .group_by(ScoreEvent.language)
+    ).all()
+    return MyScore(
+        total=sum(n for _, n in rows),
+        by_language={lang: n for lang, n in rows if lang},
+    )
