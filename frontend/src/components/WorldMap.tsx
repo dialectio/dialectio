@@ -26,10 +26,10 @@ const OTHER_FAMILY = "#9ca3af";
 
 // Basemap: OpenFreeMap vector tiles (free, no key, commercial use allowed); its tiles bring
 // the required OpenFreeMap / OpenMapTiles / OpenStreetMap attribution.
-const BASEMAP_STYLE = "https://tiles.openfreemap.org/styles/positron";
+export const BASEMAP_STYLE = "https://tiles.openfreemap.org/styles/positron";
 
 /** Show basemap place names in the interface language where OpenStreetMap has them. */
-function localizeBasemapLabels(m: MapLibreMap, locale: string) {
+export function localizeBasemapLabels(m: MapLibreMap, locale: string) {
   const name: ExpressionSpecification = ["coalesce", ["get", `name:${locale}`], ["get", "name"]];
   for (const layer of m.getStyle().layers) {
     if (layer.type === "symbol" && m.getLayoutProperty(layer.id, "text-field") !== undefined) {
@@ -39,7 +39,7 @@ function localizeBasemapLabels(m: MapLibreMap, locale: string) {
 }
 
 // Served from public/, see scripts/copy-maplibre-worker.mjs
-const WORKER_URL = "/maplibre/maplibre-gl-worker.mjs";
+export const WORKER_URL = "/maplibre/maplibre-gl-worker.mjs";
 
 // Vector tiles from /api/regions/tiles/{z}/{x}/{y}.mvt have two layers: countries and their
 // first-level regions (oblasts).

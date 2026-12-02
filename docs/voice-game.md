@@ -81,12 +81,12 @@
 
 ## Дані
 
-Нові таблиці (Alembic):
+Нові таблиці (Alembic, міграція `7e369d798b75`):
 
-- `scene` — `id`, `slug`, `image` (шлях до SVG у `frontend/public/scenes/`), `prompts` JSONB
-  (підказка 6 мовами), `active`.
+- Сцени — не таблиця, а список `SCENES` в `app/api/voice.py` (картинка
+  `frontend/public/scenes/<scene>.svg`, підпис у `Voice.scene.<scene>` повідомлень).
 - `voice_recording` — `id`, `user_id` (ON DELETE CASCADE: видалення акаунта видаляє записи й
-  файли), `language` (код базової мови), `scene_id`, `settlement_id`, `region_id`, координати
+  файли), `language` (код базової мови), `scene`, `settlement_id`, `region_id`, координати
   відповіді (lng, lat), `audio` (шлях у `data/media/voice/`), `duration_s`, `status`
   (`visible` / `hidden`), `hidden_by`, `corpus` (bool, CC BY), `created_at`.
 - `voice_guess` — `id`, `recording_id`, `user_id` або `voter` (хеш браузера гостя), `lng`, `lat`,
@@ -107,12 +107,15 @@
 - `GET /api/scenes?language=` — випадкова сцена для запису.
 - `POST /api/voice/recordings` — запис (учасник, Turnstile, згоди, місце, аудіо).
 - `DELETE /api/voice/recordings/{id}` — мовець видаляє свій запис (і файл).
-- `GET /api/voice/round?language=` → 5 раундів: токен, сцена, аудіо, межі карти (без відповіді).
-- `POST /api/voice/guess` — токен + позначка → відповідь, відстань, бали.
+- `GET /api/voice/round?language=&voter=` → до 5 записів: сцена, аудіо (без місця). Межі карти
+  не з записів (з кількох записів вони видали б відповідь), а фіксовані для мови (`LANGUAGE_BOUNDS`).
+- `POST /api/voice/guesses` — позначка → відповідь, відстань, бали. Токена немає: зараховується
+  лише перша позначка гравця на запис (`voice_guess` унікальний за записом і гравцем).
 - `GET /api/voice/recordings/{id}` — сторінка запису (місце лише після власної спроби або для
   мовця).
 - `POST /api/voice/recordings/{id}/report`.
-- `GET /api/scores/leaderboard?period=week|all&language=`, `GET /api/scores/me`.
+- `GET /api/voice/score` (бали учасника), `GET /api/voice/mine` (його записи);
+  лідерборд — етап 3.
 - Редактор: розділ «Записи голосу» — приховані скаргами записи: повернути / видалити.
 
 ## Сторінки (frontend)
@@ -144,7 +147,7 @@
 
 ## Етапи
 
-1. **Основа**: міграції (`scene`, `voice_recording`, `voice_guess`, `score_event`), 3–4 сцени,
+1. ✅ **Основа** (гілка `feature/voice-game`): міграції (`scene`, `voice_recording`, `voice_guess`, `score_event`), 3–4 сцени,
    запис, партія, бали за вгадування, сторінка запису. Тести API.
 2. **Спільнота**: обговорення записів, скарги й розділ у редакторі, видалення записів, профіль
    з балами й записами.

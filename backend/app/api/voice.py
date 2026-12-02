@@ -208,9 +208,8 @@ class Card(BaseModel):
 
 
 class Round(BaseModel):
+    # No map view from the recordings' places: with few recordings it would give them away
     cards: list[Card]
-    # The map view to start from: [west, south, east, north] of the language's recordings
-    bounds: list[float] | None
 
 
 def card(recording: VoiceRecording) -> Card:
@@ -252,18 +251,7 @@ def play_round(
     if user is not None:
         query = query.where(VoiceRecording.user_id != user.id)
     recordings = session.scalars(query).all()
-    bounds = session.execute(
-        select(
-            func.min(VoiceRecording.lng),
-            func.min(VoiceRecording.lat),
-            func.max(VoiceRecording.lng),
-            func.max(VoiceRecording.lat),
-        ).where(VoiceRecording.language == language, VoiceRecording.status == "visible")
-    ).one()
-    return Round(
-        cards=[card(r) for r in recordings],
-        bounds=list(bounds) if bounds[0] is not None else None,
-    )
+    return Round(cards=[card(r) for r in recordings])
 
 
 class GuessIn(BaseModel):
