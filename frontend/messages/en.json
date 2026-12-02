@@ -1,6 +1,7 @@
 {
   "Metadata": {
-    "description": "How words are written, pronounced and sound across languages and dialects"
+    "description": "An interactive map of dialects and languages: type a word to see how it is written, pronounced (IPA) and sounds — from Hutsul to Bavarian, from Texas to Scotland.",
+    "homeTitle": "Dialect map: how words are written and sound across languages | Dialectio"
   },
   "Header": {
     "language": "Interface language"
@@ -236,6 +237,7 @@
     "comments": "Comments in word discussions are public: everyone sees them with the name from your profile and the date. You can edit or delete your comment; deleting your account deletes all your comments. We keep reports of comments with a hash of the reporter's id (not their name), so one person cannot report twice."
   },
   "Home": {
+    "heading": "Map of dialects and languages",
     "intro": "Type a word in any language and see on the map how it is written, pronounced and sounds in the world's languages, their dialects and regional varieties. Or start with these examples:",
     "wordOfDay": "Word of the day",
     "inDialects": "Around the regions:",

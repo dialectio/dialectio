@@ -1,6 +1,7 @@
 {
   "Metadata": {
-    "description": "Wie Wörter in verschiedenen Sprachen und Dialekten geschrieben, ausgesprochen und gesprochen werden"
+    "description": "Interaktive Karte der Dialekte, Mundarten und Sprachen: Gib ein Wort ein und sieh, wie es geschrieben, ausgesprochen (IPA) und gesprochen wird — von Bairisch bis Huzulisch.",
+    "homeTitle": "Dialektkarte: wie Wörter in Sprachen und Mundarten klingen | Dialectio"
   },
   "Header": {
     "language": "Sprache der Oberfläche"
@@ -236,6 +237,7 @@
     "comments": "Kommentare in den Diskussionen zu Wörtern sind öffentlich: Alle sehen sie mit dem Namen aus deinem Profil und dem Datum. Du kannst deinen Kommentar bearbeiten oder löschen; mit dem Konto werden alle deine Kommentare gelöscht. Meldungen zu Kommentaren speichern wir mit einem Hash der Kennung der meldenden Person (nicht mit dem Namen), damit niemand doppelt meldet."
   },
   "Home": {
+    "heading": "Karte der Dialekte und Sprachen",
     "intro": "Gib ein Wort in einer beliebigen Sprache ein und sieh auf der Karte, wie es in den Sprachen der Welt, ihren Dialekten und regionalen Varianten geschrieben, ausgesprochen und gesprochen wird. Oder beginne mit diesen Beispielen:",
     "wordOfDay": "Wort des Tages",
     "inDialects": "In den Regionen:",

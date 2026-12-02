@@ -1,6 +1,7 @@
 {
   "Metadata": {
-    "description": "Jak się pisze, wymawia i brzmi słowa w różnych językach i dialektach"
+    "description": "Interaktywna mapa dialektów, gwar i języków: wpisz słowo i zobacz, jak się je pisze, wymawia (IPA) i jak brzmi — od gwary śląskiej po dialekt bawarski.",
+    "homeTitle": "Mapa dialektów i gwar: jak się pisze i brzmi słowo | Dialectio"
   },
   "Header": {
     "language": "Język interfejsu"
@@ -236,6 +237,7 @@
     "comments": "Komentarze w dyskusjach o słowach są publiczne: każdy widzi je z imieniem z Twojego profilu i datą. Możesz edytować lub usunąć swój komentarz; usunięcie konta usuwa wszystkie Twoje komentarze. Zgłoszenia komentarzy przechowujemy z hashem identyfikatora zgłaszającego (nie z imieniem), aby jedna osoba nie zgłaszała dwa razy."
   },
   "Home": {
+    "heading": "Mapa dialektów i języków",
     "intro": "Wpisz słowo w dowolnym języku i zobacz na mapie, jak się je pisze, wymawia i jak brzmi w językach świata, ich gwarach i odmianach regionalnych. Albo zacznij od tych przykładów:",
     "wordOfDay": "Słowo dnia",
     "inDialects": "W gwarach:",

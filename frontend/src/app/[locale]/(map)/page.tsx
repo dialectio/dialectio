@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { connection } from "next/server";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
@@ -12,6 +13,13 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 /** Days since the epoch (UTC): the word of the day changes at midnight UTC. */
 function dayNumber() {
   return Math.floor(Date.now() / DAY_MS);
+}
+
+/** The home page's title names what people search for ("dialect map"), not only the brand. */
+export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Metadata" });
+  return { title: t("homeTitle"), description: t("description") };
 }
 
 export default async function Home({ params }: PageProps<"/[locale]">) {

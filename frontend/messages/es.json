@@ -1,6 +1,7 @@
 {
   "Metadata": {
-    "description": "Cómo se escriben, se pronuncian y suenan las palabras en distintos idiomas y dialectos"
+    "description": "Mapa interactivo de dialectos y lenguas: escribe una palabra y mira cómo se escribe, se pronuncia (AFI) y suena — de España a México y Argentina.",
+    "homeTitle": "Mapa de dialectos: cómo se escriben y suenan las palabras | Dialectio"
   },
   "Header": {
     "language": "Idioma de la interfaz"
@@ -236,6 +237,7 @@
     "comments": "Los comentarios en los debates sobre palabras son públicos: todos los ven con el nombre de tu perfil y la fecha. Puedes editar o eliminar tu comentario; al eliminar la cuenta se eliminan todos tus comentarios. Guardamos las denuncias de comentarios con un hash del identificador de quien denuncia (no con su nombre), para que nadie denuncie dos veces."
   },
   "Home": {
+    "heading": "Mapa de dialectos y lenguas",
     "intro": "Escribe una palabra en cualquier idioma y mira en el mapa cómo se escribe, se pronuncia y suena en los idiomas del mundo, sus dialectos y variantes regionales. O empieza con estos ejemplos:",
     "wordOfDay": "Palabra del día",
     "inDialects": "Según la región:",

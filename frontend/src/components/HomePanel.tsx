@@ -54,7 +54,8 @@ export default function HomePanel({
 
   return (
     <aside className="space-y-6 p-4">
-      <p className="text-sm opacity-80">{t("intro")}</p>
+      <h1 className="text-xl font-semibold">{t("heading")}</h1>
+      <p className="-mt-4 text-sm opacity-80">{t("intro")}</p>
 
       {wordOfDay && (
         <section className="rounded-lg border border-violet-500/30 bg-violet-500/5 p-4">

@@ -1,6 +1,7 @@
 {
   "Metadata": {
-    "description": "Comment les mots s'écrivent, se prononcent et sonnent dans différentes langues et différents dialectes"
+    "description": "Carte interactive des dialectes et des langues : tapez un mot pour voir comment il s'écrit, se prononce (API) et sonne — de la France au Québec, de la Suisse à la Belgique.",
+    "homeTitle": "Carte des dialectes : comment s'écrivent et sonnent les mots | Dialectio"
   },
   "Header": {
     "language": "Langue de l'interface"
@@ -236,6 +237,7 @@
     "comments": "Les commentaires des discussions sur les mots sont publics : tout le monde les voit avec le nom de votre profil et la date. Vous pouvez modifier ou supprimer votre commentaire ; supprimer votre compte supprime tous vos commentaires. Nous conservons les signalements de commentaires avec un hachage de l'identifiant de la personne qui signale (pas son nom), pour qu'une même personne ne signale pas deux fois."
   },
   "Home": {
+    "heading": "Carte des dialectes et des langues",
     "intro": "Saisissez un mot dans n'importe quelle langue et voyez sur la carte comment il s'écrit, se prononce et sonne dans les langues du monde, leurs dialectes et leurs variantes régionales. Ou commencez par ces exemples :",
     "wordOfDay": "Mot du jour",
     "inDialects": "Selon les régions :",
