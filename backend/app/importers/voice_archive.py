@@ -1,5 +1,6 @@
-"""Archive recordings for "Where is this voice from?": passages of openly licensed Wikitongues
-videos on Wikimedia Commons (docs/voice-game.md, "Записи з архіву").
+"""Archive recordings for "Where is this voice from?": passages of openly licensed videos on
+Wikimedia Commons (Wikitongues, wiki expeditions, regional TV, dialect recordings;
+docs/voice-game.md, "Записи з архіву").
 
 `data/voice_archive.json` lists the passages: the Commons file, the language, where the speaker
 is from (a GeoNames settlement id, else a region code), the credit and license, and the start and
@@ -156,9 +157,8 @@ def load() -> None:
             keep.add(audio)
             (MEDIA_DIR / "voice").mkdir(parents=True, exist_ok=True)
             shutil.copyfile(clip, MEDIA_DIR / audio)
-            source = upsert_source(
-                session, f"Wikitongues: {item['file']}", page_url(item["file"]), item["license"]
-            )
+            name = f"Wikimedia Commons: {item['file']}"
+            source = upsert_source(session, name, page_url(item["file"]), item["license"])
             settlement, region, lng, lat = place_of(session, item)
             recording = session.scalar(select(VoiceRecording).where(VoiceRecording.audio == audio))
             if recording is None:

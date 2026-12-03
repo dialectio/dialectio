@@ -217,7 +217,7 @@
     "scenesTitle": "Pictures of the game",
     "scenes": "The pictures of \"Where is this voice from?\" are Dialectio's own illustrations, dedicated to the public domain (CC0 1.0): anyone may use them freely without credit.",
     "archiveTitle": "Recordings from an open archive",
-    "archive": "Some recordings in \"Where is this voice from?\" are passages of Wikitongues videos on Wikimedia Commons (CC0, CC BY or CC BY-SA; the license is shown under each recording). We cut a passage without the speaker's name or home town; the full video and its description open after your answer."
+    "archive": "Some recordings in \"Where is this voice from?\" are passages of openly licensed videos on Wikimedia Commons (Wikitongues videos, wiki expeditions, regional TV, dialect recordings; CC0, CC BY or CC BY-SA, the license is shown under each recording). We cut a passage without the speaker's name or home town; the full video and its description open after your answer."
   },
   "Privacy": {
     "title": "Privacy policy",
@@ -849,7 +849,7 @@
         "text": "10 marks within 100 km for recordings from one region."
       }
     },
-    "archiveCard": "A recording from an open archive: someone talks about themselves in their own language. Where are they from?",
+    "archiveCard": "A recording from an open archive: someone speaks the way people speak at home. Where are they from?",
     "credit": "Recording: {author}",
     "archiveSource": "The full recording with its description (Wikimedia Commons)"
   }

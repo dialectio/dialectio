@@ -130,5 +130,82 @@
     "start": 188.0,
     "end": 212.6,
     "note": "Lafayette, Louisiana (speaks English here). Passage: why he speaks French."
+  },
+  {
+    "clip": "ukr-opishnia-kasha",
+    "file": "Krupci 01.webm",
+    "language": "ukr",
+    "geonames": 698462,
+    "credit": "Yurii-mr",
+    "license": "CC BY-SA 4.0",
+    "start": 72.8,
+    "end": 127.6,
+    "note": "Narrator of the Opishnia ecomuseum (Zinkiv district, Poltava oblast). Passage: rolled porridge vs zatirka, eggs; before she names Dykanka and Poltava."
+  },
+  {
+    "clip": "ukr-kharkiv-wikipedia",
+    "file": "Interesting about Wikipedia by Kharkivian. 2. Principles of Wikipedia.webm",
+    "language": "ukr",
+    "geonames": 706483,
+    "credit": "Сергій Петров (Kharkivian)",
+    "license": "CC BY-SA 4.0",
+    "start": 74.3,
+    "end": 128.3,
+    "note": "Kharkiv. Passage: why Wikipedia has no ads (after he says his name)."
+  },
+  {
+    "clip": "ukr-khmelnytskyi-poshta",
+    "file": "Село і люди - Пошта.ogv",
+    "language": "ukr",
+    "geonames": 706369,
+    "credit": "Поділля-центр",
+    "license": "CC BY 3.0",
+    "start": 16.3,
+    "end": 52.3,
+    "note": "Khmelnytskyi regional TV presenter. Passage: reforms of vocational schools and the post, before the city is named."
+  },
+  {
+    "clip": "ukr-sumy-hrytsenko",
+    "file": "Інтерв'ю з вікіпедистом Андрієм Гриценко.webm",
+    "language": "ukr",
+    "region": "UA-59",
+    "credit": "Alex Blokha",
+    "license": "CC BY-SA 4.0",
+    "start": 24.0,
+    "end": 61.0,
+    "note": "Andrii Hrytsenko, teacher working in Sumy oblast (town not given). Passage: an article a day, before he names the oblast."
+  },
+  {
+    "clip": "deu-brigitte-wasserliesch",
+    "file": "Ees Mu-sell Moselfränkisch Dialekt from Wasserliesch (Mosel).ogv",
+    "language": "deu",
+    "geonames": 2813728,
+    "credit": "Helge Klaus Rieder, Brigitte Thelen",
+    "license": "CC BY-SA 3.0",
+    "start": 119.7,
+    "end": 173.4,
+    "note": "Moselle Franconian of Wasserliesch. Passage: the 1938 swimming accident; no Mosel or village name."
+  },
+  {
+    "clip": "deu-horst-kastellaun",
+    "file": "Hohl-opa.ogv",
+    "language": "deu",
+    "geonames": 2892485,
+    "credit": "Horst Hohl, Helge Klaus Rieder",
+    "license": "CC BY-SA 3.0",
+    "start": 1.5,
+    "end": 56.5,
+    "note": "Hunsrück (Moselle Franconian), Kastellaun. His poem 'Opa'."
+  },
+  {
+    "clip": "deu-carlo-manderscheid",
+    "file": "Manderscheid-padilla.ogv",
+    "language": "deu",
+    "geonames": 2873970,
+    "credit": "Helge Klaus Rieder, Carlo Padilla",
+    "license": "CC BY-SA 3.0",
+    "start": 77.6,
+    "end": 116.4,
+    "note": "Manderscheid, Eifel. Passage: a wedding custom, after he names the town."
   }
 ]
