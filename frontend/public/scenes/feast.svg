@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>A family celebration at the table: a birthday cake and a toast</title>
+  <!-- Dialectio scene, CC0 -->
+  <defs>
+    <style>
+      .o{stroke:#2d2a3e;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+      .l{fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#f6e6f0"/>
+  <!-- garland and balloons -->
+  <path d="M0 30 q100 50 200 0 q100 50 200 0 q100 50 200 0 q100 50 200 0" class="l" stroke="#2d2a3e" stroke-width="2"/>
+  <g class="o" stroke-width="2"><path d="M40 40 l20 40 l20 -32z" fill="#ffd54a"/><path d="M120 50 l20 40 l18 -40z" fill="#5ec27a"/><path d="M240 40 l20 40 l20 -32z" fill="#e85d75"/><path d="M320 50 l20 40 l18 -40z" fill="#4a90c2"/><path d="M440 40 l20 40 l20 -32z" fill="#ffd54a"/><path d="M520 50 l20 40 l18 -40z" fill="#e85d75"/><path d="M640 40 l20 40 l20 -32z" fill="#5ec27a"/><path d="M720 50 l20 40 l18 -40z" fill="#4a90c2"/></g>
+  <path d="M720 210 q-10 30 4 60 M760 200 q10 40 -10 70" class="l" stroke="#2d2a3e" stroke-width="2"/>
+  <ellipse cx="720" cy="170" rx="30" ry="38" fill="#e8433a" class="o"/>
+  <ellipse cx="764" cy="160" rx="28" ry="36" fill="#ffd54a" class="o"/>
+  <!-- people behind the table -->
+  <!-- grandfather raising a glass -->
+  <g transform="translate(160 330)">
+    <path d="M-40 0 q0 -90 40 -90 q40 0 40 90z" fill="#4b4b63" class="o"/>
+    <path d="M24 -70 L50 -130" class="o l" stroke-width="12"/>
+    <path d="M24 -70 L50 -130" class="l" stroke="#4b4b63" stroke-width="9"/>
+    <path d="M42 -160 h20 l-4 26 h-12z" fill="#fff6e0" class="o" stroke-width="2"/>
+    <path d="M44 -152 h16" stroke="#e8433a" stroke-width="6"/>
+    <circle cx="0" cy="-116" r="26" fill="#f1c7a3" class="o"/>
+    <path d="M-26 -120 q-2 -16 10 -24 M26 -120 q2 -16 -10 -24" class="l" stroke="#e9e9ef" stroke-width="8"/>
+    <path d="M-14 -102 q14 -8 28 0" class="l" stroke="#e9e9ef" stroke-width="7"/>
+    <path d="M-10 -96 q10 8 20 0" class="l" stroke="#2d2a3e" stroke-width="3"/>
+    <circle cx="-9" cy="-118" r="3" fill="#2d2a3e"/><circle cx="9" cy="-118" r="3" fill="#2d2a3e"/>
+  </g>
+  <!-- mother bringing the cake -->
+  <g transform="translate(400 330)">
+    <path d="M-34 0 q0 -90 34 -90 q34 0 34 90z" fill="#e85d75" class="o"/>
+    <circle cx="0" cy="-114" r="24" fill="#f1c7a3" class="o"/>
+    <path d="M-24 -110 q-6 -40 24 -40 q30 0 24 40 q-4 -18 -24 -22 q-20 4 -24 22z" fill="#3b2a20" class="o"/>
+    <circle cx="0" cy="-152" r="10" fill="#3b2a20" class="o"/>
+    <circle cx="-8" cy="-114" r="3" fill="#2d2a3e"/><circle cx="8" cy="-114" r="3" fill="#2d2a3e"/>
+    <path d="M-8 -102 q8 6 16 0" class="l" stroke="#2d2a3e" stroke-width="2.5"/>
+    <path d="M-26 -70 L-50 -34 M26 -70 L50 -34" class="o l" stroke-width="10"/>
+    <path d="M-26 -70 L-50 -34 M26 -70 L50 -34" class="l" stroke="#f1c7a3" stroke-width="7"/>
+  </g>
+  <!-- a boy blowing out candles -->
+  <g transform="translate(600 330)">
+    <path d="M-30 0 q0 -70 30 -70 q30 0 30 70z" fill="#5ec27a" class="o"/>
+    <circle cx="0" cy="-92" r="22" fill="#f1c7a3" class="o"/>
+    <path d="M-22 -96 q22 -30 44 0 q-10 -8 -22 -8 q-12 0 -22 8z" fill="#e0a050" class="o"/>
+    <path d="M-16 -114 l16 -40 l16 40z" fill="#4a90c2" class="o"/>
+    <circle cx="0" cy="-156" r="5" fill="#ffd54a" class="o" stroke-width="2"/>
+    <circle cx="-8" cy="-94" r="2.5" fill="#2d2a3e"/><circle cx="8" cy="-94" r="2.5" fill="#2d2a3e"/>
+    <circle cx="-14" cy="-84" r="6" fill="#f2a6a0"/><circle cx="14" cy="-84" r="6" fill="#f2a6a0"/>
+    <circle cx="-2" cy="-80" r="4" fill="#2d2a3e"/>
+    <path d="M-22 -80 q-14 4 -24 0 M-22 -74 q-14 6 -26 6" class="l" stroke="#a5a5b8" stroke-width="3"/>
+  </g>
+  <!-- the table -->
+  <rect x="40" y="320" width="720" height="40" fill="#fff" class="o"/>
+  <path d="M40 360 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0 q30 20 60 0" fill="#fff" class="o"/>
+  <rect x="0" y="380" width="800" height="120" fill="#c98a5b"/>
+  <path d="M0 380 h800" stroke="#2d2a3e" stroke-width="3"/>
+  <!-- the cake with candles -->
+  <g transform="translate(470 320)">
+    <rect x="-60" y="-50" width="120" height="50" rx="6" fill="#f2a6a0" class="o"/>
+    <path d="M-60 -36 q15 14 30 0 q15 14 30 0 q15 14 30 0 q15 14 30 0" fill="#fff" class="o" stroke-width="2"/>
+    <path d="M-36 -50 v-26 M-12 -50 v-26 M12 -50 v-26 M36 -50 v-26" stroke="#4a90c2" stroke-width="6"/>
+    <path d="M-36 -80 q-6 -10 0 -18 q6 8 0 18z M-12 -80 q-6 -10 0 -18 q6 8 0 18z" fill="#ffd54a" class="o" stroke-width="2"/>
+    <path d="M12 -80 q-4 -8 -10 -14 M36 -80 q-4 -8 -10 -14" class="l" stroke="#a5a5b8" stroke-width="3"/>
+  </g>
+  <!-- dishes: salad, varenyky-like dumplings, a bottle, glasses -->
+  <ellipse cx="270" cy="314" rx="50" ry="12" fill="#e9e9ef" class="o"/>
+  <g class="o" stroke-width="2"><path d="M234 312 q8 -18 16 0z" fill="#fff6e0"/><path d="M254 312 q8 -18 16 0z" fill="#fff6e0"/><path d="M274 312 q8 -18 16 0z" fill="#fff6e0"/><path d="M262 300 q8 -18 16 0z" fill="#fff6e0"/></g>
+  <path d="M90 314 a36 22 0 0 0 72 0z" fill="#fff" class="o"/>
+  <g class="o" stroke-width="2"><circle cx="110" cy="306" r="7" fill="#e8433a"/><circle cx="128" cy="302" r="7" fill="#5ec27a"/><circle cx="144" cy="308" r="7" fill="#ffd54a"/></g>
+  <rect x="336" y="260" width="22" height="58" rx="8" fill="#7d5ba6" class="o"/>
+  <rect x="341" y="244" width="12" height="18" fill="#7d5ba6" class="o"/>
+  <path d="M640 290 h20 l-4 28 h-12z M690 290 h20 l-4 28 h-12z" fill="#fff6e0" class="o" stroke-width="2"/>
+  <!-- spilled juice and a cat under the table -->
+  <path d="M660 318 l-12 8 q-20 0 -30 16 q30 8 60 -6z" fill="#f28c28" class="o" stroke-width="2"/>
+  <g transform="translate(220 470)">
+    <path d="M-34 0 q0 -36 34 -36 q34 0 34 36z" fill="#f2a65a" class="o"/>
+    <circle cx="34" cy="-36" r="15" fill="#f2a65a" class="o"/>
+    <path d="M24 -46 l-2 -14 10 8 M44 -46 l2 -14 -10 8" fill="#f2a65a" class="o"/>
+    <circle cx="30" cy="-38" r="2.5" fill="#2d2a3e"/><circle cx="40" cy="-38" r="2.5" fill="#2d2a3e"/>
+    <path d="M-34 -4 q-24 -4 -20 -30" class="o l" stroke-width="5"/>
+    <path d="M54 -30 l20 -4 l-4 10" fill="#e9e9ef" class="o" stroke-width="2"/>
+  </g>
+</svg>

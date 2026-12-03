@@ -213,12 +213,14 @@
     "tts": "Donde no hay una grabación real, la pronunciación se sintetiza con Piper, solo con voces cuya licencia lo permite. Estas grabaciones llevan la marca TTS.",
     "ownTitle": "Datos propios de Dialectio",
     "own": "Las palabras añadidas por los editores, los borradores y las traducciones automáticas de Dialectio están protegidos por derechos de autor (todos los derechos reservados). Las aportaciones de los visitantes se publican con su permiso.",
-    "descriptions": "Descripciones"
+    "descriptions": "Descripciones",
+    "scenesTitle": "Dibujos del juego",
+    "scenes": "Los dibujos de «¿De dónde es esta voz?» son ilustraciones propias de Dialectio, cedidas al dominio público (CC0 1.0): cualquiera puede usarlas libremente sin citar al autor."
   },
   "Privacy": {
     "title": "Política de privacidad",
     "metaDescription": "Qué datos recoge Dialectio y cómo los utiliza.",
-    "updated": "Actualizado: 15 de noviembre de 2026",
+    "updated": "Actualizado: 3 de diciembre de 2026",
     "intro": "Puedes usar Dialectio sin cuenta. No usamos cookies de seguimiento ni compartimos datos con redes publicitarias.",
     "contribTitle": "Cuando añades una palabra",
     "contrib": "Guardamos lo que escribes en el formulario: la palabra, el idioma o dialecto, el lugar y una grabación de voz (opcional), y que la envió tu cuenta. Tras la revisión, el nombre de tu cuenta y el lugar pueden mostrarse junto a la palabra. Al enviar una aportación, permites que Dialectio la publique.",
@@ -239,7 +241,9 @@
     "accountTitle": "Si te registras",
     "account": "Guardamos tu correo, tu nombre y un hash de tu contraseña (la contraseña no se guarda ni se puede recuperar del hash). Si entras con Google, Google solo nos facilita tu dirección de correo (verificada) y tu nombre; en ese caso no hace falta contraseña. Al entrar, el navegador recibe una cookie de sesión, que solo sirve para mantenerte dentro. Tus votos y respuestas a las tarjetas de control quedan ligados a la cuenta. Puedes borrar la cuenta en tu perfil: correo, nombre y sesiones desaparecen enseguida; los votos se quedan anónimos. Los idiomas y variedades de tu perfil y los resultados de tus pruebas de hablante se guardan con la cuenta y se borran con ella; las palabras que añadiste siguen en el sitio, ya sin tu nombre. Los correos (confirmación de la dirección, contraseña nueva, enlaces para entrar) se envían a través de Brevo (Sendinblue SAS, Francia): solo recibe tu dirección y el propio correo. Si solicitas ser experto, guardamos el texto de la solicitud; lo que un experto hace con las palabras queda en el registro de cambios con su nombre.",
     "commentsTitle": "Debates sobre palabras",
-    "comments": "Los comentarios en los debates sobre palabras son públicos: todos los ven con el nombre de tu perfil y la fecha. Puedes editar o eliminar tu comentario; al eliminar la cuenta se eliminan todos tus comentarios. Guardamos las denuncias de comentarios con un hash del identificador de quien denuncia (no con su nombre), para que nadie denuncie dos veces."
+    "comments": "Los comentarios en los debates sobre palabras son públicos: todos los ven con el nombre de tu perfil y la fecha. Puedes editar o eliminar tu comentario; al eliminar la cuenta se eliminan todos tus comentarios. Guardamos las denuncias de comentarios con un hash del identificador de quien denuncia (no con su nombre), para que nadie denuncie dos veces.",
+    "voiceTitle": "Grabaciones de voz en «¿De dónde es esta voz?»",
+    "voice": "Si grabas tu voz, guardamos el audio, el idioma, el dibujo y el lugar que indicaste (una localidad o solo la región o el país; «Estoy aquí ahora» redondea el lugar, como con las palabras). Los jugadores oyen la grabación sin tu nombre y ven el lugar solo después de su propia marca; tu nombre solo aparece si escribes tú en el debate de la grabación. Las marcas de los jugadores se guardan con el número de miembro o un hash del identificador del navegador del invitado. La grabación se guarda hasta que la eliminas (en tu perfil) o eliminas tu cuenta: entonces se borran también el archivo de audio, las marcas y el debate. Una grabación entra en el corpus abierto de habla viva (CC BY 4.0) solo con tu consentimiento aparte, sin tu nombre ni tu cuenta: audio, idioma, región y dibujo. Tras eliminarla, no la incluimos en las siguientes versiones del corpus, pero no podemos retirar las copias descargadas antes. Los puntos y logros de los miembros aparecen en la clasificación con su nombre de perfil; puedes ocultarte en tu perfil."
   },
   "Home": {
     "heading": "Mapa de dialectos y lenguas",
@@ -251,7 +255,9 @@
     "dialectsHint": "Una misma cosa, palabras distintas en España y América Latina.",
     "gameTitle": "Juego: Revisa palabras",
     "gameText": "¿Se dice así o no? Un clic por palabra ayuda al mapa.",
-    "gamePlay": "Jugar"
+    "gamePlay": "Jugar",
+    "voiceTitle": "Juego «¿De dónde es esta voz?»",
+    "voiceText": "Escucha cómo alguien describe un dibujo y adivina en el mapa de dónde es."
   },
   "Dialects": {
     "title": "Dialectos y lenguas regionales",
@@ -375,7 +381,7 @@
   "Terms": {
     "title": "Condiciones de uso",
     "metaDescription": "Normas de uso de Dialectio: datos, aportaciones, responsabilidad.",
-    "updated": "Actualizado: 15 de noviembre de 2026",
+    "updated": "Actualizado: 3 de diciembre de 2026",
     "serviceTitle": "Qué es Dialectio",
     "service": "Dialectio es un sitio de divulgación que muestra en un mapa cómo suenan las palabras en distintos idiomas y dialectos. Algunas palabras se recogieron automáticamente o son borradores sin verificar (marca «≈»), por lo que los datos pueden contener errores. El sitio no sustituye a un diccionario ni a una obra de referencia científica.",
     "contentTitle": "Uso de los contenidos",
@@ -390,7 +396,9 @@
     "changes": "Podemos actualizar estas condiciones; la fecha de la última actualización figura al principio de la página.",
     "contact": "Preguntas y reclamaciones: <link>dialectio.team@gmail.com</link>.",
     "discussionsTitle": "Debates",
-    "discussions": "Los miembros registrados pueden escribir en los debates, en cualquier idioma. Un comentario aparece al momento y su autor es responsable de él. Cualquiera puede denunciar un comentario; tras tres denuncias de distintos miembros se oculta hasta que decida un editor. Los editores y los expertos de la variedad pueden ocultar o eliminar un comentario que incumpla las normas de conducta o la ley."
+    "discussions": "Los miembros registrados pueden escribir en los debates, en cualquier idioma. Un comentario aparece al momento y su autor es responsable de él. Cualquiera puede denunciar un comentario; tras tres denuncias de distintos miembros se oculta hasta que decida un editor. Los editores y los expertos de la variedad pueden ocultar o eliminar un comentario que incumpla las normas de conducta o la ley.",
+    "voiceTitle": "Grabaciones de voz",
+    "voice": "Graba solo tu propia voz y solo si tienes 16 años o más. No digas nombres, direcciones ni teléfonos, y no grabes voces ajenas, música ni palabrotas. Sin el consentimiento para el corpus, la grabación se usa solo en el juego de este sitio y puedes eliminarla cuando quieras. La grabación entra en el juego al instante; tras tres denuncias de miembros se oculta hasta que decida un editor, y los editores pueden ocultar o eliminar grabaciones que incumplan estas normas. Solo los miembros ganan puntos; si se inflan (varias cuentas, pistas), podemos anularlos y limitar el acceso."
   },
   "Imprint": {
     "title": "Aviso legal",
@@ -756,7 +764,13 @@
       "football": "Niños jugando al fútbol en el patio",
       "market": "Un mercado: la vendedora, compradores, un gato bajo el puesto",
       "kitchen": "La abuela hornea en la cocina y el nieto coge una empanada",
-      "rain": "Lluvia en la parada, el autobús salpica un charco"
+      "rain": "Lluvia en la parada, el autobús salpica un charco",
+      "winter": "Invierno en un pueblo: niños en trineo y un perro corriendo detrás",
+      "beach": "La playa: una niña hace un castillo de arena, una gaviota roba un bocadillo",
+      "picnic": "Un pícnic: el perro se escapa con las salchichas, una niña lo persigue",
+      "bicycle": "El abuelo y su nieto arreglan una bici con una rueda pinchada",
+      "feast": "Una fiesta en la mesa: tarta con velas, el abuelo levanta la copa",
+      "morning": "La mañana: suena el despertador, el gato despierta a su dueño, el café se sale"
     },
     "recordTitle": "Graba tu voz",
     "membersOnly": "Solo los miembros pueden grabar su voz: inicia sesión o crea una cuenta.",

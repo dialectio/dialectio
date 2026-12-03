@@ -213,12 +213,14 @@
     "tts": "Wo es keine echte Aufnahme gibt, wird die Aussprache mit Piper synthetisiert, nur mit Stimmen, deren Lizenz das erlaubt. Solche Aufnahmen sind mit TTS gekennzeichnet.",
     "ownTitle": "Eigene Daten von Dialectio",
     "own": "Von der Redaktion hinzugefügte Wörter, Entwürfe und maschinelle Übersetzungen von Dialectio sind urheberrechtlich geschützt (alle Rechte vorbehalten). Beiträge von Besuchern werden mit deren Erlaubnis veröffentlicht.",
-    "descriptions": "Beschreibungen"
+    "descriptions": "Beschreibungen",
+    "scenesTitle": "Bilder des Spiels",
+    "scenes": "Die Bilder von „Woher kommt diese Stimme?“ sind eigene Illustrationen von Dialectio und gemeinfrei (CC0 1.0): Jeder darf sie ohne Namensnennung frei verwenden."
   },
   "Privacy": {
     "title": "Datenschutzerklärung",
     "metaDescription": "Welche Daten Dialectio erhebt und wie sie verwendet werden.",
-    "updated": "Stand: 15. November 2026",
+    "updated": "Stand: 3. Dezember 2026",
     "intro": "Dialectio kann ohne Konto genutzt werden. Wir verwenden keine Tracking-Cookies und geben keine Daten an Werbenetzwerke weiter.",
     "contribTitle": "Wenn du ein Wort hinzufügst",
     "contrib": "Wir speichern, was du im Formular eingibst: das Wort, die Sprache oder den Dialekt, den Ort und eine Sprachaufnahme (optional), sowie dass dein Konto den Beitrag geschickt hat. Nach der Prüfung können der Name deines Kontos und der Ort neben dem Wort angezeigt werden. Mit dem Senden erlaubst du Dialectio, den Beitrag zu veröffentlichen.",
@@ -239,7 +241,9 @@
     "accountTitle": "Wenn Sie sich registrieren",
     "account": "Wir speichern Ihre E-Mail-Adresse, Ihren Namen und einen Hash Ihres Passworts (das Passwort selbst wird weder gespeichert noch ist es aus dem Hash wiederherstellbar). Wenn Sie sich mit Google anmelden, übermittelt uns Google nur Ihre (bestätigte) E-Mail-Adresse und Ihren Namen; ein Passwort ist dann nicht nötig. Nach der Anmeldung erhält der Browser ein Sitzungs-Cookie, das nur dazu dient, Sie angemeldet zu halten. Ihre Stimmen und Antworten auf Kontrollkarten sind mit dem Konto verknüpft. Das Konto können Sie im Profil löschen: E-Mail, Name und Sitzungen verschwinden sofort, Stimmen bleiben anonym. Die Sprachen und Dialekte in Ihrem Profil und Ihre Sprechertest-Ergebnisse gehören zum Konto und werden mit ihm gelöscht; von Ihnen hinzugefügte Wörter bleiben ohne Ihren Namen auf der Website. E-Mails (Bestätigung der Adresse, neues Passwort, Anmeldelinks) versenden wir über Brevo (Sendinblue SAS, Frankreich): Der Dienst erhält nur Ihre Adresse und die E-Mail selbst. Wenn Sie sich als Experte bewerben, speichern wir den Text des Antrags; was Experten an Wörtern ändern, steht mit ihrem Namen im Änderungsprotokoll.",
     "commentsTitle": "Diskussionen zu Wörtern",
-    "comments": "Kommentare in den Diskussionen zu Wörtern sind öffentlich: Alle sehen sie mit dem Namen aus deinem Profil und dem Datum. Du kannst deinen Kommentar bearbeiten oder löschen; mit dem Konto werden alle deine Kommentare gelöscht. Meldungen zu Kommentaren speichern wir mit einem Hash der Kennung der meldenden Person (nicht mit dem Namen), damit niemand doppelt meldet."
+    "comments": "Kommentare in den Diskussionen zu Wörtern sind öffentlich: Alle sehen sie mit dem Namen aus deinem Profil und dem Datum. Du kannst deinen Kommentar bearbeiten oder löschen; mit dem Konto werden alle deine Kommentare gelöscht. Meldungen zu Kommentaren speichern wir mit einem Hash der Kennung der meldenden Person (nicht mit dem Namen), damit niemand doppelt meldet.",
+    "voiceTitle": "Sprachaufnahmen im Spiel „Woher kommt diese Stimme?“",
+    "voice": "Wenn du deine Stimme aufnimmst, speichern wir die Aufnahme, die Sprache, das Bild und den angegebenen Ort (einen Ort oder nur die Region bzw. das Land; „Ich bin gerade hier“ rundet den Ort wie bei Wörtern). Spieler hören die Aufnahme ohne deinen Namen und sehen den Ort erst nach ihrer eigenen Markierung; dein Name erscheint nur, wenn du selbst in der Diskussion der Aufnahme schreibst. Markierungen der Spieler speichern wir mit der Mitgliedsnummer oder einem Hash der Browser-Kennung eines Gastes. Die Aufnahme bleibt gespeichert, bis du sie (im Profil) oder dein Konto löschst: dann verschwinden auch die Audiodatei, die Markierungen und die Diskussion. In das offene Korpus gesprochener Sprache (CC BY 4.0) kommt eine Aufnahme nur mit deiner gesonderten Einwilligung, ohne Namen und Konto: Audio, Sprache, Region und Bild. Nach dem Löschen nehmen wir die Aufnahme nicht mehr in spätere Ausgaben des Korpus auf, können aber früher heruntergeladene Kopien nicht zurückholen. Punkte und Auszeichnungen von Mitgliedern erscheinen in der Bestenliste unter ihrem Profilnamen; im Profil kannst du dich ausblenden."
   },
   "Home": {
     "heading": "Karte der Dialekte und Sprachen",
@@ -251,7 +255,9 @@
     "dialectsHint": "Ein Begriff, verschiedene Wörter in Deutschland, Österreich und der Schweiz.",
     "gameTitle": "Spiel: Wörter prüfen",
     "gameText": "Sagt man so oder nicht? Ein Klick pro Wort hilft der Karte.",
-    "gamePlay": "Spielen"
+    "gamePlay": "Spielen",
+    "voiceTitle": "Spiel „Woher kommt diese Stimme?“",
+    "voiceText": "Hör zu, wie jemand ein Bild beschreibt, und tippe auf der Karte, woher die Person kommt."
   },
   "Dialects": {
     "title": "Dialekte und Regionalsprachen",
@@ -375,7 +381,7 @@
   "Terms": {
     "title": "Nutzungsbedingungen",
     "metaDescription": "Regeln für die Nutzung von Dialectio: Daten, Beiträge, Haftung.",
-    "updated": "Stand: 15. November 2026",
+    "updated": "Stand: 3. Dezember 2026",
     "serviceTitle": "Was Dialectio ist",
     "service": "Dialectio ist eine populärwissenschaftliche Website, die auf einer Karte zeigt, wie Wörter in verschiedenen Sprachen und Dialekten klingen. Ein Teil der Wörter wurde automatisch gesammelt oder sind ungeprüfte Entwürfe (Zeichen „≈“), daher können die Daten Fehler enthalten. Die Website ersetzt kein Wörterbuch und kein wissenschaftliches Nachschlagewerk.",
     "contentTitle": "Nutzung der Inhalte",
@@ -390,7 +396,9 @@
     "changes": "Wir können diese Bedingungen aktualisieren; das Datum der letzten Änderung steht oben auf der Seite.",
     "contact": "Fragen und Beschwerden: <link>dialectio.team@gmail.com</link>.",
     "discussionsTitle": "Diskussionen",
-    "discussions": "In den Diskussionen schreiben registrierte Mitglieder, in jeder Sprache. Ein Kommentar erscheint sofort, verantwortlich ist sein Autor. Alle können einen Kommentar melden; nach drei Meldungen verschiedener Mitglieder wird er ausgeblendet, bis die Redaktion entscheidet. Redaktion und Experten der Varietät können Kommentare ausblenden oder löschen, die gegen die Verhaltensregeln oder das Gesetz verstoßen."
+    "discussions": "In den Diskussionen schreiben registrierte Mitglieder, in jeder Sprache. Ein Kommentar erscheint sofort, verantwortlich ist sein Autor. Alle können einen Kommentar melden; nach drei Meldungen verschiedener Mitglieder wird er ausgeblendet, bis die Redaktion entscheidet. Redaktion und Experten der Varietät können Kommentare ausblenden oder löschen, die gegen die Verhaltensregeln oder das Gesetz verstoßen.",
+    "voiceTitle": "Sprachaufnahmen",
+    "voice": "Nimm nur deine eigene Stimme auf und nur, wenn du mindestens 16 Jahre alt bist. Nenne keine Namen, Adressen oder Telefonnummern und nimm keine fremden Stimmen, keine Musik und keine Schimpfwörter auf. Ohne Einwilligung in das Korpus wird eine Aufnahme nur im Spiel auf dieser Website verwendet, und du kannst sie jederzeit löschen. Eine Aufnahme ist sofort im Spiel; nach drei Meldungen von Mitgliedern wird sie bis zur Entscheidung der Redaktion ausgeblendet, und die Redaktion kann Aufnahmen ausblenden oder löschen, die gegen diese Regeln verstoßen. Punkte erhalten nur Mitglieder; bei Manipulation (mehrere Konten, Tipps) können wir Punkte streichen und den Zugang einschränken."
   },
   "Imprint": {
     "title": "Impressum",
@@ -756,7 +764,13 @@
       "football": "Kinder spielen im Hof Fußball",
       "market": "Markt: Verkäuferin, Kunden, eine Katze unter dem Stand",
       "kitchen": "Oma backt in der Küche, der Enkel nimmt sich ein Gebäck",
-      "rain": "Regen an der Haltestelle, der Bus spritzt aus einer Pfütze"
+      "rain": "Regen an der Haltestelle, der Bus spritzt aus einer Pfütze",
+      "winter": "Winter im Dorf: Kinder fahren Schlitten, ein Hund läuft hinterher",
+      "beach": "Am Strand: ein Mädchen baut eine Sandburg, eine Möwe klaut ein Brot",
+      "picnic": "Picknick: der Hund rennt mit den Würstchen davon, ein Mädchen hinterher",
+      "bicycle": "Opa und Enkel reparieren ein Fahrrad mit einem Platten",
+      "feast": "Feier am Tisch: eine Torte mit Kerzen, Opa erhebt das Glas",
+      "morning": "Morgen: der Wecker klingelt, die Katze weckt ihr Herrchen, der Kaffee kocht über"
     },
     "recordTitle": "Nimm deine Stimme auf",
     "membersOnly": "Nur Mitglieder können ihre Stimme aufnehmen: Melde dich an oder registriere dich.",

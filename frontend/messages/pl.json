@@ -213,12 +213,14 @@
     "tts": "Tam, gdzie nie ma nagrania żywego głosu, wymowa jest syntetyzowana programem Piper, tylko głosami, których licencja na to pozwala. Takie nagrania mają oznaczenie TTS.",
     "ownTitle": "Własne dane Dialectio",
     "own": "Słowa dodane przez redaktorów, szkice i tłumaczenia automatyczne Dialectio są chronione prawem autorskim (wszelkie prawa zastrzeżone). Zgłoszenia odwiedzających są publikowane za ich zgodą.",
-    "descriptions": "Opisów"
+    "descriptions": "Opisów",
+    "scenesTitle": "Obrazki gry",
+    "scenes": "Obrazki gry „Skąd jest ten głos?” to własne ilustracje Dialectio, przekazane do domeny publicznej (CC0 1.0): można ich swobodnie używać bez podawania autora."
   },
   "Privacy": {
     "title": "Polityka prywatności",
     "metaDescription": "Jakie dane zbiera Dialectio i jak je wykorzystuje.",
-    "updated": "Aktualizacja: 15 listopada 2026 r.",
+    "updated": "Aktualizacja: 3 grudnia 2026 r.",
     "intro": "Z Dialectio można korzystać bez rejestracji. Nie używamy śledzących plików cookie i nie przekazujemy danych sieciom reklamowym.",
     "contribTitle": "Gdy dodajesz słowo",
     "contrib": "Przechowujemy to, co wpiszesz w formularzu: słowo, język lub gwarę, miejscowość i nagranie głosu (opcjonalnie), a także to, że wysłało je Twoje konto. Po sprawdzeniu obok słowa mogą być pokazane imię z konta i miejscowość. Wysyłając zgłoszenie, zgadzasz się na jego publikację przez Dialectio.",
@@ -239,7 +241,9 @@
     "accountTitle": "Jeśli się rejestrujesz",
     "account": "Przechowujemy adres e-mail, imię i skrót hasła (samo hasło nie jest przechowywane ani odtwarzalne ze skrótu). Przy logowaniu przez Google otrzymujemy od Google tylko Twój (potwierdzony) adres e-mail i imię; hasło nie jest wtedy potrzebne. Po zalogowaniu przeglądarka dostaje cookie sesji — służy wyłącznie do utrzymania zalogowania. Twoje głosy i odpowiedzi na karty kontrolne są powiązane z kontem. Konto można usunąć w profilu: e-mail, imię i sesje znikają od razu, głosy zostają anonimowe. Języki i gwary z Twojego profilu oraz wyniki testów są przechowywane na koncie i usuwane razem z nim; dodane przez Ciebie słowa zostają na stronie już bez Twojego imienia. Wiadomości (potwierdzenie adresu, nowe hasło, linki do logowania) wysyłamy przez Brevo (Sendinblue SAS, Francja): serwis otrzymuje tylko Twój adres i treść wiadomości. Jeśli składasz wniosek o status eksperta, przechowujemy jego treść; działania eksperta na słowach trafiają do dziennika zmian z jego imieniem.",
     "commentsTitle": "Dyskusje o słowach",
-    "comments": "Komentarze w dyskusjach o słowach są publiczne: każdy widzi je z imieniem z Twojego profilu i datą. Możesz edytować lub usunąć swój komentarz; usunięcie konta usuwa wszystkie Twoje komentarze. Zgłoszenia komentarzy przechowujemy z hashem identyfikatora zgłaszającego (nie z imieniem), aby jedna osoba nie zgłaszała dwa razy."
+    "comments": "Komentarze w dyskusjach o słowach są publiczne: każdy widzi je z imieniem z Twojego profilu i datą. Możesz edytować lub usunąć swój komentarz; usunięcie konta usuwa wszystkie Twoje komentarze. Zgłoszenia komentarzy przechowujemy z hashem identyfikatora zgłaszającego (nie z imieniem), aby jedna osoba nie zgłaszała dwa razy.",
+    "voiceTitle": "Nagrania głosu w grze „Skąd jest ten głos?”",
+    "voice": "Jeśli nagrywasz swój głos, przechowujemy dźwięk, język, obrazek i podane miejsce (miejscowość albo tylko region lub kraj; „Jestem tu teraz” zaokrągla miejsce, tak jak przy słowach). Gracze słyszą nagranie bez Twojego imienia, a miejsce widzą dopiero po swoim znaczniku; imię widać tylko wtedy, gdy sam(a) piszesz w dyskusji nagrania. Znaczniki graczy przechowujemy z numerem uczestnika albo skrótem (hashem) identyfikatora przeglądarki gościa. Nagranie przechowujemy, dopóki go nie usuniesz (w profilu) albo nie usuniesz konta: wtedy znikają plik dźwiękowy, znaczniki i dyskusja. Do otwartego korpusu żywej mowy (CC BY 4.0) nagranie trafia tylko za Twoją osobną zgodą, bez imienia i konta: dźwięk, język, region i obrazek. Po usunięciu nie włączamy nagrania do kolejnych wydań korpusu, ale nie możemy odwołać kopii pobranych wcześniej. Punkty i odznaki uczestników widać w rankingu pod nazwą profilu; można się ukryć w profilu."
   },
   "Home": {
     "heading": "Mapa dialektów i języków",
@@ -251,7 +255,9 @@
     "dialectsHint": "Jedno pojęcie — różne słowa w różnych zakątkach Ukrainy.",
     "gameTitle": "Gra „Sprawdź słowa”",
     "gameText": "Mówi się tak czy nie? Jedno kliknięcie na słowo pomaga mapie.",
-    "gamePlay": "Graj"
+    "gamePlay": "Graj",
+    "voiceTitle": "Gra „Skąd jest ten głos?”",
+    "voiceText": "Posłuchaj, jak ktoś opisuje obrazek, i zgadnij na mapie, skąd pochodzi."
   },
   "Dialects": {
     "title": "Gwary i języki regionalne",
@@ -375,7 +381,7 @@
   "Terms": {
     "title": "Regulamin",
     "metaDescription": "Zasady korzystania z Dialectio: dane, zgłoszenia, odpowiedzialność.",
-    "updated": "Aktualizacja: 15 listopada 2026 r.",
+    "updated": "Aktualizacja: 3 grudnia 2026 r.",
     "serviceTitle": "Czym jest Dialectio",
     "service": "Dialectio to popularnonaukowa strona, która pokazuje na mapie, jak brzmią słowa w różnych językach i gwarach. Część słów zebrano automatycznie lub to niezweryfikowane szkice (znak „≈”), więc dane mogą zawierać błędy. Strona nie zastępuje słownika ani opracowania naukowego.",
     "contentTitle": "Korzystanie z treści strony",
@@ -390,7 +396,9 @@
     "changes": "Możemy aktualizować ten regulamin; data aktualizacji jest podana na górze strony.",
     "contact": "Pytania i skargi: <link>dialectio.team@gmail.com</link>.",
     "discussionsTitle": "Dyskusje",
-    "discussions": "W dyskusjach mogą pisać zarejestrowani użytkownicy, w dowolnym języku. Komentarz pojawia się od razu i odpowiada za niego autor. Każdy może zgłosić komentarz; po trzech zgłoszeniach od różnych użytkowników jest on ukrywany do decyzji redaktora. Redaktorzy i eksperci gwary mogą ukryć lub usunąć komentarz naruszający zasady lub prawo."
+    "discussions": "W dyskusjach mogą pisać zarejestrowani użytkownicy, w dowolnym języku. Komentarz pojawia się od razu i odpowiada za niego autor. Każdy może zgłosić komentarz; po trzech zgłoszeniach od różnych użytkowników jest on ukrywany do decyzji redaktora. Redaktorzy i eksperci gwary mogą ukryć lub usunąć komentarz naruszający zasady lub prawo.",
+    "voiceTitle": "Nagrania głosu",
+    "voice": "Nagrywaj tylko własny głos i tylko jeśli masz co najmniej 16 lat. Nie podawaj imion, adresów ani numerów telefonów, nie nagrywaj cudzych głosów, muzyki ani przekleństw. Bez zgody na korpus nagranie jest używane tylko w grze na tej stronie i możesz je usunąć w każdej chwili. Nagranie trafia do gry od razu; po trzech zgłoszeniach uczestników jest ukrywane do decyzji redaktora, a redaktorzy mogą ukryć lub usunąć nagranie łamiące te zasady. Punkty zdobywają tylko uczestnicy; za sztuczne nabijanie punktów (kilka kont, podpowiedzi) możemy je anulować i ograniczyć dostęp."
   },
   "Imprint": {
     "title": "Nota prawna",
@@ -756,7 +764,13 @@
       "football": "Dzieci grają w piłkę na podwórku",
       "market": "Targ: sprzedawczyni, kupujący, kot pod straganem",
       "kitchen": "Babcia piecze w kuchni, wnuk bierze pieroga",
-      "rain": "Deszcz na przystanku, autobus chlapie z kałuży"
+      "rain": "Deszcz na przystanku, autobus chlapie z kałuży",
+      "winter": "Zima na wsi: dzieci zjeżdżają na sankach, za nimi biegnie pies",
+      "beach": "Plaża: dziewczynka buduje zamek, mewa kradnie kanapkę",
+      "picnic": "Piknik: pies ucieka z kiełbasą, dziewczynka biegnie za nim",
+      "bicycle": "Dziadek z wnukiem naprawiają rower z przebitą oponą",
+      "feast": "Święto przy stole: tort ze świeczkami, dziadek wznosi kieliszek",
+      "morning": "Poranek: dzwoni budzik, kot budzi właściciela, kawa kipi"
     },
     "recordTitle": "Nagraj swój głos",
     "membersOnly": "Nagrywać głos mogą tylko członkowie: zaloguj się lub zarejestruj.",

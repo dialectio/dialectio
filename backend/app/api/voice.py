@@ -56,7 +56,10 @@ editor_router = APIRouter(
 )
 
 # The pictures to describe: frontend/public/scenes/<scene>.svg
-SCENES = ("football", "market", "kitchen", "rain")
+SCENES = (
+    "football", "market", "kitchen", "rain", "winter", "beach", "picnic", "bicycle", "feast",
+    "morning",
+)
 ROUND_SIZE = 5
 MIN_SECONDS, MAX_SECONDS = 5, 90
 MAX_VOICE_BYTES = 3_000_000  # 90 s of compressed speech is well under this

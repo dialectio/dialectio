@@ -74,6 +74,8 @@ export default async function SourcesPage({ params }: PageProps<"/[locale]/sourc
       <p>{t("map")}</p>
       <h2>{t("ttsTitle")}</h2>
       <p>{t("tts")}</p>
+      <h2>{t("scenesTitle")}</h2>
+      <p>{t("scenes")}</p>
       <h2>{t("ownTitle")}</h2>
       <p>{t("own")}</p>
     </InfoPage>
