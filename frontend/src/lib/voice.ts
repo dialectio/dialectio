@@ -63,7 +63,13 @@ export type VoiceAnswer = {
 
 export type VoiceMark = { lng: number; lat: number; distance_km: number; points: number };
 
-export type GuessResult = { answer: VoiceAnswer; mark: VoiceMark; repeated: boolean };
+export type GuessResult = {
+  answer: VoiceAnswer;
+  mark: VoiceMark;
+  repeated: boolean;
+  /** Achievements the mark brought a member */
+  achievements?: string[];
+};
 
 export type RecordingPage = {
   card: VoiceCard;
@@ -87,7 +93,24 @@ export type MyRecording = {
   created_at: string;
 };
 
-export type MyScore = { total: number; by_language: Record<string, number> };
+/** Achievement codes (app/scores.py) */
+export const ACHIEVEMENTS = [
+  "first_recording",
+  "first_from_region",
+  "five_recordings",
+  "bullseye",
+  "streak",
+  "region_expert",
+] as const;
+
+export type MyScore = {
+  total: number;
+  by_language: Record<string, number>;
+  achievements: { code: string; earned_at: string }[];
+  on_leaderboard: boolean;
+};
+
+export type LeaderboardEntry = { rank: number; name: string; points: number; me: boolean };
 
 export const audioUrl = (path: string) => `${API_URL}${path}`;
 
@@ -118,11 +141,13 @@ export function getRecording(id: number) {
   return call<RecordingPage>(`/api/voice/recordings/${id}?${query}`);
 }
 
-/** Sends a recording; resolves to its id, or rejects with the HTTP status. */
+/** Sends a recording; resolves to its id and the achievements it brought, or rejects with the
+ * HTTP status. */
 export function sendRecording(data: FormData) {
-  return call<{ id: number }>("/api/voice/recordings", { method: "POST", body: data }).then(
-    (r) => r.id,
-  );
+  return call<{ id: number; achievements: string[] }>("/api/voice/recordings", {
+    method: "POST",
+    body: data,
+  });
 }
 
 export async function deleteRecording(id: number) {
@@ -135,7 +160,25 @@ export async function deleteRecording(id: number) {
 
 export const listMyRecordings = () => call<MyRecording[]>("/api/voice/mine");
 
-export const getMyScore = () => call<MyScore | null>("/api/voice/score");
+export const getMyScore = () => call<MyScore | null>("/api/scores/mine");
+
+export function getLeaderboard(period: "week" | "all", language: VoiceLanguage | null) {
+  const query = new URLSearchParams({ period });
+  if (language) query.set("language", language);
+  return call<{ entries: LeaderboardEntry[] }>(`/api/scores/leaderboard?${query}`).then(
+    (r) => r.entries,
+  );
+}
+
+export async function setLeaderboardVisibility(onLeaderboard: boolean) {
+  const response = await fetch(`${API_URL}/api/scores/visibility`, {
+    method: "PUT",
+    credentials: "include",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ on_leaderboard: onLeaderboard }),
+  });
+  if (!response.ok) throw new Error(`${response.status}`);
+}
 
 /** Members report as themselves (the cookie), guests with their browser's id. */
 export function reportRecording(id: number, reason: string) {

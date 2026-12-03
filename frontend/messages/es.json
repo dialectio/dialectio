@@ -707,7 +707,20 @@
     "recordTitle": "Graba tu voz",
     "recordText": "Describe un dibujo como hablas en casa y deja que los demás adivinen de dónde eres.",
     "checkTitle": "Revisa las palabras",
-    "checkText": "¿Se dice así o no? Un clic por palabra."
+    "checkText": "¿Se dice así o no? Un clic por palabra.",
+    "leaderboardTitle": "Clasificación",
+    "leaderboardMeta": "Los mejores jugadores de Dialectio esta semana y de siempre: adivinar voces, grabaciones, revisar palabras.",
+    "leaderboardText": "Quién adivina mejor las voces y más ayuda al diccionario, esta semana y desde siempre.",
+    "thisWeek": "Esta semana",
+    "allTime": "Siempre",
+    "allLanguages": "Todos los idiomas",
+    "leaderboardError": "No se pudo cargar la clasificación.",
+    "leaderboardEmpty": "Aún no hay nadie. ¡Juega primero!",
+    "you": "tú",
+    "pointsShort": "{points}",
+    "leaderboardNote": "Puntos: por las marcas en «¿De dónde es esta voz?»; quien habla recibe +1 por cada marca a menos de 100 km (hasta 50 por grabación) y +20 cuando la grabación lleva una semana en el juego; +1 por cada respuesta correcta en «Revisa las palabras»; +10 por una palabra añadida y aceptada; +10 por un logro. La semana empieza el lunes (hora de Kyiv). Puedes ocultar tu nombre en el perfil.",
+    "leaderboardGuest": "Los puntos son para los miembros.",
+    "signIn": "Iniciar sesión o registrarse"
   },
   "Voice": {
     "title": "¿De dónde es esta voz?",
@@ -786,6 +799,39 @@
     "discussionTitle": "Debate",
     "profileTitle": "«¿De dónde es esta voz?»",
     "profilePoints": "Tus puntos: {points}",
-    "noRecordings": "Aún no has grabado tu voz."
+    "noRecordings": "Aún no has grabado tu voz.",
+    "newAchievement": "Nuevo logro: {name}",
+    "onLeaderboard": "Mostrar mi nombre en la clasificación",
+    "leaderboardLink": "clasificación",
+    "achievementsTitle": "Logros",
+    "myRecordings": "Mis grabaciones",
+    "resultText": "Escucha cómo habla la gente de distintos lugares y adivina en el mapa de dónde es. ¿Sacarás más puntos?",
+    "resultPlay": "Jugar",
+    "achievement": {
+      "first_recording": {
+        "name": "Primera grabación",
+        "text": "Graba tu voz."
+      },
+      "first_from_region": {
+        "name": "Pionero",
+        "text": "La primera grabación de tu región o país."
+      },
+      "five_recordings": {
+        "name": "Narrador",
+        "text": "5 grabaciones en un idioma."
+      },
+      "bullseye": {
+        "name": "¡En el blanco!",
+        "text": "Una marca a menos de 50 km."
+      },
+      "streak": {
+        "name": "Racha",
+        "text": "10 marcas seguidas a menos de 250 km."
+      },
+      "region_expert": {
+        "name": "Experto local",
+        "text": "10 marcas a menos de 100 km en grabaciones de una región."
+      }
+    }
   }
 }

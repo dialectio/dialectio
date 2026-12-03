@@ -39,6 +39,7 @@ from app.models.trust import (
 )
 from app.models.voice import (
     VOICE_LANGUAGES,
+    Achievement,
     RecordingReport,
     ScoreEvent,
     VoiceGuess,
@@ -47,6 +48,7 @@ from app.models.voice import (
 
 __all__ = [
     "VOICE_LANGUAGES",
+    "Achievement",
     "RecordingReport",
     "ScoreEvent",
     "VoiceGuess",

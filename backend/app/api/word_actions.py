@@ -24,6 +24,7 @@ from app.models import (
     User,
     Variety,
 )
+from app.scores import word_accepted
 
 EDITOR_SOURCE_NAME = "Dialectio editors"
 EDITOR_SOURCE_URL = "https://github.com/dialectio/dialectio"
@@ -123,6 +124,7 @@ def approve(session: Session, form: Form, actor: User | None) -> None:
         o.is_primary and o.status in PUBLIC_STATUSES for o in others_of(session, form)
     )
     form.status = APPROVED
+    word_accepted(session, form)
     log_change(session, form, "approve", before, actor)
 
 

@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
 import { useAccount } from "@/components/Account";
+import { NewAchievements } from "@/components/Achievements";
 import GuessMap, { type LngLat, type MarkPair } from "@/components/GuessMap";
 import { Link } from "@/i18n/navigation";
 import {
@@ -105,6 +106,11 @@ export function ResultLine({ result }: { result: GuessResult }) {
         </strong>
         {result.repeated && <span className="opacity-70"> · {t("repeated")}</span>}
       </p>
+      {result.achievements && result.achievements.length > 0 && (
+        <div className="mt-2">
+          <NewAchievements codes={result.achievements} />
+        </div>
+      )}
     </div>
   );
 }
@@ -201,7 +207,7 @@ export default function VoiceGame() {
   }, [phase, results, result, mark]);
 
   const share = async () => {
-    const url = `${window.location.origin}/${locale}/games/voice`;
+    const url = `${window.location.origin}/${locale}/games/voice/result/${total}-${results.length}`;
     const text = t("shareText", { points: total, count: results.length });
     try {
       if (navigator.share) await navigator.share({ text, url });

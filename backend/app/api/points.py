@@ -51,6 +51,7 @@ from app.models import (
     Variety,
     Vote,
 )
+from app.scores import word_accepted
 
 router = APIRouter(prefix="/api", tags=["points"])
 
@@ -376,5 +377,6 @@ def promote(session: Session, form: Form) -> bool:
     form.is_primary = not any(
         o.is_primary and o.status in PUBLIC_STATUSES for o in others_of(session, form)
     )
+    word_accepted(session, form)
     log_change(session, form, "community", before, None, actor_name=COMMUNITY)
     return True

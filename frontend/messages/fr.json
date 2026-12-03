@@ -707,7 +707,20 @@
     "recordTitle": "Enregistrez votre voix",
     "recordText": "Décrivez une image comme vous parlez chez vous, et laissez les autres deviner d’où vous venez.",
     "checkTitle": "Vérifiez les mots",
-    "checkText": "Ça se dit ou pas ? Un clic par mot."
+    "checkText": "Ça se dit ou pas ? Un clic par mot.",
+    "leaderboardTitle": "Classement",
+    "leaderboardMeta": "Les meilleurs joueurs de Dialectio cette semaine et depuis le début : deviner des voix, enregistrements, vérifier des mots.",
+    "leaderboardText": "Qui devine le mieux les voix et aide le plus le dictionnaire, cette semaine et depuis le début.",
+    "thisWeek": "Cette semaine",
+    "allTime": "Depuis le début",
+    "allLanguages": "Toutes les langues",
+    "leaderboardError": "Le classement n'a pas pu être chargé.",
+    "leaderboardEmpty": "Personne pour l'instant. Jouez le premier !",
+    "you": "vous",
+    "pointsShort": "{points}",
+    "leaderboardNote": "Points : pour les marques dans « D’où vient cette voix ? » ; la personne enregistrée reçoit +1 pour chaque marque à moins de 100 km (jusqu'à 50 par enregistrement) et +20 quand l'enregistrement est dans le jeu depuis une semaine ; +1 par bonne réponse dans « Vérifiez les mots » ; +10 pour un mot ajouté et accepté ; +10 par badge. La semaine commence le lundi (heure de Kyiv). Vous pouvez masquer votre nom dans le profil.",
+    "leaderboardGuest": "Les points sont réservés aux membres.",
+    "signIn": "Se connecter ou s'inscrire"
   },
   "Voice": {
     "title": "D’où vient cette voix ?",
@@ -784,8 +797,41 @@
     "hiddenNote": "L'enregistrement est masqué après des signalements ou par un éditeur : les joueurs ne le voient pas tant qu'un éditeur ne l'a pas examiné.",
     "hiddenShort": "masqué",
     "discussionTitle": "Discussion",
-    "profileTitle": "« D'où vient cette voix ? »",
+    "profileTitle": "« D’où vient cette voix ? »",
     "profilePoints": "Vos points : {points}",
-    "noRecordings": "Vous n'avez pas encore enregistré votre voix."
+    "noRecordings": "Vous n'avez pas encore enregistré votre voix.",
+    "newAchievement": "Nouveau badge : {name}",
+    "onLeaderboard": "Afficher mon nom dans le classement",
+    "leaderboardLink": "classement",
+    "achievementsTitle": "Badges",
+    "myRecordings": "Mes enregistrements",
+    "resultText": "Écoutez comment parlent des gens de différents endroits et devinez sur la carte d'où ils viennent. Ferez-vous mieux ?",
+    "resultPlay": "Jouer",
+    "achievement": {
+      "first_recording": {
+        "name": "Premier enregistrement",
+        "text": "Enregistrez votre voix."
+      },
+      "first_from_region": {
+        "name": "Pionnier",
+        "text": "Le premier enregistrement de votre région ou pays."
+      },
+      "five_recordings": {
+        "name": "Conteur",
+        "text": "5 enregistrements dans une langue."
+      },
+      "bullseye": {
+        "name": "En plein dans le mille !",
+        "text": "Une marque à moins de 50 km."
+      },
+      "streak": {
+        "name": "Série chaude",
+        "text": "10 marques d'affilée à moins de 250 km."
+      },
+      "region_expert": {
+        "name": "Connaisseur du terroir",
+        "text": "10 marques à moins de 100 km pour des enregistrements d'une région."
+      }
+    }
   }
 }

@@ -707,7 +707,20 @@
     "recordTitle": "Nimm deine Stimme auf",
     "recordText": "Beschreib ein Bild so, wie du zu Hause sprichst – und lass die anderen raten, woher du kommst.",
     "checkTitle": "Wörter prüfen",
-    "checkText": "Sagt man das so oder nicht? Ein Klick pro Wort."
+    "checkText": "Sagt man das so oder nicht? Ein Klick pro Wort.",
+    "leaderboardTitle": "Rangliste",
+    "leaderboardMeta": "Die besten Spieler von Dialectio diese Woche und insgesamt: Stimmen raten, Aufnahmen, Wörter prüfen.",
+    "leaderboardText": "Wer Stimmen am besten errät und dem Wörterbuch am meisten hilft: diese Woche und insgesamt.",
+    "thisWeek": "Diese Woche",
+    "allTime": "Insgesamt",
+    "allLanguages": "Alle Sprachen",
+    "leaderboardError": "Die Rangliste konnte nicht geladen werden.",
+    "leaderboardEmpty": "Noch niemand hier. Spiel als Erste·r!",
+    "you": "du",
+    "pointsShort": "{points}",
+    "leaderboardNote": "Punkte: für Markierungen in „Woher kommt diese Stimme?“; Sprecher·innen bekommen +1 für jede Markierung näher als 100 km (bis 50 pro Aufnahme) und +20, wenn die Aufnahme eine Woche im Spiel ist; +1 für eine richtige Antwort in „Wörter prüfen“; +10 für ein angenommenes Wort; +10 für ein Abzeichen. Die Woche beginnt am Montag (Kyjiwer Zeit). Deinen Namen kannst du im Profil ausblenden.",
+    "leaderboardGuest": "Punkte sammeln Mitglieder.",
+    "signIn": "Anmelden oder registrieren"
   },
   "Voice": {
     "title": "Woher kommt diese Stimme?",
@@ -786,6 +799,39 @@
     "discussionTitle": "Diskussion",
     "profileTitle": "„Woher kommt diese Stimme?“",
     "profilePoints": "Deine Punkte: {points}",
-    "noRecordings": "Du hast deine Stimme noch nicht aufgenommen."
+    "noRecordings": "Du hast deine Stimme noch nicht aufgenommen.",
+    "newAchievement": "Neues Abzeichen: {name}",
+    "onLeaderboard": "Meinen Namen in der Rangliste zeigen",
+    "leaderboardLink": "Rangliste",
+    "achievementsTitle": "Abzeichen",
+    "myRecordings": "Meine Aufnahmen",
+    "resultText": "Hör zu, wie Menschen aus verschiedenen Gegenden sprechen, und rate auf der Karte, woher sie kommen. Schaffst du mehr?",
+    "resultPlay": "Spielen",
+    "achievement": {
+      "first_recording": {
+        "name": "Erste Aufnahme",
+        "text": "Nimm deine Stimme auf."
+      },
+      "first_from_region": {
+        "name": "Pionier",
+        "text": "Die erste Aufnahme aus deiner Region oder deinem Land."
+      },
+      "five_recordings": {
+        "name": "Erzähler",
+        "text": "5 Aufnahmen in einer Sprache."
+      },
+      "bullseye": {
+        "name": "Volltreffer!",
+        "text": "Eine Markierung näher als 50 km."
+      },
+      "streak": {
+        "name": "Glückssträhne",
+        "text": "10 Markierungen in Folge näher als 250 km."
+      },
+      "region_expert": {
+        "name": "Ortskundig",
+        "text": "10 Markierungen näher als 100 km bei Aufnahmen aus einer Region."
+      }
+    }
   }
 }

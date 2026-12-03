@@ -707,7 +707,20 @@
     "recordTitle": "Nagraj swój głos",
     "recordText": "Opisz obrazek tak, jak mówisz w domu — niech inni zgadują, skąd jesteś.",
     "checkTitle": "Sprawdź słowa",
-    "checkText": "Mówi się tak czy nie? Jedno kliknięcie na słowo."
+    "checkText": "Mówi się tak czy nie? Jedno kliknięcie na słowo.",
+    "leaderboardTitle": "Ranking",
+    "leaderboardMeta": "Najlepsi gracze Dialectio w tym tygodniu i wszech czasów: zgadywanie głosów, nagrania, sprawdzanie słów.",
+    "leaderboardText": "Kto najlepiej zgaduje głosy i najbardziej pomaga słownikowi: w tym tygodniu i od początku.",
+    "thisWeek": "Ten tydzień",
+    "allTime": "Od początku",
+    "allLanguages": "Wszystkie języki",
+    "leaderboardError": "Nie udało się wczytać rankingu.",
+    "leaderboardEmpty": "Nikogo tu jeszcze nie ma. Zagraj pierwszy!",
+    "you": "Ty",
+    "pointsShort": "{points}",
+    "leaderboardNote": "Punkty: za znaczniki w grze „Skąd jest ten głos?”; mówca dostaje +1 za każdy znacznik bliżej niż 100 km (do 50 za nagranie) i +20, gdy nagranie jest w grze tydzień; +1 za dobrą odpowiedź w „Sprawdź słowa”; +10 za przyjęte dodane słowo; +10 za odznakę. Tydzień zaczyna się w poniedziałek (czas kijowski). Swoje imię możesz ukryć w profilu.",
+    "leaderboardGuest": "Punkty zbierają uczestnicy.",
+    "signIn": "Zaloguj się lub zarejestruj"
   },
   "Voice": {
     "title": "Skąd jest ten głos?",
@@ -786,6 +799,39 @@
     "discussionTitle": "Dyskusja",
     "profileTitle": "„Skąd jest ten głos?”",
     "profilePoints": "Twoje punkty: {points}",
-    "noRecordings": "Nie nagrałeś(-aś) jeszcze swojego głosu."
+    "noRecordings": "Nie nagrałeś(-aś) jeszcze swojego głosu.",
+    "newAchievement": "Nowa odznaka: {name}",
+    "onLeaderboard": "Pokazuj moje imię w rankingu",
+    "leaderboardLink": "ranking",
+    "achievementsTitle": "Odznaki",
+    "myRecordings": "Moje nagrania",
+    "resultText": "Posłuchaj, jak mówią ludzie z różnych stron, i zgadnij na mapie, skąd są. Zdobędziesz więcej?",
+    "resultPlay": "Zagraj",
+    "achievement": {
+      "first_recording": {
+        "name": "Pierwsze nagranie",
+        "text": "Nagraj swój głos."
+      },
+      "first_from_region": {
+        "name": "Pionier",
+        "text": "Pierwsze nagranie z Twojego regionu lub kraju."
+      },
+      "five_recordings": {
+        "name": "Gawędziarz",
+        "text": "5 nagrań w jednym języku."
+      },
+      "bullseye": {
+        "name": "W dziesiątkę!",
+        "text": "Znacznik bliżej niż 50 km."
+      },
+      "streak": {
+        "name": "Dobra passa",
+        "text": "10 znaczników z rzędu bliżej niż 250 km."
+      },
+      "region_expert": {
+        "name": "Znawca regionu",
+        "text": "10 znaczników bliżej niż 100 km dla nagrań z jednego regionu."
+      }
+    }
   }
 }

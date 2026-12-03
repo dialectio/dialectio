@@ -27,6 +27,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import func, select, text
 from sqlalchemy.orm import Session
 
+from app import scores
 from app.api.accounts import current_user, require_member
 from app.api.contribute import AUDIO_TYPES, find_place
 from app.api.editor import require_editor
@@ -42,7 +43,6 @@ from app.models import (
     VOICE_LANGUAGES,
     RecordingReport,
     Region,
-    ScoreEvent,
     User,
     VoiceGuess,
     VoiceRecording,
@@ -139,6 +139,8 @@ def scenes() -> Scenes:
 
 class Created(BaseModel):
     id: int
+    # Achievements the recording brought (app/scores.py)
+    achievements: list[str] = []
 
 
 @router.post("/recordings", status_code=status.HTTP_201_CREATED)
@@ -200,8 +202,10 @@ async def record(
         corpus=corpus,
     )
     session.add(recording)
+    session.flush()
+    new = scores.after_recording(session, recording)
     session.commit()
-    return Created(id=recording.id)
+    return Created(id=recording.id, achievements=new)
 
 
 @router.delete("/recordings/{recording_id}", status_code=status.HTTP_204_NO_CONTENT)
@@ -211,6 +215,7 @@ def delete_recording(recording_id: int, request: Request, session: SessionDep) -
     if recording is None or recording.user_id != member.id:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
     delete_audio(recording)
+    scores.recording_deleted(session, recording)
     session.delete(recording)
     session.commit()
 
@@ -310,6 +315,8 @@ class GuessOut(BaseModel):
     mark: Mark
     # The player had marked it before: this is their first mark, nothing new was counted
     repeated: bool
+    # Achievements the mark brought a member (app/scores.py)
+    achievements: list[str] = []
 
 
 def answer_of(recording: VoiceRecording) -> Answer:
@@ -350,29 +357,23 @@ def guess(data: GuessIn, request: Request, session: SessionDep) -> GuessOut:
     distance = km_between((data.lng, data.lat), (recording.lng, recording.lat))
     country = session.scalar(COUNTRY_AT, {"lng": data.lng, "lat": data.lat})
     points = points_for(distance, recording.language, country == country_of(recording.region))
-    session.add(
-        VoiceGuess(
-            recording_id=recording.id,
-            player=player,
-            lng=data.lng,
-            lat=data.lat,
-            distance_km=round(distance, 1),
-            points=points,
-        )
+    new_guess = VoiceGuess(
+        recording_id=recording.id,
+        player=player,
+        lng=data.lng,
+        lat=data.lat,
+        distance_km=round(distance, 1),
+        points=points,
     )
-    if user is not None and points > 0:
-        session.add(
-            ScoreEvent(
-                user_id=user.id,
-                kind=GUESS,
-                language=recording.language,
-                points=points,
-                ref_id=recording.id,
-            )
-        )
+    session.add(new_guess)
+    new: list[str] = []
+    if user is not None:
+        scores.award(session, user.id, GUESS, points, recording.language, recording.id)
+        session.flush()
+        new = scores.after_guess(session, user.id, recording, new_guess)
     session.commit()
     mark = Mark(lng=data.lng, lat=data.lat, distance_km=round(distance, 1), points=points)
-    return GuessOut(answer=answer_of(recording), mark=mark, repeated=False)
+    return GuessOut(answer=answer_of(recording), mark=mark, repeated=False, achievements=new)
 
 
 class RecordingPage(BaseModel):
@@ -465,27 +466,6 @@ def my_recordings(request: Request, session: SessionDep) -> list[MyRecording]:
         )
         for r, n in rows
     ]
-
-
-class MyScore(BaseModel):
-    total: int
-    by_language: dict[str, int]
-
-
-@router.get("/score")
-def my_score(request: Request, session: SessionDep) -> MyScore | None:
-    user = current_user(request, session)
-    if user is None:
-        return None
-    rows = session.execute(
-        select(ScoreEvent.language, func.sum(ScoreEvent.points))
-        .where(ScoreEvent.user_id == user.id)
-        .group_by(ScoreEvent.language)
-    ).all()
-    return MyScore(
-        total=sum(n for _, n in rows),
-        by_language={lang: n for lang, n in rows if lang},
-    )
 
 
 # --- reports and editors ---
@@ -634,5 +614,6 @@ def editor_restore(recording_id: int, session: SessionDep) -> None:
 def editor_delete(recording_id: int, session: SessionDep) -> None:
     recording = any_recording(session, recording_id)
     delete_audio(recording)
+    scores.recording_deleted(session, recording)
     session.delete(recording)
     session.commit()

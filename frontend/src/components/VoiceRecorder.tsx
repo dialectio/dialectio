@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { type FormEvent, useEffect, useMemo, useState } from "react";
 
 import { useAccount } from "@/components/Account";
+import { NewAchievements } from "@/components/Achievements";
 import Captcha, { CAPTCHA_SITE_KEY } from "@/components/Captcha";
 import PlacePicker, { type Where } from "@/components/PlacePicker";
 import { LanguagePicker } from "@/components/VoiceGame";
@@ -40,6 +41,7 @@ export default function VoiceRecorder() {
   const [captchaRound, setCaptchaRound] = useState(0);
   const [status, setStatus] = useState<Status>("idle");
   const [savedId, setSavedId] = useState<number | null>(null);
+  const [earned, setEarned] = useState<string[]>([]);
   const recorder = useRecorder(MAX_SECONDS * 1000);
   const audioSrc = useMemo(
     () => (recorder.blob ? URL.createObjectURL(recorder.blob) : null),
@@ -83,7 +85,9 @@ export default function VoiceRecorder() {
     data.append("audio", recorder.blob, recordingName(recorder.blob, "voice"));
     setStatus("sending");
     try {
-      setSavedId(await sendRecording(data));
+      const saved = await sendRecording(data);
+      setEarned(saved.achievements);
+      setSavedId(saved.id);
       setStatus("idle");
     } catch (error) {
       const code = (error as Error).message;
@@ -107,6 +111,7 @@ export default function VoiceRecorder() {
     return (
       <div className="space-y-3 rounded-lg border border-emerald-500/30 bg-emerald-500/5 p-4">
         <p className="font-medium">{t("saved")}</p>
+        <NewAchievements codes={earned} />
         <div className="flex flex-wrap gap-4">
           <Link href={`/games/voice/${savedId}`} className="underline">
             {t("yourRecording")}

@@ -707,7 +707,20 @@
     "recordTitle": "Record your voice",
     "recordText": "Describe a picture the way you speak at home, and let others guess where you are from.",
     "checkTitle": "Check the words",
-    "checkText": "Do people say it or not? One click per word."
+    "checkText": "Do people say it or not? One click per word.",
+    "leaderboardTitle": "Leaderboard",
+    "leaderboardMeta": "Dialectio's best players this week and of all time: guessing voices, recordings, checking words.",
+    "leaderboardText": "Who guesses voices best and helps the dictionary most, this week and of all time.",
+    "thisWeek": "This week",
+    "allTime": "All time",
+    "allLanguages": "All languages",
+    "leaderboardError": "The leaderboard did not load.",
+    "leaderboardEmpty": "Nobody here yet. Be the first to play!",
+    "you": "you",
+    "pointsShort": "{points}",
+    "leaderboardNote": "Points: for marks in \"Where is this voice from?\"; the speaker gets +1 for each mark within 100 km (up to 50 per recording) and +20 when the recording has been in the game a week; +1 for a right answer in \"Check the words\"; +10 for an added word once accepted; +10 for an achievement. Weeks start on Monday (Kyiv time). You can hide your name in your profile.",
+    "leaderboardGuest": "Members collect points.",
+    "signIn": "Sign in or sign up"
   },
   "Voice": {
     "title": "Where is this voice from?",
@@ -786,6 +799,39 @@
     "discussionTitle": "Discussion",
     "profileTitle": "\"Where is this voice from?\"",
     "profilePoints": "Your points: {points}",
-    "noRecordings": "You haven't recorded your voice yet."
+    "noRecordings": "You haven't recorded your voice yet.",
+    "newAchievement": "New achievement: {name}",
+    "onLeaderboard": "Show my name on the leaderboard",
+    "leaderboardLink": "leaderboard",
+    "achievementsTitle": "Achievements",
+    "myRecordings": "My recordings",
+    "resultText": "Listen to how people from different places speak and guess on the map where they are from. Can you score more?",
+    "resultPlay": "Play",
+    "achievement": {
+      "first_recording": {
+        "name": "First recording",
+        "text": "Record your voice."
+      },
+      "first_from_region": {
+        "name": "Pioneer",
+        "text": "The first recording from your region or country."
+      },
+      "five_recordings": {
+        "name": "Storyteller",
+        "text": "5 recordings in one language."
+      },
+      "bullseye": {
+        "name": "Bullseye!",
+        "text": "A mark within 50 km."
+      },
+      "streak": {
+        "name": "Hot streak",
+        "text": "10 marks in a row within 250 km."
+      },
+      "region_expert": {
+        "name": "Local expert",
+        "text": "10 marks within 100 km for recordings from one region."
+      }
+    }
   }
 }

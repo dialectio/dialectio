@@ -3,6 +3,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 
+import { AchievementList } from "@/components/Achievements";
 import { useLanguageName } from "@/components/VoiceGame";
 import { Link } from "@/i18n/navigation";
 import {
@@ -12,6 +13,7 @@ import {
   listMyRecordings,
   type MyRecording,
   type MyScore,
+  setLeaderboardVisibility,
 } from "@/lib/voice";
 
 /** The profile's game section: the member's points and recordings (to listen to or delete). */
@@ -42,6 +44,15 @@ export default function MyVoice() {
     }
   };
 
+  const toggleLeaderboard = async (show: boolean) => {
+    try {
+      await setLeaderboardVisibility(show);
+      setScore((s) => (s ? { ...s, on_leaderboard: show } : s));
+    } catch {
+      setError(true);
+    }
+  };
+
   const date = (iso: string) =>
     new Intl.DateTimeFormat(locale, { dateStyle: "medium" }).format(new Date(iso));
   const languages = Object.entries(score?.by_language ?? {}).sort((a, b) => b[1] - a[1]);
@@ -59,7 +70,27 @@ export default function MyVoice() {
           </span>
         )}
       </p>
+      {score && (
+        <label className="flex items-center gap-2 text-sm">
+          <input
+            type="checkbox"
+            checked={score.on_leaderboard}
+            onChange={(e) => toggleLeaderboard(e.target.checked)}
+          />
+          {t("onLeaderboard")}{" "}
+          <Link href="/games/leaderboard" className="underline opacity-70">
+            {t("leaderboardLink")}
+          </Link>
+        </label>
+      )}
+      {score && (
+        <>
+          <h3 className="font-semibold">{t("achievementsTitle")}</h3>
+          <AchievementList earned={score.achievements.map((a) => a.code)} />
+        </>
+      )}
       {error && <p className="text-sm text-red-700 dark:text-red-300">{t("error")}</p>}
+      <h3 className="font-semibold">{t("myRecordings")}</h3>
       {recordings && recordings.length > 0 ? (
         <ul className="space-y-3 text-sm">
           {recordings.map((r) => (

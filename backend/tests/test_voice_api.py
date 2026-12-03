@@ -125,7 +125,11 @@ def test_members_collect_points_and_never_guess_their_own_recordings() -> None:
     result = player.post("/api/voice/guesses", json={**own, "voter": "player-browser"}).json()
     assert result["mark"]["points"] == 110
     assert result["answer"]["place_names"]["uk"] == "Львівська область"
-    assert player.get("/api/voice/score").json() == {"total": 110, "by_language": {"ukr": 110}}
+    # 110 for the mark and 10 for the "bullseye" achievement (within 50 km)
+    assert result["achievements"] == ["bullseye"]
+    score = player.get("/api/scores/mine").json()
+    assert score["total"] == 120 and score["by_language"] == {"ukr": 120}
+    assert [a["code"] for a in score["achievements"]] == ["bullseye"]
     with SessionLocal() as session:
         assert session.scalar(select(ScoreEvent.points).where(ScoreEvent.ref_id == recording_id))
 

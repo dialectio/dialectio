@@ -17,7 +17,7 @@ export async function generateMetadata({
 const CARD =
   "block rounded-lg border p-4 !no-underline hover:shadow-sm";
 
-/** The games: where is this voice from, check the words; the member's points. */
+/** The games: where is this voice from, check the words, the leaderboard; the member's points. */
 export default async function GamesPage({ params }: PageProps<"/[locale]/games">) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -37,6 +37,10 @@ export default async function GamesPage({ params }: PageProps<"/[locale]/games">
       <Link href="/check" className={`${CARD} border-amber-500/40 bg-amber-400/10`}>
         <span className="block text-lg font-semibold">🎯 {t("checkTitle")}</span>
         <span className="block text-sm opacity-80">{t("checkText")}</span>
+      </Link>
+      <Link href="/games/leaderboard" className={`${CARD} border-black/10 dark:border-white/15`}>
+        <span className="block text-lg font-semibold">🏆 {t("leaderboardTitle")}</span>
+        <span className="block text-sm opacity-80">{t("leaderboardText")}</span>
       </Link>
     </InfoPage>
   );
