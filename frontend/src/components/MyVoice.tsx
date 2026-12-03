@@ -97,7 +97,7 @@ export default function MyVoice() {
             <li key={r.id} className="space-y-1">
               <div className="flex flex-wrap items-baseline gap-x-3">
                 <Link href={`/games/voice/${r.id}`} className="font-medium underline">
-                  {t(`scene.${r.scene}`)}
+                  {r.scene && t(`scene.${r.scene}`)}
                 </Link>
                 <span className="opacity-70">
                   {languageName(r.language)} · {date(r.created_at)} ·{" "}

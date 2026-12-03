@@ -589,7 +589,7 @@ function Recordings({ token }: { token: string }) {
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
               <span className="font-semibold">#{item.id}</span>
               <span className="text-xs opacity-60">
-                {item.language} · {item.scene} · {item.duration_s} s
+                {item.language} · {item.scene ?? "archive"} · {item.duration_s} s
               </span>
               <span className="opacity-80">{item.author}</span>
               <span className="text-xs opacity-60">

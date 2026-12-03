@@ -215,7 +215,9 @@
     "own": "Les mots ajoutés par les éditeurs, les brouillons et les traductions automatiques de Dialectio sont protégés par le droit d'auteur (tous droits réservés). Les contributions des visiteurs sont publiées avec leur autorisation.",
     "descriptions": "Descriptions",
     "scenesTitle": "Images du jeu",
-    "scenes": "Les images de « D’où vient cette voix ? » sont des illustrations propres à Dialectio, versées dans le domaine public (CC0 1.0) : chacun peut les utiliser librement sans citer l’auteur."
+    "scenes": "Les images de « D’où vient cette voix ? » sont des illustrations propres à Dialectio, versées dans le domaine public (CC0 1.0) : chacun peut les utiliser librement sans citer l’auteur.",
+    "archiveTitle": "Enregistrements d’une archive ouverte",
+    "archive": "Certains enregistrements de « D’où vient cette voix ? » sont des extraits de vidéos Wikitongues sur Wikimedia Commons (CC0, CC BY ou CC BY-SA ; la licence figure sous chaque enregistrement). Nous coupons un extrait sans le nom ni la ville de la personne ; la vidéo complète et sa description s’ouvrent après votre réponse."
   },
   "Privacy": {
     "title": "Politique de confidentialité",
@@ -846,6 +848,9 @@
         "name": "Connaisseur du terroir",
         "text": "10 marques à moins de 100 km pour des enregistrements d'une région."
       }
-    }
+    },
+    "archiveCard": "Un enregistrement d’une archive ouverte : quelqu’un parle de lui dans sa langue. D’où vient-il ?",
+    "credit": "Enregistrement : {author}",
+    "archiveSource": "L’enregistrement complet et sa description (Wikimedia Commons)"
   }
 }

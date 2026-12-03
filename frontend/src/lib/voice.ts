@@ -44,12 +44,17 @@ export const placeName = (names: Names, locale: string) =>
 
 export const sceneImage = (scene: string) => `/scenes/${scene}.svg`;
 
+/** Whom an archive recording (Wikitongues) is credited to */
+export type VoiceCredit = { author: string; license: string; license_url: string | null };
+
 export type VoiceCard = {
   id: number;
   language: VoiceLanguage;
-  scene: string;
+  /** null for an archive recording: the speaker talks about themselves */
+  scene: string | null;
   audio: string;
   duration_s: number;
+  credit?: VoiceCredit | null;
 };
 
 export type VoiceRound = { cards: VoiceCard[] };
@@ -59,6 +64,8 @@ export type VoiceAnswer = {
   lat: number;
   place_names: Names;
   region_names: Names;
+  /** An archive recording's file page: only with the answer, its title names the dialect */
+  source_url?: string | null;
 };
 
 export type VoiceMark = { lng: number; lat: number; distance_km: number; points: number };
@@ -85,7 +92,7 @@ export type RecordingPage = {
 export type MyRecording = {
   id: number;
   language: VoiceLanguage;
-  scene: string;
+  scene: string | null;
   audio: string;
   status: "visible" | "hidden";
   corpus: boolean;

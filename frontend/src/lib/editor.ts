@@ -155,7 +155,7 @@ export const moderateComment = (
 export type ReportedRecording = {
   id: number;
   language: string;
-  scene: string;
+  scene: string | null;
   audio: string;
   duration_s: number;
   author: string;

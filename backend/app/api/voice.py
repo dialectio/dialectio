@@ -234,14 +234,46 @@ def delete_member_recordings(session: Session, user_id: int) -> None:
 # --- playing ---
 
 
+# Licenses of archive recordings (app/importers/voice_archive.py) and their deeds
+LICENSE_URLS = {
+    "CC0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0/",
+    "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+    "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
+}
+
+
+class Credit(BaseModel):
+    """Whom an archive recording is credited to. The file's page comes only with the answer:
+    its title names the dialect."""
+
+    author: str
+    license: str
+    license_url: str | None
+
+
 class Card(BaseModel):
     """A recording as players see it before their mark: no place."""
 
     id: int
     language: str
-    scene: str
+    # None for an archive recording: the speaker talks about themselves
+    scene: str | None
     audio: str
     duration_s: int
+    credit: Credit | None = None
+
+
+def credit_of(recording: VoiceRecording) -> Credit | None:
+    source = recording.source
+    if source is None:
+        return None
+    return Credit(
+        author=recording.credit or source.name,
+        license=source.license,
+        license_url=LICENSE_URLS.get(source.license),
+    )
 
 
 class Round(BaseModel):
@@ -256,6 +288,7 @@ def card(recording: VoiceRecording) -> Card:
         scene=recording.scene,
         audio=audio_url(recording),
         duration_s=recording.duration_s,
+        credit=credit_of(recording),
     )
 
 
@@ -286,7 +319,7 @@ def play_round(
         .limit(ROUND_SIZE)
     )
     if user is not None:
-        query = query.where(VoiceRecording.user_id != user.id)
+        query = query.where(VoiceRecording.user_id.is_distinct_from(user.id))
     recordings = session.scalars(query).all()
     return Round(cards=[card(r) for r in recordings])
 
@@ -304,6 +337,8 @@ class Answer(BaseModel):
     # The settlement's names, else the region's
     place_names: dict[str, str]
     region_names: dict[str, str]
+    # An archive recording's file page (its title tells the dialect, so only with the answer)
+    source_url: str | None = None
 
 
 class Mark(BaseModel):
@@ -330,7 +365,11 @@ def answer_of(recording: VoiceRecording) -> Answer:
     else:
         place = region_names
     return Answer(
-        lng=recording.lng, lat=recording.lat, place_names=place, region_names=region_names
+        lng=recording.lng,
+        lat=recording.lat,
+        place_names=place,
+        region_names=region_names,
+        source_url=recording.source.url if recording.source else None,
     )
 
 
@@ -435,7 +474,7 @@ def recording_page(
 class MyRecording(BaseModel):
     id: int
     language: str
-    scene: str
+    scene: str | None
     audio: str
     status: str
     corpus: bool
@@ -533,7 +572,7 @@ class ReportOut(BaseModel):
 class EditorRecording(BaseModel):
     id: int
     language: str
-    scene: str
+    scene: str | None
     audio: str
     duration_s: int
     author: str
@@ -556,7 +595,7 @@ def editor_recordings(session: SessionDep) -> list[EditorRecording]:
         open_reports.setdefault(report.recording_id, []).append(report)
     rows = session.execute(
         select(VoiceRecording, User.name)
-        .join(User, User.id == VoiceRecording.user_id)
+        .outerjoin(User, User.id == VoiceRecording.user_id)
         .where((VoiceRecording.status == HIDDEN) | VoiceRecording.id.in_(open_reports))
         .order_by(VoiceRecording.created_at.desc())
         .limit(EDITOR_LIMIT)
@@ -568,7 +607,7 @@ def editor_recordings(session: SessionDep) -> list[EditorRecording]:
             scene=recording.scene,
             audio=audio_url(recording),
             duration_s=recording.duration_s,
-            author=name,
+            author=name or recording.credit or "",
             place_names=answer_of(recording).place_names,
             created_at=recording.created_at,
             hidden=recording.status == HIDDEN,

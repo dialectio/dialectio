@@ -137,7 +137,8 @@ def after_guess(
     """A member's new mark (flushed): the speaker's points for a close mark, and the player's
     new achievements."""
     language = recording.language
-    if guess.points >= CLOSE_GUESS_POINTS:
+    # Archive recordings have no member to get the speaker's points
+    if recording.user_id is not None and guess.points >= CLOSE_GUESS_POINTS:
         given = session.scalar(
             select(func.count()).where(
                 ScoreEvent.kind == RECORDING_BONUS, ScoreEvent.ref_id == recording.id
@@ -194,7 +195,8 @@ SETTLE_WEEKS = text(
     INSERT INTO score_event (user_id, kind, language, points, ref_id)
     SELECT r.user_id, '{RECORDING}', r.language, {WEEK_POINTS}, r.id
     FROM voice_recording r
-    WHERE r.status = 'visible' AND r.created_at < now() - interval '7 days'
+    WHERE r.status = 'visible' AND r.user_id IS NOT NULL
+      AND r.created_at < now() - interval '7 days'
       AND NOT EXISTS (
         SELECT 1 FROM score_event e WHERE e.kind = '{RECORDING}' AND e.ref_id = r.id
       )

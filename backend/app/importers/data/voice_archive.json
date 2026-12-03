@@ -1,0 +1,134 @@
+[
+  {
+    "clip": "deu-sebastian-rosenheim",
+    "file": "Bavarian (Wikitongues).ogg",
+    "language": "deu",
+    "geonames": 2915438,
+    "credit": "Wikitongues",
+    "license": "CC BY 3.0",
+    "start": 37.0,
+    "end": 55.0,
+    "note": "Bavarian; grew up in Großkarolinenfeld near Rosenheim. Passage: his flat, holiday, no home places."
+  },
+  {
+    "clip": "deu-carolin-sechsaemterland",
+    "file": "WIKITONGUES- Carolin speaking Bavarian.webm",
+    "language": "deu",
+    "geonames": 2805762,
+    "credit": "Wikitongues, Carolin Wunderlich",
+    "license": "CC BY-SA 4.0",
+    "start": 28.1,
+    "end": 81.7,
+    "note": "North Bavarian of the Sechsämterland (village near the Czech border, placed at Wunsiedel). Passage: skiing, friends, autumn evenings."
+  },
+  {
+    "clip": "deu-fabia-zuerich",
+    "file": "WIKITONGUES- Fabia speaking Swiss German.webm",
+    "language": "deu",
+    "geonames": 2657896,
+    "credit": "Wikitongues",
+    "license": "CC BY 3.0",
+    "start": 30.9,
+    "end": 49.9,
+    "note": "Zurich German. Passage: family words, before she mentions the cantons."
+  },
+  {
+    "clip": "pol-marta-suprasl",
+    "file": "WIKITONGUES- Marta Speaking Polish.webm",
+    "language": "pol",
+    "geonames": 757758,
+    "credit": "Wikitongues",
+    "license": "CC BY 3.0",
+    "start": 80.3,
+    "end": 123.1,
+    "note": "From Supraśl near Białystok. Passage: what home means (says 'w Polsce' only)."
+  },
+  {
+    "clip": "pol-piotr-czerwionka",
+    "file": "WIKITONGUES- Piotr speaking Silesian and English.webm",
+    "language": "pol",
+    "geonames": 3100974,
+    "credit": "Wikitongues, Piotr Usiek",
+    "license": "CC BY-SA 4.0",
+    "start": 20.3,
+    "end": 47.3,
+    "note": "Silesian, Czerwionka-Leszczyny. Passage: learning Spanish and Czech."
+  },
+  {
+    "clip": "fra-bryan-bruxelles",
+    "file": "WIKITONGUES- Bryan speaking French and English.webm",
+    "language": "fra",
+    "geonames": 2800866,
+    "credit": "Wikitongues, Bryan Lammens",
+    "license": "CC BY-SA 4.0",
+    "start": 307.3,
+    "end": 341.3,
+    "note": "Brussels French. Passage: being proud of one's accent."
+  },
+  {
+    "clip": "spa-raul-zaachila",
+    "file": "Raul Speaking Zaachila Zapotec And Spanish.webm",
+    "language": "spa",
+    "geonames": 3514189,
+    "credit": "Wikitongues",
+    "license": "CC BY-SA 4.0",
+    "start": 90.5,
+    "end": 126.5,
+    "note": "Villa de Zaachila, Oaxaca (Spanish with Zapotec words). Passage: market days."
+  },
+  {
+    "clip": "spa-andrea-totonicapan",
+    "file": "WIKITONGUES- Andrea speaking Spanish.webm",
+    "language": "spa",
+    "geonames": 3588258,
+    "credit": "Wikitongues, Daniel Bogre Udell",
+    "license": "CC BY-SA 4.0",
+    "start": 26.3,
+    "end": 47.3,
+    "note": "K'iche' woman from Totonicapán, Guatemala; Spanish was her first language. Passage: relearning her grandparents' language."
+  },
+  {
+    "clip": "spa-azariah-honduras",
+    "file": "WIKITONGUES- Azariah speaking Spanish.webm",
+    "language": "spa",
+    "region": "HND",
+    "credit": "Wikitongues",
+    "license": "CC BY 3.0",
+    "start": 71.1,
+    "end": 92.1,
+    "note": "Honduras (town unknown). Passage: a greeting to all Latinos, after the country is named."
+  },
+  {
+    "clip": "spa-regina-puerto-rico",
+    "file": "WIKITONGUES- Regina speaking Spanish.webm",
+    "language": "spa",
+    "region": "PRI",
+    "credit": "Wikitongues",
+    "license": "CC BY 3.0",
+    "start": 56.9,
+    "end": 99.3,
+    "note": "Puerto Rico (town unknown). Passage: Spanish and English feelings."
+  },
+  {
+    "clip": "eng-james-sheffield",
+    "file": "James speaking West Riding Yorkshire English.webm",
+    "language": "eng",
+    "geonames": 2638077,
+    "credit": "Wikitongues",
+    "license": "CC0",
+    "start": 164.4,
+    "end": 218.4,
+    "note": "Sheffield, Yorkshire dialect. Passage: a Christmas present for his mum."
+  },
+  {
+    "clip": "eng-louis-lafayette",
+    "file": "WIKITONGUES- Louis speaking Louisiana French & English.webm",
+    "language": "eng",
+    "geonames": 4330145,
+    "credit": "Wikitongues",
+    "license": "CC BY 3.0",
+    "start": 188.0,
+    "end": 212.6,
+    "note": "Lafayette, Louisiana (speaks English here). Passage: why he speaks French."
+  }
+]

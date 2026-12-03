@@ -256,3 +256,60 @@ def test_members_discuss_a_recording_and_the_speaker_has_a_badge() -> None:
     # Deleting the recording deletes its discussion
     speaker.delete(path)
     assert guest.get(f"{path}/discussion").status_code == 404
+
+
+def test_archive_recordings_are_credited_and_earn_no_speaker_points() -> None:
+    from app import scores
+    from app.models import Settlement, Source
+
+    player = new_member()
+    with SessionLocal() as session:
+        lviv = session.get(Settlement, settlement(player, "Львів"))
+        source = Source(
+            name=f"Wikitongues: test-{uuid.uuid4().hex[:8]}.webm",
+            url="https://commons.wikimedia.org/wiki/File:Test.webm",
+            license="CC BY-SA 4.0",
+        )
+        recording = VoiceRecording(
+            source=source,
+            credit="Wikitongues, Test Speaker",
+            language="ukr",
+            settlement=lviv,
+            region=lviv.region,
+            lng=LVIV[0],
+            lat=LVIV[1],
+            audio="voice/archive-test.m4a",
+            duration_s=40,
+        )
+        session.add(recording)
+        session.commit()
+        recording_id, source_id = recording.id, source.id
+    try:
+        voter = uuid.uuid4().hex
+        page = player.get(f"/api/voice/recordings/{recording_id}", params={"voter": voter}).json()
+        assert page["card"]["scene"] is None
+        assert page["card"]["credit"] == {
+            "author": "Wikitongues, Test Speaker",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        }
+        assert page["answer"] is None
+        response = player.post(
+            "/api/voice/guesses",
+            json={"recording_id": recording_id, "voter": voter, "lng": LVIV[0], "lat": LVIV[1]},
+        )
+        assert response.status_code == 200, response.text
+        result = response.json()
+        assert result["mark"]["points"] == 110
+        assert result["answer"]["source_url"].startswith("https://commons.wikimedia.org/")
+        with SessionLocal() as session:
+            assert not session.scalars(
+                select(ScoreEvent).where(ScoreEvent.ref_id == recording_id,
+                                         ScoreEvent.kind != "guess")
+            ).all()
+            scores.settle(session)  # no member to credit: nothing to insert, no error
+    finally:
+        with SessionLocal() as session:
+            session.execute(delete(VoiceRecording).where(VoiceRecording.id == recording_id))
+            session.execute(delete(Source).where(Source.id == source_id))
+            session.commit()

@@ -71,18 +71,39 @@ export function LanguagePicker({
   );
 }
 
-/** The picture and the voice describing it. */
+/** The picture and the voice describing it; an archive recording has no picture but a credit. */
 export function VoiceCardView({ card }: { card: VoiceCard }) {
   const t = useTranslations("Voice");
   return (
     <div className="space-y-2">
-      {/* eslint-disable-next-line @next/next/no-img-element -- a small static SVG */}
-      <img
-        src={sceneImage(card.scene)}
-        alt={t(`scene.${card.scene}`)}
-        className="aspect-[8/5] w-full rounded-lg border border-black/10 dark:border-white/15"
-      />
+      {card.scene ? (
+        /* eslint-disable-next-line @next/next/no-img-element -- a small static SVG */
+        <img
+          src={sceneImage(card.scene)}
+          alt={t(`scene.${card.scene}`)}
+          className="aspect-[8/5] w-full rounded-lg border border-black/10 dark:border-white/15"
+        />
+      ) : (
+        <div className="flex items-center gap-3 rounded-lg border border-sky-500/30 bg-sky-500/5 p-4">
+          <span aria-hidden="true" className="text-3xl">
+            🎧
+          </span>
+          <p className="text-sm">{t("archiveCard")}</p>
+        </div>
+      )}
       <audio key={card.id} controls preload="none" src={audioUrl(card.audio)} className="w-full" />
+      {card.credit && (
+        <p className="text-xs opacity-70">
+          {t("credit", { author: card.credit.author })} ·{" "}
+          {card.credit.license_url ? (
+            <a href={card.credit.license_url} target="_blank" rel="noopener noreferrer" className="underline">
+              {card.credit.license}
+            </a>
+          ) : (
+            card.credit.license
+          )}
+        </p>
+      )}
     </div>
   );
 }
@@ -106,6 +127,13 @@ export function ResultLine({ result }: { result: GuessResult }) {
         </strong>
         {result.repeated && <span className="opacity-70"> · {t("repeated")}</span>}
       </p>
+      {result.answer.source_url && (
+        <p className="text-sm">
+          <a href={result.answer.source_url} target="_blank" rel="noopener noreferrer" className="underline">
+            {t("archiveSource")}
+          </a>
+        </p>
+      )}
       {result.achievements && result.achievements.length > 0 && (
         <div className="mt-2">
           <NewAchievements codes={result.achievements} />

@@ -215,7 +215,9 @@
     "own": "Von der Redaktion hinzugefügte Wörter, Entwürfe und maschinelle Übersetzungen von Dialectio sind urheberrechtlich geschützt (alle Rechte vorbehalten). Beiträge von Besuchern werden mit deren Erlaubnis veröffentlicht.",
     "descriptions": "Beschreibungen",
     "scenesTitle": "Bilder des Spiels",
-    "scenes": "Die Bilder von „Woher kommt diese Stimme?“ sind eigene Illustrationen von Dialectio und gemeinfrei (CC0 1.0): Jeder darf sie ohne Namensnennung frei verwenden."
+    "scenes": "Die Bilder von „Woher kommt diese Stimme?“ sind eigene Illustrationen von Dialectio und gemeinfrei (CC0 1.0): Jeder darf sie ohne Namensnennung frei verwenden.",
+    "archiveTitle": "Aufnahmen aus einem offenen Archiv",
+    "archive": "Einige Aufnahmen in „Woher kommt diese Stimme?“ sind Ausschnitte aus Wikitongues-Videos auf Wikimedia Commons (CC0, CC BY oder CC BY-SA; die Lizenz steht unter jeder Aufnahme). Wir schneiden einen Ausschnitt ohne Namen und Heimatort der Person aus; das ganze Video mit Beschreibung öffnet sich nach deiner Antwort."
   },
   "Privacy": {
     "title": "Datenschutzerklärung",
@@ -846,6 +848,9 @@
         "name": "Ortskundig",
         "text": "10 Markierungen näher als 100 km bei Aufnahmen aus einer Region."
       }
-    }
+    },
+    "archiveCard": "Eine Aufnahme aus einem offenen Archiv: Jemand erzählt in der eigenen Sprache von sich. Woher kommt die Person?",
+    "credit": "Aufnahme: {author}",
+    "archiveSource": "Die ganze Aufnahme mit Beschreibung (Wikimedia Commons)"
   }
 }

@@ -21,7 +21,7 @@ from sqlalchemy import (
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.models.base import Base
-from app.models.lexicon import Region
+from app.models.lexicon import Region, Source
 from app.models.places import Settlement
 
 # The languages the game is played in: the interface languages
@@ -37,17 +37,27 @@ ACHIEVEMENT = "achievement"
 
 
 class VoiceRecording(Base):
-    """A member describing a scene in their own words, and where they are from."""
+    """A member describing a scene in their own words, and where they are from; or a passage of
+    an openly licensed archive recording (Wikitongues on Wikimedia Commons, app/importers/
+    voice_archive.py) with its source, without a member or a scene."""
 
     __tablename__ = "voice_recording"
+    __table_args__ = (
+        CheckConstraint("(user_id IS NULL) <> (source_id IS NULL)", name="member_or_source"),
+    )
 
     id: Mapped[int] = mapped_column(primary_key=True)
     # Deleting the account deletes the member's recordings (the files go with them)
-    user_id: Mapped[int] = mapped_column(ForeignKey("app_user.id", ondelete="CASCADE"), index=True)
+    user_id: Mapped[int | None] = mapped_column(
+        ForeignKey("app_user.id", ondelete="CASCADE"), index=True
+    )
+    # An archive recording: the file it is cut from (name, url, license) and whom to credit
+    source_id: Mapped[int | None] = mapped_column(ForeignKey("source.id"))
+    credit: Mapped[str | None] = mapped_column(String(300))
     # One of VOICE_LANGUAGES
     language: Mapped[str] = mapped_column(String(3), index=True)
-    # The picture they describe: frontend/public/scenes/<scene>.svg
-    scene: Mapped[str] = mapped_column(String(40))
+    # The picture they describe: frontend/public/scenes/<scene>.svg (none in archive recordings)
+    scene: Mapped[str | None] = mapped_column(String(40))
     # Where the speaker is from: a settlement, else only its oblast or country
     settlement_id: Mapped[int | None] = mapped_column(
         ForeignKey("settlement.id", ondelete="SET NULL")
@@ -69,6 +79,7 @@ class VoiceRecording(Base):
 
     settlement: Mapped[Settlement | None] = relationship()
     region: Mapped[Region] = relationship()
+    source: Mapped[Source | None] = relationship()
 
 
 class RecordingReport(Base):

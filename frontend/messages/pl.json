@@ -215,7 +215,9 @@
     "own": "Słowa dodane przez redaktorów, szkice i tłumaczenia automatyczne Dialectio są chronione prawem autorskim (wszelkie prawa zastrzeżone). Zgłoszenia odwiedzających są publikowane za ich zgodą.",
     "descriptions": "Opisów",
     "scenesTitle": "Obrazki gry",
-    "scenes": "Obrazki gry „Skąd jest ten głos?” to własne ilustracje Dialectio, przekazane do domeny publicznej (CC0 1.0): można ich swobodnie używać bez podawania autora."
+    "scenes": "Obrazki gry „Skąd jest ten głos?” to własne ilustracje Dialectio, przekazane do domeny publicznej (CC0 1.0): można ich swobodnie używać bez podawania autora.",
+    "archiveTitle": "Nagrania z otwartego archiwum",
+    "archive": "Część nagrań w grze „Skąd jest ten głos?” to fragmenty filmów Wikitongues z Wikimedia Commons (CC0, CC BY lub CC BY-SA; licencja jest podana pod każdym nagraniem). Wycinamy fragment bez imienia i miejscowości mówcy; cały film z opisem otwiera się po odpowiedzi."
   },
   "Privacy": {
     "title": "Polityka prywatności",
@@ -846,6 +848,9 @@
         "name": "Znawca regionu",
         "text": "10 znaczników bliżej niż 100 km dla nagrań z jednego regionu."
       }
-    }
+    },
+    "archiveCard": "Nagranie z otwartego archiwum: ktoś opowiada o sobie w swoim języku. Skąd pochodzi?",
+    "credit": "Nagranie: {author}",
+    "archiveSource": "Całe nagranie z opisem (Wikimedia Commons)"
   }
 }
