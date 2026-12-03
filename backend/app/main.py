@@ -57,6 +57,7 @@ app.include_router(false_friends.router)
 app.include_router(community.router)
 app.include_router(points.router)
 app.include_router(voice.router)
+app.include_router(voice.editor_router)
 
 app.add_middleware(GZipMiddleware, minimum_size=1000)
 app.add_middleware(

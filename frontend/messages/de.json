@@ -107,7 +107,11 @@
     "commentHide": "hide",
     "commentRestore": "show and close the reports",
     "commentDelete": "delete",
-    "guest": "guest"
+    "guest": "guest",
+    "recordings": "Reported or hidden voice recordings ({count})",
+    "recordingComment": "Recording #{id}",
+    "openRecording": "recording page",
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
   },
   "Word": {
     "title": "{word} in verschiedenen Sprachen — Schreibung und Aussprache | Dialectio",
@@ -681,8 +685,12 @@
     "reports": "Meldungen: {count}",
     "badge": {
       "expert": "Experte",
-      "editor": "Redaktion"
-    }
+      "editor": "Redaktion",
+      "speaker": "Sprecher·in"
+    },
+    "titleRecording": "Diskussion der Aufnahme",
+    "noCommentsRecording": "Noch hat niemand geschrieben. Woher kommt die Person deiner Meinung nach, und woran hast du es gehört?",
+    "placeholderRecording": "Welche Wörter oder Laute haben den Ort verraten? Schreib in jeder Sprache."
   },
   "Points": {
     "close": "Schließen",
@@ -765,6 +773,19 @@
     "notFound": "Aufnahme nicht gefunden: Sie wurde vielleicht gelöscht.",
     "guesses": "{count, plural, =0 {noch niemand hat geraten} one {# Mal geraten} other {# Mal geraten}}",
     "average": "im Schnitt {km} km",
-    "mine": "Das ist deine Aufnahme: {place}."
+    "mine": "Das ist deine Aufnahme: {place}.",
+    "report": "Melden",
+    "reportReason": "Was stimmt nicht? (fremde Stimme, Name oder Adresse, Beleidigung…)",
+    "reportSend": "Meldung senden",
+    "reported": "Danke, wir haben die Meldung erhalten.",
+    "cancel": "Abbrechen",
+    "delete": "Aufnahme löschen",
+    "deleteConfirm": "Diese Aufnahme endgültig löschen? Audio, Markierungen der Spieler und die Diskussion verschwinden.",
+    "hiddenNote": "Die Aufnahme ist nach Meldungen oder von der Redaktion ausgeblendet: Spieler sehen sie erst, wenn die Redaktion sie geprüft hat.",
+    "hiddenShort": "ausgeblendet",
+    "discussionTitle": "Diskussion",
+    "profileTitle": "„Woher kommt diese Stimme?“",
+    "profilePoints": "Deine Punkte: {points}",
+    "noRecordings": "Du hast deine Stimme noch nicht aufgenommen."
   }
 }

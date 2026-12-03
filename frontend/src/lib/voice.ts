@@ -71,6 +71,8 @@ export type RecordingPage = {
   answer: VoiceAnswer | null;
   mark: VoiceMark | null;
   mine: boolean;
+  /** Hidden by reports or an editor: only its speaker sees it */
+  hidden: boolean;
   average_km: number | null;
 };
 
@@ -79,7 +81,7 @@ export type MyRecording = {
   language: VoiceLanguage;
   scene: string;
   audio: string;
-  status: string;
+  status: "visible" | "hidden";
   corpus: boolean;
   guesses: number;
   created_at: string;
@@ -134,3 +136,15 @@ export async function deleteRecording(id: number) {
 export const listMyRecordings = () => call<MyRecording[]>("/api/voice/mine");
 
 export const getMyScore = () => call<MyScore | null>("/api/voice/score");
+
+/** Members report as themselves (the cookie), guests with their browser's id. */
+export function reportRecording(id: number, reason: string) {
+  return fetch(`${API_URL}/api/voice/recordings/${id}/report`, {
+    method: "POST",
+    credentials: "include",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ reason, voter: voterId() }),
+  }).then((response) => {
+    if (!response.ok) throw new Error(`${response.status}`);
+  });
+}

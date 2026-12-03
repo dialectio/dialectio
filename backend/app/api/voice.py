@@ -9,24 +9,51 @@ first mark on a recording is final: the answer is only revealed by it.
 import time
 import uuid
 from collections import defaultdict, deque
+from datetime import datetime
 from typing import Annotated
 
-from fastapi import APIRouter, File, Form, HTTPException, Query, Request, UploadFile, status
+from fastapi import (
+    APIRouter,
+    Depends,
+    File,
+    Form,
+    HTTPException,
+    Query,
+    Request,
+    UploadFile,
+    status,
+)
 from pydantic import BaseModel, Field
 from sqlalchemy import func, select, text
 from sqlalchemy.orm import Session
 
 from app.api.accounts import current_user, require_member
 from app.api.contribute import AUDIO_TYPES, find_place
+from app.api.editor import require_editor
+from app.api.feedback import check_limit
 from app.api.gold import voter_hash
 from app.api.lexicon import SessionDep
 from app.api.points import km_between, region_centers
 from app.config import MEDIA_DIR, MEDIA_URL_PREFIX
-from app.models import VOICE_LANGUAGES, Region, ScoreEvent, User, VoiceGuess, VoiceRecording
+from app.models import (
+    HIDDEN,
+    HIDE_AFTER,
+    VISIBLE,
+    VOICE_LANGUAGES,
+    RecordingReport,
+    Region,
+    ScoreEvent,
+    User,
+    VoiceGuess,
+    VoiceRecording,
+)
 from app.models.voice import GUESS
 from app.turnstile import require_human
 
 router = APIRouter(prefix="/api/voice", tags=["voice"])
+editor_router = APIRouter(
+    prefix="/api/editor/voice", tags=["editor"], dependencies=[Depends(require_editor)]
+)
 
 # The pictures to describe: frontend/public/scenes/<scene>.svg
 SCENES = ("football", "market", "kitchen", "rain")
@@ -35,6 +62,8 @@ MIN_SECONDS, MAX_SECONDS = 5, 90
 MAX_VOICE_BYTES = 3_000_000  # 90 s of compressed speech is well under this
 VOICE_AUDIO_TYPES = {k: v for k, v in AUDIO_TYPES.items() if k != "audio/wav"}
 RECORDINGS_PER_HOUR = 5
+REPORT_LIMIT = (20, 3600)  # reports per IP per hour
+EDITOR_LIMIT = 200
 
 # Points for a mark within each distance (km, on the language's scale)
 STEPS = ((50, 100), (100, 75), (250, 50), (500, 25), (1000, 10))
@@ -242,7 +271,7 @@ def play_round(
         select(VoiceRecording)
         .where(
             VoiceRecording.language == language,
-            VoiceRecording.status == "visible",
+            VoiceRecording.status == VISIBLE,
             VoiceRecording.id.not_in(marked),
         )
         .order_by(func.random() * (1 + guesses))
@@ -298,7 +327,7 @@ def answer_of(recording: VoiceRecording) -> Answer:
 @router.post("/guesses")
 def guess(data: GuessIn, request: Request, session: SessionDep) -> GuessOut:
     recording = session.get(VoiceRecording, data.recording_id)
-    if recording is None or recording.status != "visible":
+    if recording is None or recording.status != VISIBLE:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
     player, user = player_of(request, session, data.voter)
     if user is not None and recording.user_id == user.id:
@@ -353,6 +382,8 @@ class RecordingPage(BaseModel):
     answer: Answer | None
     mark: Mark | None
     mine: bool
+    # Hidden by reports or an editor (only its speaker sees it then)
+    hidden: bool
     # Average distance of the players' marks, once there are some
     average_km: float | None
 
@@ -369,7 +400,7 @@ def recording_page(
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
     player, user = player_of(request, session, voter)
     mine = user is not None and recording.user_id == user.id
-    if recording.status != "visible" and not mine:
+    if recording.status != VISIBLE and not mine:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
     count, average = session.execute(
         select(func.count(VoiceGuess.id), func.avg(VoiceGuess.distance_km)).where(
@@ -392,6 +423,7 @@ def recording_page(
         answer=answer_of(recording) if (mine or own) else None,
         mark=mark,
         mine=mine,
+        hidden=recording.status != VISIBLE,
         average_km=round(average) if average is not None and (mine or own) else None,
     )
 
@@ -454,3 +486,153 @@ def my_score(request: Request, session: SessionDep) -> MyScore | None:
         total=sum(n for _, n in rows),
         by_language={lang: n for lang, n in rows if lang},
     )
+
+
+# --- reports and editors ---
+
+
+class ReportIn(BaseModel):
+    reason: str = Field(default="", max_length=1000)
+    voter: str | None = Field(default=None, min_length=8, max_length=64)  # a guest's browser id
+
+
+@router.post("/recordings/{recording_id}/report", status_code=status.HTTP_204_NO_CONTENT)
+def report_recording(
+    recording_id: int, data: ReportIn, request: Request, session: SessionDep
+) -> None:
+    """Report a recording (someone else's voice, a name, abuse ...). Reporting twice changes
+    nothing; HIDE_AFTER members' reports hide it until an editor decides."""
+    check_limit("recording_report", request, REPORT_LIMIT)
+    recording = session.get(VoiceRecording, recording_id)
+    if recording is None or recording.status != VISIBLE:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
+    member = current_user(request, session)
+    if member is None and not data.voter:
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, "voter")
+    if member is not None and member.id == recording.user_id:
+        raise HTTPException(status.HTTP_403_FORBIDDEN, "own_recording")
+    reporter = voter_hash(f"user:{member.id}" if member else data.voter)
+    exists = session.scalar(
+        select(RecordingReport.id).where(
+            RecordingReport.recording_id == recording.id, RecordingReport.reporter == reporter
+        )
+    )
+    if exists is not None:
+        return
+    session.add(
+        RecordingReport(
+            recording_id=recording.id,
+            reporter=reporter,
+            member=member is not None,
+            reason=data.reason.strip(),
+        )
+    )
+    session.flush()
+    members = session.scalar(
+        select(func.count()).where(
+            RecordingReport.recording_id == recording.id,
+            RecordingReport.member,
+            ~RecordingReport.resolved,
+        )
+    )
+    if members >= HIDE_AFTER:
+        recording.status = HIDDEN
+        recording.hidden_by = "reports"
+    session.commit()
+
+
+class ReportOut(BaseModel):
+    reason: str
+    member: bool
+    created_at: datetime
+
+
+class EditorRecording(BaseModel):
+    id: int
+    language: str
+    scene: str
+    audio: str
+    duration_s: int
+    author: str
+    place_names: dict[str, str]
+    created_at: datetime
+    hidden: bool
+    hidden_by: str | None
+    reports: list[ReportOut]
+
+
+@editor_router.get("/recordings")
+def editor_recordings(session: SessionDep) -> list[EditorRecording]:
+    """Recordings with open reports or hidden, the newest first."""
+    open_reports: dict[int, list[RecordingReport]] = {}
+    for report in session.scalars(
+        select(RecordingReport)
+        .where(~RecordingReport.resolved)
+        .order_by(RecordingReport.created_at)
+    ):
+        open_reports.setdefault(report.recording_id, []).append(report)
+    rows = session.execute(
+        select(VoiceRecording, User.name)
+        .join(User, User.id == VoiceRecording.user_id)
+        .where((VoiceRecording.status == HIDDEN) | VoiceRecording.id.in_(open_reports))
+        .order_by(VoiceRecording.created_at.desc())
+        .limit(EDITOR_LIMIT)
+    ).all()
+    return [
+        EditorRecording(
+            id=recording.id,
+            language=recording.language,
+            scene=recording.scene,
+            audio=audio_url(recording),
+            duration_s=recording.duration_s,
+            author=name,
+            place_names=answer_of(recording).place_names,
+            created_at=recording.created_at,
+            hidden=recording.status == HIDDEN,
+            hidden_by=recording.hidden_by,
+            reports=[
+                ReportOut(reason=r.reason, member=r.member, created_at=r.created_at)
+                for r in open_reports.get(recording.id, [])
+            ],
+        )
+        for recording, name in rows
+    ]
+
+
+def any_recording(session: Session, recording_id: int) -> VoiceRecording:
+    recording = session.get(VoiceRecording, recording_id)
+    if recording is None:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
+    return recording
+
+
+def set_visibility(session: Session, recording: VoiceRecording, hidden: bool) -> None:
+    recording.status = HIDDEN if hidden else VISIBLE
+    recording.hidden_by = "editor" if hidden else None
+    # A decision answers the reports so far
+    for report in session.scalars(
+        select(RecordingReport).where(
+            RecordingReport.recording_id == recording.id, ~RecordingReport.resolved
+        )
+    ):
+        report.resolved = True
+
+
+@editor_router.post("/recordings/{recording_id}/hide", status_code=status.HTTP_204_NO_CONTENT)
+def editor_hide(recording_id: int, session: SessionDep) -> None:
+    set_visibility(session, any_recording(session, recording_id), True)
+    session.commit()
+
+
+@editor_router.post("/recordings/{recording_id}/restore", status_code=status.HTTP_204_NO_CONTENT)
+def editor_restore(recording_id: int, session: SessionDep) -> None:
+    set_visibility(session, any_recording(session, recording_id), False)
+    session.commit()
+
+
+@editor_router.delete("/recordings/{recording_id}", status_code=status.HTTP_204_NO_CONTENT)
+def editor_delete(recording_id: int, session: SessionDep) -> None:
+    recording = any_recording(session, recording_id)
+    delete_audio(recording)
+    session.delete(recording)
+    session.commit()

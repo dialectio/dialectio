@@ -18,6 +18,7 @@ import {
   MAX_COMMENT,
   reportComment,
   restoreComment,
+  type Thread,
   type WordCard,
   type WordComment,
 } from "@/lib/discussion";
@@ -293,16 +294,19 @@ function CommentItem({
 }
 
 /**
- * The discussion of a word (one form): its card, members' comments in any language, and a box
- * to write one. Guests read and report; members write, answer, edit and delete their own.
+ * The discussion of a word (one form) or of a voice recording: a word's card, members' comments
+ * in any language, and a box to write one. Guests read and report; members write, answer, edit
+ * and delete their own.
  */
 export default function Discussion({
-  formId,
+  thread,
   onCount,
+  className = "mt-2 text-xs",
 }: {
-  formId: number;
+  thread: Thread;
   /** The number of visible comments, after loading or a change */
-  onCount: (count: number) => void;
+  onCount?: (count: number) => void;
+  className?: string;
 }) {
   const t = useTranslations("Discussion");
   const { member } = useAccount();
@@ -316,14 +320,17 @@ export default function Discussion({
   const [sending, setSending] = useState(false);
   const [problem, setProblem] = useState<Problem>(null);
 
+  const recording = !("formId" in thread);
+  const threadKey = "formId" in thread ? `form:${thread.formId}` : `rec:${thread.recordingId}`;
+
   const show = (next: DiscussionData) => {
     setData(next);
-    onCount(next.comments.filter((c) => !c.hidden).length);
+    onCount?.(next.comments.filter((c) => !c.hidden).length);
   };
 
   useEffect(() => {
     let cancelled = false;
-    getDiscussion(formId)
+    getDiscussion(thread)
       .then((result) => !cancelled && show(result))
       .catch(() => !cancelled && setLoadError(true));
     return () => {
@@ -331,7 +338,7 @@ export default function Discussion({
     };
     // `member`: signing in shows the member's own comments and moderation
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [formId, member?.id]);
+  }, [threadKey, member?.id]);
 
   const send = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -339,7 +346,7 @@ export default function Discussion({
     setSending(true);
     setProblem(null);
     try {
-      show(await addComment(formId, body.trim(), replyTo?.id ?? null, captcha));
+      show(await addComment(thread, body.trim(), replyTo?.id ?? null, captcha));
       setBody("");
       setReplyTo(null);
     } catch (error) {
@@ -351,14 +358,14 @@ export default function Discussion({
     }
   };
 
-  if (loadError) return <p className="mt-2 text-xs text-red-600">{t("error")}</p>;
-  if (!data) return <p className="mt-2 text-xs opacity-60">{t("loading")}</p>;
+  if (loadError) return <p className={`${className} text-red-600`}>{t("error")}</p>;
+  if (!data) return <p className={`${className} opacity-60`}>{t("loading")}</p>;
 
   return (
-    <section aria-label={t("title")} className="mt-2 space-y-2 text-xs">
-      <Card card={data.card} />
+    <section aria-label={t(recording ? "titleRecording" : "title")} className={`${className} space-y-2`}>
+      {data.card && <Card card={data.card} />}
       {data.comments.length === 0 ? (
-        <p className="opacity-60">{t("noComments")}</p>
+        <p className="opacity-60">{t(recording ? "noCommentsRecording" : "noComments")}</p>
       ) : (
         <ul>
           {data.comments.map((comment) => (
@@ -391,8 +398,8 @@ export default function Discussion({
             onChange={(e) => setBody(e.target.value)}
             maxLength={MAX_COMMENT}
             rows={3}
-            placeholder={t("placeholder")}
-            aria-label={t("placeholder")}
+            placeholder={t(recording ? "placeholderRecording" : "placeholder")}
+            aria-label={t(recording ? "placeholderRecording" : "placeholder")}
             className="w-full rounded border border-black/15 bg-transparent px-2 py-1.5 text-sm dark:border-white/20"
           />
           {body.trim() && <Captcha onToken={setCaptcha} resetKey={captchaRound} />}

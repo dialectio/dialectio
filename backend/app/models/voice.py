@@ -14,6 +14,7 @@ from sqlalchemy import (
     ForeignKey,
     Integer,
     String,
+    Text,
     UniqueConstraint,
     func,
 )
@@ -60,12 +61,32 @@ class VoiceRecording(Base):
     duration_s: Mapped[int] = mapped_column(Integer)
     # visible, or hidden (by reports or an editor)
     status: Mapped[str] = mapped_column(String(10), default="visible", server_default="visible")
+    # Who hid it: "editor" or "reports"
+    hidden_by: Mapped[str | None] = mapped_column(String(30))
     # The speaker allows the recording in the open corpus (CC BY 4.0)
     corpus: Mapped[bool] = mapped_column(Boolean, default=False, server_default="false")
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
     settlement: Mapped[Settlement | None] = relationship()
     region: Mapped[Region] = relationship()
+
+
+class RecordingReport(Base):
+    """A report of a recording (someone else's voice, a name or address, abuse ...), hashed like
+    votes. HIDE_AFTER members' reports hide it until an editor decides."""
+
+    __tablename__ = "recording_report"
+    __table_args__ = (UniqueConstraint("recording_id", "reporter"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    recording_id: Mapped[int] = mapped_column(
+        ForeignKey("voice_recording.id", ondelete="CASCADE"), index=True
+    )
+    reporter: Mapped[str] = mapped_column(String(64))
+    member: Mapped[bool] = mapped_column(Boolean, default=False, server_default="false")
+    reason: Mapped[str] = mapped_column(Text, default="", server_default="")
+    resolved: Mapped[bool] = mapped_column(Boolean, default=False, server_default="false")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
 
 class VoiceGuess(Base):

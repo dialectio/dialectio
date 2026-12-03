@@ -1,4 +1,5 @@
-"""Discussions: members' comments on a word (a form, i.e. the word in one language or dialect).
+"""Discussions: members' comments on a word (a form, i.e. the word in one language or dialect)
+or on a recording of the voice game.
 
 Comments show at once. Anyone can report one (the EU Digital Services Act asks for a way to
 flag illegal content); after HIDE_AFTER reports from different members it is hidden until an
@@ -8,7 +9,16 @@ delete their own. Deleting an account deletes its comments.
 
 from datetime import datetime
 
-from sqlalchemy import Boolean, DateTime, ForeignKey, String, Text, UniqueConstraint, func
+from sqlalchemy import (
+    Boolean,
+    CheckConstraint,
+    DateTime,
+    ForeignKey,
+    String,
+    Text,
+    UniqueConstraint,
+    func,
+)
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.models.base import Base
@@ -22,9 +32,18 @@ MAX_COMMENT = 2000
 
 class Comment(Base):
     __tablename__ = "comment"
+    # A comment is on a word or on a recording, never both
+    __table_args__ = (
+        CheckConstraint("(form_id IS NULL) <> (recording_id IS NULL)", name="one_thread"),
+    )
 
     id: Mapped[int] = mapped_column(primary_key=True)
-    form_id: Mapped[int] = mapped_column(ForeignKey("form.id", ondelete="CASCADE"), index=True)
+    form_id: Mapped[int | None] = mapped_column(
+        ForeignKey("form.id", ondelete="CASCADE"), index=True
+    )
+    recording_id: Mapped[int | None] = mapped_column(
+        ForeignKey("voice_recording.id", ondelete="CASCADE"), index=True
+    )
     user_id: Mapped[int] = mapped_column(ForeignKey("app_user.id", ondelete="CASCADE"), index=True)
     # The comment it answers (shown as a quote); the answer stays if that one is deleted
     reply_to_id: Mapped[int | None] = mapped_column(ForeignKey("comment.id", ondelete="SET NULL"))

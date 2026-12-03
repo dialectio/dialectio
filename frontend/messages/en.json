@@ -107,7 +107,11 @@
     "commentHide": "hide",
     "commentRestore": "show and close the reports",
     "commentDelete": "delete",
-    "guest": "guest"
+    "guest": "guest",
+    "recordings": "Reported or hidden voice recordings ({count})",
+    "recordingComment": "Recording #{id}",
+    "openRecording": "recording page",
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
   },
   "Word": {
     "title": "{word} in different languages — spelling and pronunciation | Dialectio",
@@ -681,8 +685,12 @@
     "reports": "reports: {count}",
     "badge": {
       "expert": "expert",
-      "editor": "editor"
-    }
+      "editor": "editor",
+      "speaker": "speaker"
+    },
+    "titleRecording": "Discussion of the recording",
+    "noCommentsRecording": "No one has written yet. Where do you think the speaker is from, and what gave it away?",
+    "placeholderRecording": "Which words or sounds gave the place away? Write in any language."
   },
   "Points": {
     "close": "Close",
@@ -765,6 +773,19 @@
     "notFound": "Recording not found: it may have been deleted.",
     "guesses": "{count, plural, =0 {nobody has guessed yet} one {guessed # time} other {guessed # times}}",
     "average": "{km} km on average",
-    "mine": "This is your recording: {place}."
+    "mine": "This is your recording: {place}.",
+    "report": "Report",
+    "reportReason": "What is wrong? (someone else's voice, a name or address, abuse…)",
+    "reportSend": "Send the report",
+    "reported": "Thank you, we got the report.",
+    "cancel": "Cancel",
+    "delete": "Delete the recording",
+    "deleteConfirm": "Delete this recording for good? The audio, players' marks and the discussion will be gone.",
+    "hiddenNote": "The recording is hidden after reports or by an editor: players don't see it until an editor reviews it.",
+    "hiddenShort": "hidden",
+    "discussionTitle": "Discussion",
+    "profileTitle": "\"Where is this voice from?\"",
+    "profilePoints": "Your points: {points}",
+    "noRecordings": "You haven't recorded your voice yet."
   }
 }

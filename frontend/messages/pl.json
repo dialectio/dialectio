@@ -107,7 +107,11 @@
     "commentHide": "hide",
     "commentRestore": "show and close the reports",
     "commentDelete": "delete",
-    "guest": "guest"
+    "guest": "guest",
+    "recordings": "Reported or hidden voice recordings ({count})",
+    "recordingComment": "Recording #{id}",
+    "openRecording": "recording page",
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
   },
   "Word": {
     "title": "{word} w różnych językach — pisownia i wymowa | Dialectio",
@@ -681,8 +685,12 @@
     "reports": "zgłoszeń: {count}",
     "badge": {
       "expert": "ekspert",
-      "editor": "redaktor"
-    }
+      "editor": "redaktor",
+      "speaker": "mówca"
+    },
+    "titleRecording": "Dyskusja o nagraniu",
+    "noCommentsRecording": "Nikt jeszcze nie pisał. Skąd według Ciebie jest mówca i co to zdradziło?",
+    "placeholderRecording": "Które słowa lub wymowa zdradziły miejsce? Pisz w dowolnym języku."
   },
   "Points": {
     "close": "Zamknij",
@@ -765,6 +773,19 @@
     "notFound": "Nie znaleziono nagrania: mogło zostać usunięte.",
     "guesses": "{count, plural, =0 {nikt jeszcze nie zgadywał} one {zgadywano # raz} other {zgadywano # razy}}",
     "average": "średnio {km} km",
-    "mine": "To twoje nagranie: {place}."
+    "mine": "To twoje nagranie: {place}.",
+    "report": "Zgłoś",
+    "reportReason": "Co jest nie tak? (cudzy głos, imię lub adres, obelgi…)",
+    "reportSend": "Wyślij zgłoszenie",
+    "reported": "Dziękujemy, otrzymaliśmy zgłoszenie.",
+    "cancel": "Anuluj",
+    "delete": "Usuń nagranie",
+    "deleteConfirm": "Usunąć to nagranie na zawsze? Dźwięk, znaczniki graczy i dyskusja znikną.",
+    "hiddenNote": "Nagranie jest ukryte po zgłoszeniach lub przez redaktora: gracze go nie widzą, dopóki redaktor go nie przejrzy.",
+    "hiddenShort": "ukryte",
+    "discussionTitle": "Dyskusja",
+    "profileTitle": "„Skąd jest ten głos?”",
+    "profilePoints": "Twoje punkty: {points}",
+    "noRecordings": "Nie nagrałeś(-aś) jeszcze swojego głosu."
   }
 }

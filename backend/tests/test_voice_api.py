@@ -176,3 +176,79 @@ def test_deleting_a_recording_or_the_account_deletes_the_file() -> None:
     assert not files[1].exists()
     with SessionLocal() as session:
         assert session.get(VoiceRecording, second) is None
+
+
+TOKEN = "test-token"
+
+
+def test_three_members_reports_hide_a_recording_until_an_editor_decides(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from app.config import settings
+
+    monkeypatch.setattr(settings, "editor_token", TOKEN)
+    speaker = new_member()
+    recording_id = record(speaker, settlement_id=str(settlement(speaker, "Львів")))
+    # The speaker can't report their own; a guest's report only reaches the editors
+    assert speaker.post(f"/api/voice/recordings/{recording_id}/report", json={}).status_code == 403
+    guest = TestClient(app)
+    response = guest.post(
+        f"/api/voice/recordings/{recording_id}/report",
+        json={"voter": "guest-browser-1", "reason": "чужий голос"},
+    )
+    assert response.status_code == 204
+    for _ in range(3):
+        reporter = new_member()
+        reporter.post(f"/api/voice/recordings/{recording_id}/report", json={})
+        reporter.post(f"/api/voice/recordings/{recording_id}/report", json={})  # counts once
+    # Hidden: out of rounds and its page, except for the speaker
+    assert guest.get(
+        f"/api/voice/recordings/{recording_id}", params={"voter": "guest-browser-2"}
+    ).status_code == 404
+    assert speaker.get(
+        f"/api/voice/recordings/{recording_id}", params={"voter": "speaker-browser"}
+    ).status_code == 200
+    assert [r["status"] for r in speaker.get("/api/voice/mine").json()] == ["hidden"]
+
+    editor = {"X-Editor-Token": TOKEN}
+    listed = guest.get("/api/editor/voice/recordings", headers=editor).json()
+    mine = next(r for r in listed if r["id"] == recording_id)
+    assert mine["hidden"] and mine["hidden_by"] == "reports" and len(mine["reports"]) == 4
+    restore = guest.post(f"/api/editor/voice/recordings/{recording_id}/restore", headers=editor)
+    assert restore.status_code == 204
+    assert all(r["id"] != recording_id for r in guest.get(
+        "/api/editor/voice/recordings", headers=editor
+    ).json())
+    assert guest.get(
+        f"/api/voice/recordings/{recording_id}", params={"voter": "guest-browser-2"}
+    ).status_code == 200
+    # An editor deletes it with its file
+    with SessionLocal() as session:
+        audio = session.get(VoiceRecording, recording_id).audio
+    assert (MEDIA_DIR / audio).exists()
+    guest.delete(f"/api/editor/voice/recordings/{recording_id}", headers=editor)
+    assert not (MEDIA_DIR / audio).exists()
+
+
+def test_members_discuss_a_recording_and_the_speaker_has_a_badge() -> None:
+    speaker = new_member()
+    recording_id = record(speaker, region="UA-26")
+    path = f"/api/voice/recordings/{recording_id}"
+    guest = TestClient(app)
+    empty = guest.get(f"{path}/discussion").json()
+    assert empty == {"card": None, "comments": [], "can_moderate": False}
+    assert guest.post(f"{path}/comments", json={"body": "Гуцульщина?"}).status_code == 401
+
+    player = new_member()
+    response = player.post(f"{path}/comments", json={"body": "Гуцульщина?"})
+    assert response.status_code == 201
+    question = response.json()["comments"][0]
+    answer = speaker.post(f"{path}/comments", json={"body": "Так!", "reply_to": question["id"]})
+    comments = answer.json()["comments"]
+    assert [c["badge"] for c in comments] == [None, "speaker"]
+    assert comments[1]["reply_to"]["text"] == "Гуцульщина?"
+    edited = player.patch(f"/api/comments/{question['id']}", json={"body": "Карпати?"})
+    assert edited.status_code == 200 and edited.json()["card"] is None
+    # Deleting the recording deletes its discussion
+    speaker.delete(path)
+    assert guest.get(f"{path}/discussion").status_code == 404

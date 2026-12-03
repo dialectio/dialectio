@@ -107,7 +107,11 @@
     "commentHide": "hide",
     "commentRestore": "show and close the reports",
     "commentDelete": "delete",
-    "guest": "guest"
+    "guest": "guest",
+    "recordings": "Reported or hidden voice recordings ({count})",
+    "recordingComment": "Recording #{id}",
+    "openRecording": "recording page",
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
   },
   "Word": {
     "title": "{word} dans différentes langues — orthographe et prononciation | Dialectio",
@@ -681,8 +685,12 @@
     "reports": "signalements : {count}",
     "badge": {
       "expert": "expert",
-      "editor": "rédaction"
-    }
+      "editor": "rédaction",
+      "speaker": "locuteur·rice"
+    },
+    "titleRecording": "Discussion de l'enregistrement",
+    "noCommentsRecording": "Personne n'a encore écrit. D'où vient la personne selon vous, et qu'est-ce qui l'a trahie ?",
+    "placeholderRecording": "Quels mots ou sons ont trahi l'endroit ? Écrivez dans n'importe quelle langue."
   },
   "Points": {
     "close": "Fermer",
@@ -765,6 +773,19 @@
     "notFound": "Enregistrement introuvable : il a peut-être été supprimé.",
     "guesses": "{count, plural, =0 {personne n’a encore deviné} one {deviné # fois} other {deviné # fois}}",
     "average": "{km} km en moyenne",
-    "mine": "C’est votre enregistrement : {place}."
+    "mine": "C’est votre enregistrement : {place}.",
+    "report": "Signaler",
+    "reportReason": "Quel est le problème ? (voix d'autrui, nom ou adresse, insultes…)",
+    "reportSend": "Envoyer le signalement",
+    "reported": "Merci, nous avons reçu le signalement.",
+    "cancel": "Annuler",
+    "delete": "Supprimer l'enregistrement",
+    "deleteConfirm": "Supprimer définitivement cet enregistrement ? L'audio, les marques des joueurs et la discussion disparaîtront.",
+    "hiddenNote": "L'enregistrement est masqué après des signalements ou par un éditeur : les joueurs ne le voient pas tant qu'un éditeur ne l'a pas examiné.",
+    "hiddenShort": "masqué",
+    "discussionTitle": "Discussion",
+    "profileTitle": "« D'où vient cette voix ? »",
+    "profilePoints": "Vos points : {points}",
+    "noRecordings": "Vous n'avez pas encore enregistré votre voix."
   }
 }

@@ -23,9 +23,12 @@ import {
   type FeedbackItem,
   listConcepts,
   listComments,
+  listRecordings,
   listFeedback,
   moderateComment,
+  moderateRecording,
   type ReportedComment,
+  type ReportedRecording,
   listMissing,
   type MissingSearch,
   listSubmissions,
@@ -35,6 +38,7 @@ import {
   type EditorVariety,
   type Submission,
 } from "@/lib/editor";
+import { audioUrl } from "@/lib/voice";
 import type { WordChange } from "@/lib/expert";
 import { listVoterRegions } from "@/lib/feedback";
 import { VarietySelect } from "@/components/VarietySelect";
@@ -479,8 +483,10 @@ function Comments({ token }: { token: string }) {
         {items.map((item) => (
           <li key={item.id} className="text-sm">
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-              <span className="font-semibold">{item.spelling}</span>
-              <span className="text-xs opacity-60">{item.variety_code}</span>
+              <span className="font-semibold">
+                {item.spelling ?? t("recordingComment", { id: item.recording_id ?? 0 })}
+              </span>
+              {item.variety_code && <span className="text-xs opacity-60">{item.variety_code}</span>}
               <span className="opacity-80">{item.author}</span>
               {item.hidden && (
                 <span className="text-xs text-red-700 dark:text-red-400">
@@ -497,10 +503,113 @@ function Comments({ token }: { token: string }) {
                   {t("openWord")}
                 </a>
               )}
+              {item.recording_id && (
+                <a
+                  href={`/${locale}/games/voice/${item.recording_id}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-xs underline opacity-60"
+                >
+                  {t("openRecording")}
+                </a>
+              )}
             </div>
             <p className="mt-0.5 whitespace-pre-wrap break-words rounded bg-black/5 px-2 py-1 dark:bg-white/10">
               {item.body}
             </p>
+            {item.reports.map((report, i) => (
+              <div key={i} className="mt-0.5 text-xs opacity-80">
+                ⚑ {report.reason || "—"} {report.member ? "" : `(${t("guest")})`}
+              </div>
+            ))}
+            <div className="mt-1 flex gap-4 text-xs">
+              {item.hidden ? (
+                <button type="button" onClick={() => act(item, "restore")} className="underline">
+                  {t("commentRestore")}
+                </button>
+              ) : (
+                <button type="button" onClick={() => act(item, "hide")} className="underline">
+                  {t("commentHide")}
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => act(item, "delete")}
+                className="text-red-700 underline dark:text-red-400"
+              >
+                {t("commentDelete")}
+              </button>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function Recordings({ token }: { token: string }) {
+  const t = useTranslations("Editor");
+  const locale = useLocale();
+  const [items, setItems] = useState<ReportedRecording[]>([]);
+  const [error, setError] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    listRecordings(token)
+      .then((result) => !cancelled && setItems(result))
+      .catch(() => !cancelled && setError(true));
+    return () => {
+      cancelled = true;
+    };
+  }, [token]);
+
+  const act = async (item: ReportedRecording, action: "hide" | "restore" | "delete") => {
+    if (action === "delete" && !window.confirm(t("recordingDeleteConfirm"))) return;
+    setError(false);
+    try {
+      await moderateRecording(token, item.id, action);
+      setItems((all) =>
+        action === "hide"
+          ? all.map((i) => (i.id === item.id ? { ...i, hidden: true, reports: [] } : i))
+          : all.filter((i) => i.id !== item.id),
+      );
+    } catch {
+      setError(true);
+    }
+  };
+
+  if (items.length === 0 && !error) return null;
+  return (
+    <section className="mb-6 rounded-lg border border-violet-500/40 bg-violet-500/5 p-3">
+      <h2 className="mb-2 font-semibold">{t("recordings", { count: items.length })}</h2>
+      {error && <p className="text-sm text-red-600">{t("saveError")}</p>}
+      <ul className="space-y-3">
+        {items.map((item) => (
+          <li key={item.id} className="text-sm">
+            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+              <span className="font-semibold">#{item.id}</span>
+              <span className="text-xs opacity-60">
+                {item.language} · {item.scene} · {item.duration_s} s
+              </span>
+              <span className="opacity-80">{item.author}</span>
+              <span className="text-xs opacity-60">
+                {item.place_names[locale] ?? item.place_names.en}
+              </span>
+              {item.hidden && (
+                <span className="text-xs text-red-700 dark:text-red-400">
+                  {t("commentHidden", { by: item.hidden_by ?? "" })}
+                </span>
+              )}
+              <a
+                href={`/${locale}/games/voice/${item.id}`}
+                target="_blank"
+                rel="noreferrer"
+                className="text-xs underline opacity-60"
+              >
+                {t("openRecording")}
+              </a>
+            </div>
+            <audio controls preload="none" src={audioUrl(item.audio)} className="mt-1 w-full" />
             {item.reports.map((report, i) => (
               <div key={i} className="mt-0.5 text-xs opacity-80">
                 ⚑ {report.reason || "—"} {report.member ? "" : `(${t("guest")})`}
@@ -891,6 +1000,7 @@ export default function WordEditor() {
       {token && !error && <Submissions token={token} />}
       {token && !error && <Feedback token={token} />}
       {token && !error && <Comments token={token} />}
+      {token && !error && <Recordings token={token} />}
       {token && !error && <Missing token={token} />}
       {token && !error && <Experts token={token} />}
       {token && !error && <Changes token={token} />}

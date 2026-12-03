@@ -123,10 +123,12 @@ export type FeedbackItem = {
 /** A comment with open reports, or hidden. */
 export type ReportedComment = {
   id: number;
-  form_id: number;
-  spelling: string;
-  variety_code: string;
+  /** A word's comment has the word, a recording's the recording id */
+  form_id: number | null;
+  spelling: string | null;
+  variety_code: string | null;
   concept_slug: string | null;
+  recording_id: number | null;
   author: string;
   body: string;
   created_at: string;
@@ -146,6 +148,36 @@ export const moderateComment = (
   request<void>(
     token,
     action === "delete" ? `/comments/${id}` : `/comments/${id}/${action}`,
+    { method: action === "delete" ? "DELETE" : "POST" },
+  );
+
+/** A voice recording with open reports, or hidden. */
+export type ReportedRecording = {
+  id: number;
+  language: string;
+  scene: string;
+  audio: string;
+  duration_s: number;
+  author: string;
+  place_names: Record<string, string>;
+  created_at: string;
+  hidden: boolean;
+  /** "editor" or "reports" */
+  hidden_by: string | null;
+  reports: { reason: string; member: boolean; created_at: string }[];
+};
+
+export const listRecordings = (token: string) =>
+  request<ReportedRecording[]>(token, "/voice/recordings");
+
+export const moderateRecording = (
+  token: string,
+  id: number,
+  action: "hide" | "restore" | "delete",
+) =>
+  request<void>(
+    token,
+    action === "delete" ? `/voice/recordings/${id}` : `/voice/recordings/${id}/${action}`,
     { method: action === "delete" ? "DELETE" : "POST" },
   );
 

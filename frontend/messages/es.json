@@ -107,7 +107,11 @@
     "commentHide": "hide",
     "commentRestore": "show and close the reports",
     "commentDelete": "delete",
-    "guest": "guest"
+    "guest": "guest",
+    "recordings": "Reported or hidden voice recordings ({count})",
+    "recordingComment": "Recording #{id}",
+    "openRecording": "recording page",
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
   },
   "Word": {
     "title": "{word} en distintos idiomas — escritura y pronunciación | Dialectio",
@@ -681,8 +685,12 @@
     "reports": "denuncias: {count}",
     "badge": {
       "expert": "experto",
-      "editor": "editor"
-    }
+      "editor": "editor",
+      "speaker": "hablante"
+    },
+    "titleRecording": "Debate de la grabación",
+    "noCommentsRecording": "Nadie ha escrito todavía. ¿De dónde crees que es quien habla y qué te dio la pista?",
+    "placeholderRecording": "¿Qué palabras o sonidos delataron el lugar? Escribe en cualquier idioma."
   },
   "Points": {
     "close": "Cerrar",
@@ -765,6 +773,19 @@
     "notFound": "Grabación no encontrada: puede que se haya borrado.",
     "guesses": "{count, plural, =0 {nadie ha adivinado todavía} one {adivinada # vez} other {adivinada # veces}}",
     "average": "{km} km de media",
-    "mine": "Es tu grabación: {place}."
+    "mine": "Es tu grabación: {place}.",
+    "report": "Denunciar",
+    "reportReason": "¿Qué pasa? (voz de otra persona, nombre o dirección, insultos…)",
+    "reportSend": "Enviar la denuncia",
+    "reported": "Gracias, hemos recibido la denuncia.",
+    "cancel": "Cancelar",
+    "delete": "Eliminar la grabación",
+    "deleteConfirm": "¿Eliminar esta grabación para siempre? Se borrarán el audio, las marcas de los jugadores y el debate.",
+    "hiddenNote": "La grabación está oculta tras denuncias o por un editor: los jugadores no la ven hasta que un editor la revise.",
+    "hiddenShort": "oculta",
+    "discussionTitle": "Debate",
+    "profileTitle": "«¿De dónde es esta voz?»",
+    "profilePoints": "Tus puntos: {points}",
+    "noRecordings": "Aún no has grabado tu voz."
   }
 }
