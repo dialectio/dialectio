@@ -821,6 +821,12 @@
     "leaderboardLink": "clasificación",
     "achievementsTitle": "Logros",
     "myRecordings": "Mis grabaciones",
+    "myGuesses": "Grabaciones que he adivinado",
+    "noGuesses": "Todavía no has adivinado ninguna grabación.",
+    "myGuessesHint": "Escúchalas de nuevo fuera del juego: ya no suman puntos. Las que fallaste te ayudan a entrenar el oído.",
+    "allLanguages": "Todos los idiomas",
+    "worstFirst": "Peores primero",
+    "showMore": "Mostrar más ({count})",
     "resultText": "Escucha cómo habla la gente de distintos lugares y adivina en el mapa de dónde es. ¿Sacarás más puntos?",
     "resultPlay": "Jugar",
     "achievement": {

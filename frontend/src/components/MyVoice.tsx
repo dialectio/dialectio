@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 
 import { AchievementList } from "@/components/Achievements";
+import MyGuesses from "@/components/MyGuesses";
 import { useLanguageName } from "@/components/VoiceGame";
 import { Link } from "@/i18n/navigation";
 import {
@@ -122,6 +123,7 @@ export default function MyVoice() {
       ) : (
         recordings && <p className="text-sm opacity-60">{t("noRecordings")}</p>
       )}
+      <MyGuesses />
       <div className="flex flex-wrap gap-4 text-sm">
         <Link href="/games/voice/record" className="underline">
           {t("recordYours")}

@@ -510,6 +510,41 @@ def my_recordings(request: Request, session: SessionDep) -> list[MyRecording]:
     ]
 
 
+class MyGuess(BaseModel):
+    """A recording the member has marked: to listen to again outside the game."""
+
+    id: int
+    language: str
+    audio: str
+    place_names: dict[str, str]
+    distance_km: int
+    points: int
+    created_at: str
+
+
+@router.get("/my-guesses")
+def my_guesses(request: Request, session: SessionDep) -> list[MyGuess]:
+    member = require_member(request, session)
+    rows = session.execute(
+        select(VoiceGuess, VoiceRecording)
+        .join(VoiceRecording, VoiceRecording.id == VoiceGuess.recording_id)
+        .where(VoiceGuess.player == f"user:{member.id}", VoiceRecording.status == VISIBLE)
+        .order_by(VoiceGuess.created_at.desc(), VoiceGuess.id.desc())
+    ).all()
+    return [
+        MyGuess(
+            id=r.id,
+            language=r.language,
+            audio=audio_url(r),
+            place_names=answer_of(r).place_names,
+            distance_km=round(g.distance_km),
+            points=g.points,
+            created_at=g.created_at.isoformat(),
+        )
+        for g, r in rows
+    ]
+
+
 # --- reports and editors ---
 
 

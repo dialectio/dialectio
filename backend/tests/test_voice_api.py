@@ -136,6 +136,14 @@ def test_members_collect_points_and_never_guess_their_own_recordings() -> None:
     page = speaker.get(f"/api/voice/recordings/{recording_id}", params={"voter": "x" * 8}).json()
     assert page["mine"] and page["guesses"] == 1 and page["answer"] is not None
 
+    # The player finds the recording again in their profile, with the place and their result
+    guesses = player.get("/api/voice/my-guesses").json()
+    assert [(g["id"], g["points"], g["place_names"]["uk"]) for g in guesses] == [
+        (recording_id, 110, "Львівська область")
+    ]
+    assert speaker.get("/api/voice/my-guesses").json() == []
+    assert TestClient(app).get("/api/voice/my-guesses").status_code == 401
+
 
 def test_recording_needs_a_member_consent_and_a_place() -> None:
     guest = TestClient(app)

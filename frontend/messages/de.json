@@ -821,6 +821,12 @@
     "leaderboardLink": "Rangliste",
     "achievementsTitle": "Abzeichen",
     "myRecordings": "Meine Aufnahmen",
+    "myGuesses": "Aufnahmen, die ich geraten habe",
+    "noGuesses": "Du hast noch keine Aufnahme geraten.",
+    "myGuessesHint": "Hör sie dir außerhalb des Spiels noch einmal an: Punkte gibt es dafür nicht mehr. Die, bei denen du danebenlagst, schulen dein Ohr.",
+    "allLanguages": "Alle Sprachen",
+    "worstFirst": "Schlechteste zuerst",
+    "showMore": "Mehr zeigen ({count})",
     "resultText": "Hör zu, wie Menschen aus verschiedenen Gegenden sprechen, und rate auf der Karte, woher sie kommen. Schaffst du mehr?",
     "resultPlay": "Spielen",
     "achievement": {

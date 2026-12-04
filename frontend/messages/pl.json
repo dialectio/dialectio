@@ -821,6 +821,12 @@
     "leaderboardLink": "ranking",
     "achievementsTitle": "Odznaki",
     "myRecordings": "Moje nagrania",
+    "myGuesses": "Nagrania, które zgadywałem(-am)",
+    "noGuesses": "Nie zgadywałeś(-aś) jeszcze żadnego nagrania.",
+    "myGuessesHint": "Posłuchaj ponownie poza grą: punkty nie są już naliczane. Nagrania, przy których się pomyliłeś(-aś), pomogą wyćwiczyć słuch.",
+    "allLanguages": "Wszystkie języki",
+    "worstFirst": "Najpierw najgorsze",
+    "showMore": "Pokaż więcej ({count})",
     "resultText": "Posłuchaj, jak mówią ludzie z różnych stron, i zgadnij na mapie, skąd są. Zdobędziesz więcej?",
     "resultPlay": "Zagraj",
     "achievement": {

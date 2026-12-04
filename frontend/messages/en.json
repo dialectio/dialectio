@@ -821,6 +821,12 @@
     "leaderboardLink": "leaderboard",
     "achievementsTitle": "Achievements",
     "myRecordings": "My recordings",
+    "myGuesses": "Recordings I have marked",
+    "noGuesses": "You haven't marked any recording yet.",
+    "myGuessesHint": "Listen again outside the game: no more points. The ones you missed help train your ear.",
+    "allLanguages": "All languages",
+    "worstFirst": "Worst first",
+    "showMore": "Show more ({count})",
     "resultText": "Listen to how people from different places speak and guess on the map where they are from. Can you score more?",
     "resultPlay": "Play",
     "achievement": {

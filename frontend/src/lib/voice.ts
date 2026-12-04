@@ -167,6 +167,19 @@ export async function deleteRecording(id: number) {
 
 export const listMyRecordings = () => call<MyRecording[]>("/api/voice/mine");
 
+/** A recording the member has marked (to listen to again outside the game) */
+export type MyGuess = {
+  id: number;
+  language: VoiceLanguage;
+  audio: string;
+  place_names: Names;
+  distance_km: number;
+  points: number;
+  created_at: string;
+};
+
+export const listMyGuesses = () => call<MyGuess[]>("/api/voice/my-guesses");
+
 export const getMyScore = () => call<MyScore | null>("/api/scores/mine");
 
 export function getLeaderboard(period: "week" | "all", language: VoiceLanguage | null) {

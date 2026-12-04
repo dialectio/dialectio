@@ -821,6 +821,12 @@
     "leaderboardLink": "classement",
     "achievementsTitle": "Badges",
     "myRecordings": "Mes enregistrements",
+    "myGuesses": "Enregistrements que j’ai devinés",
+    "noGuesses": "Vous n’avez encore deviné aucun enregistrement.",
+    "myGuessesHint": "Réécoutez-les hors du jeu : ils ne rapportent plus de points. Ceux que vous avez manqués entraînent votre oreille.",
+    "allLanguages": "Toutes les langues",
+    "worstFirst": "Les pires d’abord",
+    "showMore": "Afficher plus ({count})",
     "resultText": "Écoutez comment parlent des gens de différents endroits et devinez sur la carte d'où ils viennent. Ferez-vous mieux ?",
     "resultPlay": "Jouer",
     "achievement": {
