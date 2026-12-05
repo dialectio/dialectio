@@ -48,7 +48,7 @@ export default function MobileMenu({
               key={page}
               href={`/${page}`}
               className={`block rounded-md px-3 py-2 text-sm hover:bg-black/5 dark:hover:bg-white/10 ${
-                page === "check"
+                page === "games"
                   ? "font-semibold text-violet-700 dark:text-violet-300"
                   : ""
               }`}

@@ -107,7 +107,11 @@
     "commentHide": "hide",
     "commentRestore": "show and close the reports",
     "commentDelete": "delete",
-    "guest": "guest"
+    "guest": "guest",
+    "recordings": "Reported or hidden voice recordings ({count})",
+    "recordingComment": "Recording #{id}",
+    "openRecording": "recording page",
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
   },
   "Word": {
     "title": "{word} in verschiedenen Sprachen — Schreibung und Aussprache | Dialectio",
@@ -175,7 +179,8 @@
     "false-friends": "Falsche Freunde",
     "community": "Gemeinschaft",
     "menu": "Menü",
-    "support": "Unterstützen"
+    "support": "Unterstützen",
+    "games": "Spiele"
   },
   "About": {
     "title": "Über das Projekt",
@@ -208,12 +213,16 @@
     "tts": "Wo es keine echte Aufnahme gibt, wird die Aussprache mit Piper synthetisiert, nur mit Stimmen, deren Lizenz das erlaubt. Solche Aufnahmen sind mit TTS gekennzeichnet.",
     "ownTitle": "Eigene Daten von Dialectio",
     "own": "Von der Redaktion hinzugefügte Wörter, Entwürfe und maschinelle Übersetzungen von Dialectio sind urheberrechtlich geschützt (alle Rechte vorbehalten). Beiträge von Besuchern werden mit deren Erlaubnis veröffentlicht.",
-    "descriptions": "Beschreibungen"
+    "descriptions": "Beschreibungen",
+    "scenesTitle": "Bilder des Spiels",
+    "scenes": "Die Bilder von „Woher kommt diese Stimme?“ sind eigene Illustrationen von Dialectio und gemeinfrei (CC0 1.0): Jeder darf sie ohne Namensnennung frei verwenden.",
+    "archiveTitle": "Aufnahmen aus einem offenen Archiv",
+    "archive": "Einige Aufnahmen in „Woher kommt diese Stimme?“ sind Ausschnitte frei lizenzierter Videos auf Wikimedia Commons (Wikitongues-Videos, Wiki-Expeditionen, Regionalfernsehen, Dialektaufnahmen; CC0, CC BY oder CC BY-SA, die Lizenz steht unter jeder Aufnahme). Wir schneiden einen Ausschnitt ohne Namen und Heimatort der Person aus; das ganze Video mit Beschreibung öffnet sich nach deiner Antwort."
   },
   "Privacy": {
     "title": "Datenschutzerklärung",
     "metaDescription": "Welche Daten Dialectio erhebt und wie sie verwendet werden.",
-    "updated": "Stand: 15. November 2026",
+    "updated": "Stand: 3. Dezember 2026",
     "intro": "Dialectio kann ohne Konto genutzt werden. Wir verwenden keine Tracking-Cookies und geben keine Daten an Werbenetzwerke weiter.",
     "contribTitle": "Wenn du ein Wort hinzufügst",
     "contrib": "Wir speichern, was du im Formular eingibst: das Wort, die Sprache oder den Dialekt, den Ort und eine Sprachaufnahme (optional), sowie dass dein Konto den Beitrag geschickt hat. Nach der Prüfung können der Name deines Kontos und der Ort neben dem Wort angezeigt werden. Mit dem Senden erlaubst du Dialectio, den Beitrag zu veröffentlichen.",
@@ -234,7 +243,9 @@
     "accountTitle": "Wenn Sie sich registrieren",
     "account": "Wir speichern Ihre E-Mail-Adresse, Ihren Namen und einen Hash Ihres Passworts (das Passwort selbst wird weder gespeichert noch ist es aus dem Hash wiederherstellbar). Wenn Sie sich mit Google anmelden, übermittelt uns Google nur Ihre (bestätigte) E-Mail-Adresse und Ihren Namen; ein Passwort ist dann nicht nötig. Nach der Anmeldung erhält der Browser ein Sitzungs-Cookie, das nur dazu dient, Sie angemeldet zu halten. Ihre Stimmen und Antworten auf Kontrollkarten sind mit dem Konto verknüpft. Das Konto können Sie im Profil löschen: E-Mail, Name und Sitzungen verschwinden sofort, Stimmen bleiben anonym. Die Sprachen und Dialekte in Ihrem Profil und Ihre Sprechertest-Ergebnisse gehören zum Konto und werden mit ihm gelöscht; von Ihnen hinzugefügte Wörter bleiben ohne Ihren Namen auf der Website. E-Mails (Bestätigung der Adresse, neues Passwort, Anmeldelinks) versenden wir über Brevo (Sendinblue SAS, Frankreich): Der Dienst erhält nur Ihre Adresse und die E-Mail selbst. Wenn Sie sich als Experte bewerben, speichern wir den Text des Antrags; was Experten an Wörtern ändern, steht mit ihrem Namen im Änderungsprotokoll.",
     "commentsTitle": "Diskussionen zu Wörtern",
-    "comments": "Kommentare in den Diskussionen zu Wörtern sind öffentlich: Alle sehen sie mit dem Namen aus deinem Profil und dem Datum. Du kannst deinen Kommentar bearbeiten oder löschen; mit dem Konto werden alle deine Kommentare gelöscht. Meldungen zu Kommentaren speichern wir mit einem Hash der Kennung der meldenden Person (nicht mit dem Namen), damit niemand doppelt meldet."
+    "comments": "Kommentare in den Diskussionen zu Wörtern sind öffentlich: Alle sehen sie mit dem Namen aus deinem Profil und dem Datum. Du kannst deinen Kommentar bearbeiten oder löschen; mit dem Konto werden alle deine Kommentare gelöscht. Meldungen zu Kommentaren speichern wir mit einem Hash der Kennung der meldenden Person (nicht mit dem Namen), damit niemand doppelt meldet.",
+    "voiceTitle": "Sprachaufnahmen im Spiel „Woher kommt diese Stimme?“",
+    "voice": "Wenn du deine Stimme aufnimmst, speichern wir die Aufnahme, die Sprache, das Bild und den angegebenen Ort (einen Ort oder nur die Region bzw. das Land; „Ich bin gerade hier“ rundet den Ort wie bei Wörtern). Spieler hören die Aufnahme ohne deinen Namen und sehen den Ort erst nach ihrer eigenen Markierung; dein Name erscheint nur, wenn du selbst in der Diskussion der Aufnahme schreibst. Markierungen der Spieler speichern wir mit der Mitgliedsnummer oder einem Hash der Browser-Kennung eines Gastes. Die Aufnahme bleibt gespeichert, bis du sie (im Profil) oder dein Konto löschst: dann verschwinden auch die Audiodatei, die Markierungen und die Diskussion. In das offene Korpus gesprochener Sprache (CC BY 4.0) kommt eine Aufnahme nur mit deiner gesonderten Einwilligung, ohne Namen und Konto: Audio, Sprache, Region und Bild. Nach dem Löschen nehmen wir die Aufnahme nicht mehr in spätere Ausgaben des Korpus auf, können aber früher heruntergeladene Kopien nicht zurückholen. Punkte und Auszeichnungen von Mitgliedern erscheinen in der Bestenliste unter ihrem Profilnamen; im Profil kannst du dich ausblenden."
   },
   "Home": {
     "heading": "Karte der Dialekte und Sprachen",
@@ -246,7 +257,9 @@
     "dialectsHint": "Ein Begriff, verschiedene Wörter in Deutschland, Österreich und der Schweiz.",
     "gameTitle": "Spiel: Wörter prüfen",
     "gameText": "Sagt man so oder nicht? Ein Klick pro Wort hilft der Karte.",
-    "gamePlay": "Spielen"
+    "gamePlay": "Spielen",
+    "voiceTitle": "Spiel „Woher kommt diese Stimme?“",
+    "voiceText": "Hör zu, wie jemand ein Bild beschreibt, und tippe auf der Karte, woher die Person kommt."
   },
   "Dialects": {
     "title": "Dialekte und Regionalsprachen",
@@ -370,7 +383,7 @@
   "Terms": {
     "title": "Nutzungsbedingungen",
     "metaDescription": "Regeln für die Nutzung von Dialectio: Daten, Beiträge, Haftung.",
-    "updated": "Stand: 15. November 2026",
+    "updated": "Stand: 3. Dezember 2026",
     "serviceTitle": "Was Dialectio ist",
     "service": "Dialectio ist eine populärwissenschaftliche Website, die auf einer Karte zeigt, wie Wörter in verschiedenen Sprachen und Dialekten klingen. Ein Teil der Wörter wurde automatisch gesammelt oder sind ungeprüfte Entwürfe (Zeichen „≈“), daher können die Daten Fehler enthalten. Die Website ersetzt kein Wörterbuch und kein wissenschaftliches Nachschlagewerk.",
     "contentTitle": "Nutzung der Inhalte",
@@ -385,7 +398,9 @@
     "changes": "Wir können diese Bedingungen aktualisieren; das Datum der letzten Änderung steht oben auf der Seite.",
     "contact": "Fragen und Beschwerden: <link>dialectio.team@gmail.com</link>.",
     "discussionsTitle": "Diskussionen",
-    "discussions": "In den Diskussionen schreiben registrierte Mitglieder, in jeder Sprache. Ein Kommentar erscheint sofort, verantwortlich ist sein Autor. Alle können einen Kommentar melden; nach drei Meldungen verschiedener Mitglieder wird er ausgeblendet, bis die Redaktion entscheidet. Redaktion und Experten der Varietät können Kommentare ausblenden oder löschen, die gegen die Verhaltensregeln oder das Gesetz verstoßen."
+    "discussions": "In den Diskussionen schreiben registrierte Mitglieder, in jeder Sprache. Ein Kommentar erscheint sofort, verantwortlich ist sein Autor. Alle können einen Kommentar melden; nach drei Meldungen verschiedener Mitglieder wird er ausgeblendet, bis die Redaktion entscheidet. Redaktion und Experten der Varietät können Kommentare ausblenden oder löschen, die gegen die Verhaltensregeln oder das Gesetz verstoßen.",
+    "voiceTitle": "Sprachaufnahmen",
+    "voice": "Nimm nur deine eigene Stimme auf und nur, wenn du mindestens 16 Jahre alt bist. Nenne keine Namen, Adressen oder Telefonnummern und nimm keine fremden Stimmen, keine Musik und keine Schimpfwörter auf. Ohne Einwilligung in das Korpus wird eine Aufnahme nur im Spiel auf dieser Website verwendet, und du kannst sie jederzeit löschen. Eine Aufnahme ist sofort im Spiel; nach drei Meldungen von Mitgliedern wird sie bis zur Entscheidung der Redaktion ausgeblendet, und die Redaktion kann Aufnahmen ausblenden oder löschen, die gegen diese Regeln verstoßen. Punkte erhalten nur Mitglieder; bei Manipulation (mehrere Konten, Tipps) können wir Punkte streichen und den Zugang einschränken."
   },
   "Imprint": {
     "title": "Impressum",
@@ -680,12 +695,168 @@
     "reports": "Meldungen: {count}",
     "badge": {
       "expert": "Experte",
-      "editor": "Redaktion"
-    }
+      "editor": "Redaktion",
+      "speaker": "Sprecher·in"
+    },
+    "titleRecording": "Diskussion der Aufnahme",
+    "noCommentsRecording": "Noch hat niemand geschrieben. Woher kommt die Person deiner Meinung nach, und woran hast du es gehört?",
+    "placeholderRecording": "Welche Wörter oder Laute haben den Ort verraten? Schreib in jeder Sprache."
   },
   "Points": {
     "close": "Schließen",
     "people": "{count, plural, =0 {Ohne Mitglied hinzugefügt} one {# Mitglied sagt, man sagt es hier} other {# Mitglieder sagen, man sagt es hier}}",
     "disputed": "Einheimische zweifeln: Einige Leute von hier sagen, dass man es so nicht sagt. Wenn man es bei Ihnen so sagt, klicken Sie auf „Ja“."
+  },
+  "Games": {
+    "title": "Spiele",
+    "metaDescription": "Spiele rund um Sprachen und Dialekte: Errate, woher eine Stimme kommt, und prüfe Wörter.",
+    "intro": "Spiel mit und hilf der Karte: Errate, woher eine Stimme kommt, nimm deinen eigenen Dialekt auf und prüfe Wörter.",
+    "yourScore": "Deine Punkte: {points}",
+    "voiceTitle": "Woher kommt diese Stimme?",
+    "voiceText": "Hör zu, wie jemand ein Bild beschreibt, und markiere auf der Karte, woher die Person kommt.",
+    "recordTitle": "Nimm deine Stimme auf",
+    "recordText": "Beschreib ein Bild so, wie du zu Hause sprichst – und lass die anderen raten, woher du kommst.",
+    "checkTitle": "Wörter prüfen",
+    "checkText": "Sagt man das so oder nicht? Ein Klick pro Wort.",
+    "leaderboardTitle": "Rangliste",
+    "leaderboardMeta": "Die besten Spieler von Dialectio diese Woche und insgesamt: Stimmen raten, Aufnahmen, Wörter prüfen.",
+    "leaderboardText": "Wer Stimmen am besten errät und dem Wörterbuch am meisten hilft: diese Woche und insgesamt.",
+    "thisWeek": "Diese Woche",
+    "allTime": "Insgesamt",
+    "allLanguages": "Alle Sprachen",
+    "leaderboardError": "Die Rangliste konnte nicht geladen werden.",
+    "leaderboardEmpty": "Noch niemand hier. Spiel als Erste·r!",
+    "you": "du",
+    "pointsShort": "{points}",
+    "leaderboardNote": "Punkte: für Markierungen in „Woher kommt diese Stimme?“; Sprecher·innen bekommen +1 für jede Markierung näher als 100 km (bis 50 pro Aufnahme) und +20, wenn die Aufnahme eine Woche im Spiel ist; +1 für eine richtige Antwort in „Wörter prüfen“; +10 für ein angenommenes Wort; +10 für ein Abzeichen. Die Woche beginnt am Montag (Kyjiwer Zeit). Deinen Namen kannst du im Profil ausblenden.",
+    "leaderboardGuest": "Punkte sammeln Mitglieder.",
+    "signIn": "Anmelden oder registrieren"
+  },
+  "Voice": {
+    "title": "Woher kommt diese Stimme?",
+    "metaDescription": "Ein Spiel: Hör zu, wie jemand ein Bild in seinem Dialekt beschreibt, und errate auf der Karte, woher die Person kommt.",
+    "intro": "Hör zu, wie jemand ein Bild in eigenen Worten beschreibt, und setz auf der Karte eine Markierung, woher die Person deiner Meinung nach kommt. Je näher, desto mehr Punkte.",
+    "loading": "Wird geladen…",
+    "error": "Laden fehlgeschlagen.",
+    "again": "Erneut versuchen",
+    "empty": "In dieser Sprache gibt es noch keine Aufnahmen, die du nicht schon gehört hast.",
+    "recordYours": "Nimm deine Stimme auf",
+    "progress": "Aufnahme {n} von {of}",
+    "points": "{points, plural, one {# Punkt} other {# Punkte}}",
+    "seeAnswer": "Grün zeigt, woher die Person kommt, lila ist deine Markierung.",
+    "markHint": "Klick auf die Karte, wo die Person deiner Meinung nach herkommt.",
+    "next": "Weiter",
+    "summary": "Ergebnis",
+    "discuss": "Aufnahme und Diskussion",
+    "answer": "Antworten",
+    "total": "{points, plural, one {# Punkt} other {# Punkte}} für {count, plural, one {# Aufnahme} other {# Aufnahmen}}",
+    "guestHint": "Melde dich an, damit deine Punkte im Profil gespeichert werden.",
+    "signIn": "Anmelden",
+    "playAgain": "Noch eine Runde",
+    "share": "Teilen",
+    "shareText": "Ich habe {points} Punkte bei „Woher kommt diese Stimme?“ auf Dialectio. Schaffst du mehr?",
+    "from": "Die Person kommt aus:",
+    "distance": "{km} km von deiner Markierung",
+    "repeated": "du hattest diese Aufnahme schon beantwortet",
+    "scoringTitle": "So gibt es Punkte",
+    "scoringStep": "bis {km} km — {points}",
+    "scoringCountry": "richtiges Land — noch +{points}",
+    "scoringScale": "Bei Englisch, Spanisch und Französisch sind die Entfernungen größer: Sie werden in größeren Gebieten gesprochen.",
+    "scene": {
+      "football": "Kinder spielen im Hof Fußball",
+      "market": "Markt: Verkäuferin, Kunden, eine Katze unter dem Stand",
+      "kitchen": "Oma backt in der Küche, der Enkel nimmt sich ein Gebäck",
+      "rain": "Regen an der Haltestelle, der Bus spritzt aus einer Pfütze",
+      "winter": "Winter im Dorf: Kinder fahren Schlitten, ein Hund läuft hinterher",
+      "beach": "Am Strand: ein Mädchen baut eine Sandburg, eine Möwe klaut ein Brot",
+      "picnic": "Picknick: der Hund rennt mit den Würstchen davon, ein Mädchen hinterher",
+      "bicycle": "Opa und Enkel reparieren ein Fahrrad mit einem Platten",
+      "feast": "Feier am Tisch: eine Torte mit Kerzen, Opa erhebt das Glas",
+      "morning": "Morgen: der Wecker klingelt, die Katze weckt ihr Herrchen, der Kaffee kocht über"
+    },
+    "recordTitle": "Nimm deine Stimme auf",
+    "membersOnly": "Nur Mitglieder können ihre Stimme aufnehmen: Melde dich an oder registriere dich.",
+    "saved": "Danke! Deine Aufnahme ist jetzt im Spiel.",
+    "yourRecording": "Deine Aufnahme",
+    "play": "Spielen",
+    "recordIntro": "Beschreib das Bild so, wie du zu Hause sprichst, in deinem Dorf oder deiner Stadt. Andere hören zu und raten, woher du kommst. Je genauer man dich errät, desto mehr Punkte bekommst du: +1 für jede Markierung nahe deiner Heimat (bis zu 50) und noch +20, wenn die Aufnahme eine Woche im Spiel ist.",
+    "stepLanguage": "1. Sprache",
+    "stepPicture": "2. Bild",
+    "otherPicture": "Anderes Bild",
+    "recordTask": "Erzähl in eigenen Worten, was auf dem Bild passiert: wer da ist, was sie tun, was als Nächstes passiert. 20–60 Sekunden. Sprich wie zu Hause, nicht nach der Schrift. Nenn nicht deinen Namen, deine Adresse oder Namen anderer Leute.",
+    "stepRecord": "3. Aufnahme",
+    "stop": "Stopp",
+    "recordAgain": "Neu aufnehmen",
+    "record": "Aufnehmen",
+    "micError": "Kein Zugriff auf das Mikrofon. Erlaube es im Browser.",
+    "tooShort": "Die Aufnahme ist zu kurz: mindestens {seconds} Sekunden, bitte.",
+    "stepPlace": "4. Woher kommst du?",
+    "placeHint": "Wo du aufgewachsen bist oder wo man so spricht. Den Spielern zeigen wir nur den Ort oder die Region – nie genauer.",
+    "consent": "Ich bin einverstanden, dass meine Stimme gespeichert und im Spiel abgespielt wird. Ich kann die Aufnahme jederzeit löschen (<privacy>Datenschutz</privacy>).",
+    "adult": "Ich bin mindestens 16 Jahre alt, und es ist meine eigene Stimme.",
+    "corpus": "Ich erlaube die Nutzung der Aufnahme im offenen Sprachkorpus (CC BY 4.0) für die Forschung.",
+    "sending": "Wird gesendet…",
+    "send": "Aufnahme senden",
+    "sendError": "Senden fehlgeschlagen. Bitte versuch es noch einmal.",
+    "tooMany": "Zu viele Aufnahmen in dieser Stunde. Bitte versuch es später.",
+    "notFound": "Aufnahme nicht gefunden: Sie wurde vielleicht gelöscht.",
+    "guesses": "{count, plural, =0 {noch niemand hat geraten} one {# Mal geraten} other {# Mal geraten}}",
+    "average": "im Schnitt {km} km",
+    "mine": "Das ist deine Aufnahme: {place}.",
+    "report": "Melden",
+    "reportReason": "Was stimmt nicht? (fremde Stimme, Name oder Adresse, Beleidigung…)",
+    "reportSend": "Meldung senden",
+    "reported": "Danke, wir haben die Meldung erhalten.",
+    "cancel": "Abbrechen",
+    "delete": "Aufnahme löschen",
+    "deleteConfirm": "Diese Aufnahme endgültig löschen? Audio, Markierungen der Spieler und die Diskussion verschwinden.",
+    "hiddenNote": "Die Aufnahme ist nach Meldungen oder von der Redaktion ausgeblendet: Spieler sehen sie erst, wenn die Redaktion sie geprüft hat.",
+    "hiddenShort": "ausgeblendet",
+    "discussionTitle": "Diskussion",
+    "profileTitle": "„Woher kommt diese Stimme?“",
+    "profilePoints": "Deine Punkte: {points}",
+    "noRecordings": "Du hast deine Stimme noch nicht aufgenommen.",
+    "newAchievement": "Neues Abzeichen: {name}",
+    "onLeaderboard": "Meinen Namen in der Rangliste zeigen",
+    "leaderboardLink": "Rangliste",
+    "achievementsTitle": "Abzeichen",
+    "myRecordings": "Meine Aufnahmen",
+    "myGuesses": "Aufnahmen, die ich geraten habe",
+    "noGuesses": "Du hast noch keine Aufnahme geraten.",
+    "myGuessesHint": "Hör sie dir außerhalb des Spiels noch einmal an: Punkte gibt es dafür nicht mehr. Die, bei denen du danebenlagst, schulen dein Ohr.",
+    "allLanguages": "Alle Sprachen",
+    "worstFirst": "Schlechteste zuerst",
+    "showMore": "Mehr zeigen ({count})",
+    "resultText": "Hör zu, wie Menschen aus verschiedenen Gegenden sprechen, und rate auf der Karte, woher sie kommen. Schaffst du mehr?",
+    "resultPlay": "Spielen",
+    "achievement": {
+      "first_recording": {
+        "name": "Erste Aufnahme",
+        "text": "Nimm deine Stimme auf."
+      },
+      "first_from_region": {
+        "name": "Pionier",
+        "text": "Die erste Aufnahme aus deiner Region oder deinem Land."
+      },
+      "five_recordings": {
+        "name": "Erzähler",
+        "text": "5 Aufnahmen in einer Sprache."
+      },
+      "bullseye": {
+        "name": "Volltreffer!",
+        "text": "Eine Markierung näher als 50 km."
+      },
+      "streak": {
+        "name": "Glückssträhne",
+        "text": "10 Markierungen in Folge näher als 250 km."
+      },
+      "region_expert": {
+        "name": "Ortskundig",
+        "text": "10 Markierungen näher als 100 km bei Aufnahmen aus einer Region."
+      }
+    },
+    "archiveCard": "Eine Aufnahme aus einem offenen Archiv: Jemand spricht so, wie man bei ihm zu Hause spricht. Woher kommt die Person?",
+    "credit": "Aufnahme: {author}",
+    "archiveSource": "Die ganze Aufnahme mit Beschreibung (Wikimedia Commons)"
   }
 }

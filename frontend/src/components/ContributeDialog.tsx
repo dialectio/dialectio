@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { type FormEvent, useEffect, useMemo, useRef, useState } from "react";
+import { type FormEvent, useEffect, useMemo, useState } from "react";
 
 import { useAccount } from "@/components/Account";
 import Captcha, { CAPTCHA_SITE_KEY } from "@/components/Captcha";
@@ -12,51 +12,11 @@ import { VarietySelect } from "@/components/VarietySelect";
 import { settlementArea, settlementName, varietiesOf } from "@/lib/settlements";
 import { listPublicVarieties, sortVarieties, type Variety } from "@/lib/varieties";
 import { ownLanguage } from "@/lib/visitor";
+import { recordingName, useRecorder } from "@/lib/recorder";
 
 const MAX_RECORDING_MS = 10_000;
-// Browsers record in different containers: Chrome/Firefox WebM/Ogg, Safari MP4.
-const RECORDING_TYPES = ["audio/webm;codecs=opus", "audio/ogg;codecs=opus", "audio/mp4"];
 
 type Status = "idle" | "sending" | "sent" | "error" | "tooMany" | "signedOut";
-
-function useRecorder() {
-  const [recording, setRecording] = useState(false);
-  const [blob, setBlob] = useState<Blob | null>(null);
-  const [error, setError] = useState(false);
-  const recorderRef = useRef<MediaRecorder | null>(null);
-  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  const stop = () => {
-    if (timerRef.current) clearTimeout(timerRef.current);
-    if (recorderRef.current?.state === "recording") recorderRef.current.stop();
-  };
-
-  const start = async () => {
-    setError(false);
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const mimeType = RECORDING_TYPES.find((t) => MediaRecorder.isTypeSupported(t));
-      const recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
-      const chunks: Blob[] = [];
-      recorder.ondataavailable = (e) => chunks.push(e.data);
-      recorder.onstop = () => {
-        stream.getTracks().forEach((track) => track.stop());
-        setBlob(new Blob(chunks, { type: recorder.mimeType.split(";")[0] }));
-        setRecording(false);
-      };
-      recorderRef.current = recorder;
-      recorder.start();
-      setRecording(true);
-      timerRef.current = setTimeout(stop, MAX_RECORDING_MS);
-    } catch {
-      setError(true); // no microphone or permission denied
-    }
-  };
-
-  useEffect(() => stop, []);
-
-  return { recording, blob, error, start, stop, clear: () => setBlob(null) };
-}
 
 const LAST_VARIETY_KEY = "dialectio.contributeVariety";
 
@@ -104,7 +64,7 @@ export default function ContributeDialog({
   const [consent, setConsent] = useState(false);
   const [website, setWebsite] = useState(""); // honeypot, hidden from people
   const [status, setStatus] = useState<Status>("idle");
-  const recorder = useRecorder();
+  const recorder = useRecorder(MAX_RECORDING_MS);
   const audioSrc = useMemo(
     () => (recorder.blob ? URL.createObjectURL(recorder.blob) : null),
     [recorder.blob],
@@ -174,8 +134,7 @@ export default function ContributeDialog({
     data.append("website", website);
     data.append("captcha", captcha);
     if (recorder.blob) {
-      const extension = recorder.blob.type.includes("mp4") ? "m4a" : recorder.blob.type.split("/")[1];
-      data.append("audio", recorder.blob, `recording.${extension}`);
+      data.append("audio", recorder.blob, recordingName(recorder.blob));
     }
     try {
       // With the member's session: the word carries their name

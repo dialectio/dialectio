@@ -1,10 +1,12 @@
-"""Discussions of a word (a form: the word in one language or dialect).
+"""Discussions of a word (a form: the word in one language or dialect) or of a recording of
+the voice game (a "thread" is either).
 
-The discussion opens with the word's card (meaning, source, where people say it, votes), built
+A word's discussion opens with the word's card (meaning, source, where people say it, votes), built
 from the data, so it stays current. Then members' comments, in any language. Comments show at
 once; see app/models/discussion.py for reports and hiding. Editors moderate with the editor
 token (`/api/editor/comments`); experts of the word's variety and members with the editor role
-hide and restore comments from the discussion itself.
+hide and restore comments from the discussion itself. A recording's discussion has no card (the
+recording page shows it); editors moderate it, and the speaker's comments carry a badge.
 """
 
 from datetime import UTC, datetime
@@ -36,6 +38,7 @@ from app.models import (
     FormPlace,
     Region,
     User,
+    VoiceRecording,
 )
 from app.turnstile import require_human
 
@@ -53,12 +56,23 @@ EDITOR_LIMIT = 200
 
 EXPERT_BADGE = "expert"
 EDITOR_BADGE = "editor"
+SPEAKER_BADGE = "speaker"  # the recording's speaker
+
+Thread = Form | VoiceRecording
 
 
-def can_moderate(session: Session, user: User | None, form: Form) -> bool:
+def can_moderate(session: Session, user: User | None, thread: Thread) -> bool:
     if user is None:
         return False
-    return user.role == EDITOR or covers(expert_scope(session, user.id), form.variety.code)
+    if user.role == EDITOR:
+        return True
+    return isinstance(thread, Form) and covers(expert_scope(session, user.id), thread.variety.code)
+
+
+def thread_filter(thread: Thread):
+    if isinstance(thread, Form):
+        return Comment.form_id == thread.id
+    return Comment.recording_id == thread.id
 
 
 class Place(BaseModel):
@@ -119,7 +133,7 @@ class CommentOut(BaseModel):
 
 
 class Discussion(BaseModel):
-    card: Card
+    card: Card | None  # a word's card; None for a recording
     comments: list[CommentOut]
     can_moderate: bool
 
@@ -180,10 +194,15 @@ def card_of(session: Session, form: Form) -> Card:
     )
 
 
-def badges(session: Session, form: Form, user_ids: set[int]) -> dict[int, str]:
+def badges(session: Session, thread: Thread, user_ids: set[int]) -> dict[int, str]:
     found: dict[int, str] = {}
     for user in session.scalars(select(User).where(User.id.in_(user_ids))):
-        if covers(expert_scope(session, user.id), form.variety.code):
+        if isinstance(thread, VoiceRecording):
+            if user.id == thread.user_id:
+                found[user.id] = SPEAKER_BADGE
+            elif user.role == EDITOR:
+                found[user.id] = EDITOR_BADGE
+        elif covers(expert_scope(session, user.id), thread.variety.code):
             found[user.id] = EXPERT_BADGE
         elif user.role == EDITOR:
             found[user.id] = EDITOR_BADGE
@@ -191,10 +210,10 @@ def badges(session: Session, form: Form, user_ids: set[int]) -> dict[int, str]:
 
 
 def comments_of(
-    session: Session, form: Form, viewer: User | None, moderator: bool
+    session: Session, thread: Thread, viewer: User | None, moderator: bool
 ) -> list[CommentOut]:
     query = select(Comment, User.name).join(User, User.id == Comment.user_id)
-    query = query.where(Comment.form_id == form.id).order_by(Comment.created_at, Comment.id)
+    query = query.where(thread_filter(thread)).order_by(Comment.created_at, Comment.id)
     if not moderator:
         query = query.where(Comment.status == VISIBLE)
     rows = session.execute(query).all()
@@ -212,7 +231,7 @@ def comments_of(
             .all()
         )
     by_id = {c.id: (c, name) for c, name in rows}
-    marks = badges(session, form, {c.user_id for c, _ in rows})
+    marks = badges(session, thread, {c.user_id for c, _ in rows})
     result = []
     for comment, name in rows:
         quoted = by_id.get(comment.reply_to_id) if comment.reply_to_id else None
@@ -248,11 +267,28 @@ def word_form(session: Session, form_id: int) -> Form:
     ).one()
 
 
-def discussion(session: Session, form: Form, viewer: User | None) -> Discussion:
-    moderator = can_moderate(session, viewer, form)
+def recording_thread(session: Session, recording_id: int, viewer: User | None) -> VoiceRecording:
+    """A recording open to discussion: visible, or hidden but the viewer's own or an editor's."""
+    recording = session.get(VoiceRecording, recording_id)
+    if recording is None or (
+        recording.status != VISIBLE
+        and not (viewer and (viewer.id == recording.user_id or viewer.role == EDITOR))
+    ):
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Unknown recording")
+    return recording
+
+
+def thread_of(session: Session, comment: Comment, viewer: User | None) -> Thread:
+    if comment.form_id is not None:
+        return word_form(session, comment.form_id)
+    return recording_thread(session, comment.recording_id, viewer)
+
+
+def discussion(session: Session, thread: Thread, viewer: User | None) -> Discussion:
+    moderator = can_moderate(session, viewer, thread)
     return Discussion(
-        card=card_of(session, form),
-        comments=comments_of(session, form, viewer, moderator),
+        card=card_of(session, thread) if isinstance(thread, Form) else None,
+        comments=comments_of(session, thread, viewer, moderator),
         can_moderate=moderator,
     )
 
@@ -261,6 +297,14 @@ def discussion(session: Session, form: Form, viewer: User | None) -> Discussion:
 def get_discussion(form_id: int, request: Request, session: SessionDep) -> Discussion:
     form = word_form(session, form_id)
     return discussion(session, form, current_user(request, session))
+
+
+@router.get("/voice/recordings/{recording_id}/discussion")
+def get_recording_discussion(
+    recording_id: int, request: Request, session: SessionDep
+) -> Discussion:
+    viewer = current_user(request, session)
+    return discussion(session, recording_thread(session, recording_id, viewer), viewer)
 
 
 def clean(value: str) -> str:
@@ -281,21 +325,44 @@ class CommentIn(BaseModel):
         return clean(value)
 
 
+def post_comment(
+    session: Session, request: Request, user: User, thread: Thread, data: CommentIn
+) -> Discussion:
+    require_human(request, data.captcha)
+    comment = Comment(user_id=user.id, reply_to_id=data.reply_to, body=data.body)
+    if isinstance(thread, Form):
+        comment.form_id = thread.id
+    else:
+        comment.recording_id = thread.id
+    if data.reply_to is not None:
+        answered = session.get(Comment, data.reply_to)
+        if (
+            answered is None
+            or (answered.form_id, answered.recording_id)
+            != (comment.form_id, comment.recording_id)
+            or answered.status != VISIBLE
+        ):
+            raise HTTPException(status.HTTP_404_NOT_FOUND, "unknown_comment")
+    session.add(comment)
+    session.commit()
+    return discussion(session, thread, user)
+
+
 @router.post("/forms/{form_id}/comments", status_code=status.HTTP_201_CREATED)
 def add_comment(form_id: int, data: CommentIn, request: Request, session: SessionDep) -> Discussion:
     user = require_member(request, session)
     check_limit("comment", request, COMMENT_LIMIT)
-    form = word_form(session, form_id)
-    require_human(request, data.captcha)
-    if data.reply_to is not None:
-        answered = session.get(Comment, data.reply_to)
-        if answered is None or answered.form_id != form.id or answered.status != VISIBLE:
-            raise HTTPException(status.HTTP_404_NOT_FOUND, "unknown_comment")
-    session.add(
-        Comment(form_id=form.id, user_id=user.id, reply_to_id=data.reply_to, body=data.body)
-    )
-    session.commit()
-    return discussion(session, form, user)
+    return post_comment(session, request, user, word_form(session, form_id), data)
+
+
+@router.post("/voice/recordings/{recording_id}/comments", status_code=status.HTTP_201_CREATED)
+def add_recording_comment(
+    recording_id: int, data: CommentIn, request: Request, session: SessionDep
+) -> Discussion:
+    user = require_member(request, session)
+    check_limit("comment", request, COMMENT_LIMIT)
+    thread = recording_thread(session, recording_id, user)
+    return post_comment(session, request, user, thread, data)
 
 
 def own_comment(session: Session, user: User, comment_id: int) -> Comment:
@@ -324,7 +391,7 @@ def edit_comment(
         comment.body = data.body
         comment.edited_at = datetime.now(UTC)
         session.commit()
-    return discussion(session, word_form(session, comment.form_id), user)
+    return discussion(session, thread_of(session, comment, user), user)
 
 
 @router.delete("/comments/{comment_id}", status_code=status.HTTP_204_NO_CONTENT)
@@ -392,10 +459,9 @@ def set_visibility(session: Session, comment: Comment, hidden: bool, by: str) ->
 def moderated_comment(session: Session, request: Request, comment_id: int) -> tuple[Comment, User]:
     user = require_member(request, session)
     comment = session.get(Comment, comment_id)
-    form = session.get(Form, comment.form_id) if comment else None
-    if comment is None or form is None:
+    if comment is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "unknown_comment")
-    if not can_moderate(session, user, form):
+    if not can_moderate(session, user, thread_of(session, comment, user)):
         raise HTTPException(status.HTTP_403_FORBIDDEN, "not_your_variety")
     return comment, user
 
@@ -405,7 +471,7 @@ def hide_comment(comment_id: int, request: Request, session: SessionDep) -> Disc
     comment, user = moderated_comment(session, request, comment_id)
     set_visibility(session, comment, True, f"expert:{user.id}")
     session.commit()
-    return discussion(session, word_form(session, comment.form_id), user)
+    return discussion(session, thread_of(session, comment, user), user)
 
 
 @router.post("/comments/{comment_id}/restore")
@@ -413,7 +479,7 @@ def restore_comment(comment_id: int, request: Request, session: SessionDep) -> D
     comment, user = moderated_comment(session, request, comment_id)
     set_visibility(session, comment, False, "")
     session.commit()
-    return discussion(session, word_form(session, comment.form_id), user)
+    return discussion(session, thread_of(session, comment, user), user)
 
 
 # Editors (the editor token)
@@ -427,10 +493,12 @@ class ReportOut(BaseModel):
 
 class EditorComment(BaseModel):
     id: int
-    form_id: int
-    spelling: str
-    variety_code: str
+    # A word's comment has the word; a recording's has the recording id
+    form_id: int | None
+    spelling: str | None
+    variety_code: str | None
     concept_slug: str | None
+    recording_id: int | None
     author: str
     body: str
     created_at: datetime
@@ -450,7 +518,7 @@ def editor_comments(session: SessionDep) -> list[EditorComment]:
     rows = session.execute(
         select(Comment, User.name, Form)
         .join(User, User.id == Comment.user_id)
-        .join(Form, Form.id == Comment.form_id)
+        .outerjoin(Form, Form.id == Comment.form_id)
         .where((Comment.status == HIDDEN) | Comment.id.in_(open_reports))
         .options(selectinload(Form.variety), selectinload(Form.concept))
         .order_by(Comment.created_at.desc())
@@ -459,10 +527,11 @@ def editor_comments(session: SessionDep) -> list[EditorComment]:
     return [
         EditorComment(
             id=comment.id,
-            form_id=form.id,
-            spelling=form.spelling,
-            variety_code=form.variety.code,
-            concept_slug=form.concept.slug,
+            form_id=form.id if form else None,
+            spelling=form.spelling if form else None,
+            variety_code=form.variety.code if form else None,
+            concept_slug=form.concept.slug if form else None,
+            recording_id=comment.recording_id,
             author=name,
             body=comment.body,
             created_at=comment.created_at,
@@ -474,7 +543,7 @@ def editor_comments(session: SessionDep) -> list[EditorComment]:
             ],
         )
         for comment, name, form in rows
-        if form.status in ON_MAP_STATUSES
+        if form is None or form.status in ON_MAP_STATUSES
     ]
 
 

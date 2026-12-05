@@ -92,6 +92,8 @@ def test_submission_is_hidden_until_approved_and_keeps_attribution() -> None:
         approved = editor("POST", f"/forms/{form['id']}/approve")
         assert approved["status"] == "approved" and approved["is_primary"]
         assert approved["source"] == "Dialectio contributors"
+        # The member gets the word's points
+        assert client.get("/api/scores/mine").json()["by_language"] == {"ukr": 10}
         hits = client.get("/api/search", params={"q": "вудатест"}).json()
         assert hits and hits[0]["matched_spelling"] == "вудатест"
     finally:

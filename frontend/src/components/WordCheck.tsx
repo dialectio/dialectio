@@ -348,7 +348,7 @@ export default function WordCheck({
       {reporting && (
         <ReportForm form={form} onClose={() => setReporting(false)} />
       )}
-      {discussing && <Discussion formId={form.id} onCount={setCommentCount} />}
+      {discussing && <Discussion thread={{ formId: form.id }} onCount={setCommentCount} />}
     </div>
   );
 }

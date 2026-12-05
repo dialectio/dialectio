@@ -37,8 +37,22 @@ from app.models.trust import (
     ExpertRole,
     FormChange,
 )
+from app.models.voice import (
+    VOICE_LANGUAGES,
+    Achievement,
+    RecordingReport,
+    ScoreEvent,
+    VoiceGuess,
+    VoiceRecording,
+)
 
 __all__ = [
+    "VOICE_LANGUAGES",
+    "Achievement",
+    "RecordingReport",
+    "ScoreEvent",
+    "VoiceGuess",
+    "VoiceRecording",
     "HIDDEN",
     "HIDE_AFTER",
     "MAX_COMMENT",

@@ -24,6 +24,7 @@ dev = [
 ]
 import = [
     "babel>=2.18.0",
+    "imageio-ffmpeg>=0.8.2",
     "wordfreq>=3.1.1",
 ]
 

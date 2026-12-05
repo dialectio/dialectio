@@ -32,6 +32,7 @@ from app.api.lexicon import UNVERIFIED_SOURCES, SessionDep
 from app.config import settings
 from app.locales import LOCALE_LANGUAGES
 from app.models import GoldAnswer
+from app.scores import check_answer
 
 router = APIRouter(prefix="/api/check", tags=["feedback"])
 
@@ -291,5 +292,8 @@ def answer_gold(session: SessionDep, request: Request, data: GoldIn) -> GoldResu
     if data.value != 0:
         correct = data.value == expected
         session.add(GoldAnswer(voter=voter, language=language, correct=correct))
+        member = voter_of(request, session, data.voter)
+        if member.startswith("user:"):
+            check_answer(session, int(member.removeprefix("user:")), language, correct)
         session.commit()
     return GoldResult(correct=correct, passed=quiz_status(session, voter, language).passed)

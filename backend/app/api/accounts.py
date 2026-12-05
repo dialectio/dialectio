@@ -232,11 +232,15 @@ def get_me(request: Request, session: SessionDep) -> Me | None:
 
 @router.delete("/me", status_code=status.HTTP_204_NO_CONTENT)
 def delete_me(request: Request, response: Response, session: SessionDep) -> None:
-    """Delete the account and its sessions. Votes and added words stay, without the name."""
+    """Delete the account and its sessions, voice recordings and their files. Votes and added
+    words stay, without the name."""
     user = current_user(request, session)
     if user is None:
         raise HTTPException(status.HTTP_401_UNAUTHORIZED, "not_signed_in")
     sign_contributions(session, user.id, None)
+    from app.api.voice import delete_member_recordings  # voice imports this module
+
+    delete_member_recordings(session, user.id)
     session.delete(user)
     session.commit()
     response.delete_cookie(COOKIE, path="/")

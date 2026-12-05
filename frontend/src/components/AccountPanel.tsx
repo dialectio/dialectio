@@ -10,6 +10,7 @@ import {
 } from "react";
 
 import { useAccount } from "@/components/Account";
+import MyVoice from "@/components/MyVoice";
 import { VarietySelect } from "@/components/VarietySelect";
 import { Link, useRouter } from "@/i18n/navigation";
 import { deleteAccount, resendVerification, signOut } from "@/lib/account";
@@ -370,6 +371,8 @@ export default function AccountPanel() {
           <p className="text-sm opacity-60">{t("noContributions")}</p>
         )}
       </section>
+
+      <MyVoice />
 
       <div className="flex flex-wrap gap-2 border-t border-black/10 pt-6 dark:border-white/15">
         <button type="button" onClick={() => leave(false)} className={BUTTON}>

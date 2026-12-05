@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Morning: the alarm rings, the cat wakes its owner, the coffee boils over</title>
+  <!-- Dialectio scene, CC0 -->
+  <defs>
+    <style>
+      .o{stroke:#2d2a3e;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+      .l{fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#fbeedd"/>
+  <!-- window with the sunrise -->
+  <rect x="80" y="50" width="200" height="150" fill="#ffd9a8" class="o"/>
+  <circle cx="180" cy="190" r="50" fill="#ffd54a"/>
+  <path d="M80 160 q60 -20 100 10 q60 -30 100 -10 v40 h-200z" fill="#8fcf72"/>
+  <rect x="80" y="50" width="200" height="150" fill="none" class="o"/>
+  <path d="M180 50 v150 M80 125 h200" stroke="#2d2a3e" stroke-width="4"/>
+  <path d="M70 46 q20 80 0 160 h-24 v-160z M290 46 q-20 80 0 160 h24 v-160z" fill="#4a90c2" class="o"/>
+  <!-- the bed with a sleepy man and a cat on him -->
+  <rect y="400" width="800" height="100" fill="#c98a5b"/>
+  <path d="M0 400 h800" stroke="#2d2a3e" stroke-width="3"/>
+  <g transform="translate(260 400)">
+    <rect x="-220" y="-130" width="30" height="150" rx="6" fill="#8b5a3c" class="o"/>
+    <rect x="-200" y="-60" width="420" height="60" fill="#8b5a3c" class="o"/>
+    <rect x="-190" y="-110" width="90" height="50" rx="20" fill="#fff" class="o"/>
+    <path d="M-120 -60 q20 -70 120 -60 q130 -10 220 60z" fill="#7bbf6a" class="o"/>
+    <path d="M-60 -88 q30 10 60 0 M40 -96 q30 10 60 0 M130 -80 q30 10 50 4" class="l" stroke="#5ea84e" stroke-width="4"/>
+    <circle cx="-140" cy="-100" r="26" fill="#f1c7a3" class="o"/>
+    <path d="M-166 -106 q6 -30 30 -26 q20 -4 26 14 q-10 -6 -20 4 q-10 -10 -20 0 q-10 -6 -16 8z" fill="#3b2a20" class="o"/>
+    <path d="M-152 -98 q6 -3 10 0 M-136 -98 q6 -3 10 0" class="l" stroke="#2d2a3e" stroke-width="2.5"/>
+    <ellipse cx="-140" cy="-86" rx="6" ry="4" fill="#2d2a3e"/>
+    <path d="M-110 -120 l14 -10 h-10 l14 -10" class="l" stroke="#2d2a3e" stroke-width="2.5"/>
+    <!-- the cat sitting on the blanket, paw on his face -->
+    <g transform="translate(-90 -110)">
+      <path d="M-24 10 q0 -50 24 -50 q24 0 24 50z" fill="#2d2a3e" class="o"/>
+      <circle cx="0" cy="-52" r="17" fill="#2d2a3e" class="o"/>
+      <path d="M-12 -62 l-3 -16 12 10 M12 -62 l3 -16 -12 10" fill="#2d2a3e" class="o"/>
+      <circle cx="-6" cy="-54" r="3" fill="#ffd54a"/><circle cx="6" cy="-54" r="3" fill="#ffd54a"/>
+      <path d="M-14 -20 q-20 4 -30 12" class="o l" stroke-width="8"/>
+      <path d="M24 6 q24 -4 22 -36" class="o l" stroke-width="6"/>
+    </g>
+  </g>
+  <!-- bedside table with the ringing alarm clock -->
+  <rect x="510" y="320" width="80" height="80" fill="#b07a4f" class="o"/>
+  <path d="M515 360 h70" stroke="#2d2a3e" stroke-width="2"/>
+  <g transform="translate(538 290) rotate(-10)">
+    <circle cx="-22" cy="-30" r="10" fill="#e8433a" class="o"/><circle cx="22" cy="-30" r="10" fill="#e8433a" class="o"/>
+    <circle cx="0" cy="0" r="28" fill="#fff" class="o"/>
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#e8433a" stroke-width="5"/>
+    <path d="M0 0 v-16 M0 0 l10 6" class="l" stroke="#2d2a3e" stroke-width="3"/>
+    <path d="M-20 26 l-8 10 M20 26 l8 10" stroke="#2d2a3e" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M488 250 l-14 -8 M484 270 l-18 0 M578 246 l14 -8 M600 262 l18 -2 M508 236 l-6 -14 M568 232 l6 -14" class="l" stroke="#2d2a3e" stroke-width="3"/>
+  <!-- kitchen corner: stove with the coffee pot boiling over -->
+  <rect x="640" y="280" width="140" height="120" fill="#e9e9ef" class="o"/>
+  <rect x="656" y="310" width="108" height="70" fill="#4b4b63" class="o"/>
+  <path d="M650 280 h120" stroke="#2d2a3e" stroke-width="3"/>
+  <g transform="translate(710 280)">
+    <path d="M-22 0 l6 -50 h32 l6 50z" fill="#4a90c2" class="o"/>
+    <path d="M-16 -50 l-10 -10 h52 l-10 10" fill="#4a90c2" class="o"/>
+    <path d="M22 -30 h16 v20 h-16" fill="none" class="o" stroke-width="4"/>
+    <path d="M-16 -60 q-20 10 -26 50 q-4 10 -12 10 M-4 -60 q-6 20 -16 24" fill="none" stroke="#6b4226" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-10 -70 q-10 -20 0 -40 q10 -20 0 -40 M10 -70 q-10 -20 0 -40" class="l" stroke="#a5a5b8" stroke-width="5"/>
+  </g>
+  <path d="M672 400 q-10 -2 -14 6 q8 4 18 0z" fill="#6b4226"/>
+  <!-- a mug and slippers -->
+  <g transform="translate(578 318)">
+    <rect x="-14" y="-24" width="24" height="24" rx="4" fill="#ffd54a" class="o"/>
+    <path d="M10 -18 q12 0 10 10 q-2 6 -10 4" fill="none" class="o"/>
+  </g>
+  <g class="o"><ellipse cx="460" cy="470" rx="28" ry="12" fill="#e85d75"/><ellipse cx="500" cy="480" rx="28" ry="12" fill="#e85d75"/></g>
+  <!-- wall clock showing seven -->
+  <circle cx="420" cy="110" r="40" fill="#fff" class="o"/>
+  <path d="M420 110 v-26 M420 110 l-14 22" class="l" stroke="#2d2a3e" stroke-width="4"/>
+</svg>

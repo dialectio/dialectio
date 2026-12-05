@@ -107,7 +107,11 @@
     "commentHide": "hide",
     "commentRestore": "show and close the reports",
     "commentDelete": "delete",
-    "guest": "guest"
+    "guest": "guest",
+    "recordings": "Reported or hidden voice recordings ({count})",
+    "recordingComment": "Recording #{id}",
+    "openRecording": "recording page",
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
   },
   "Word": {
     "title": "{word} w różnych językach — pisownia i wymowa | Dialectio",
@@ -175,7 +179,8 @@
     "false-friends": "Fałszywi przyjaciele",
     "community": "Społeczność",
     "menu": "Menu",
-    "support": "Wesprzyj"
+    "support": "Wesprzyj",
+    "games": "Gry"
   },
   "About": {
     "title": "O projekcie",
@@ -208,12 +213,16 @@
     "tts": "Tam, gdzie nie ma nagrania żywego głosu, wymowa jest syntetyzowana programem Piper, tylko głosami, których licencja na to pozwala. Takie nagrania mają oznaczenie TTS.",
     "ownTitle": "Własne dane Dialectio",
     "own": "Słowa dodane przez redaktorów, szkice i tłumaczenia automatyczne Dialectio są chronione prawem autorskim (wszelkie prawa zastrzeżone). Zgłoszenia odwiedzających są publikowane za ich zgodą.",
-    "descriptions": "Opisów"
+    "descriptions": "Opisów",
+    "scenesTitle": "Obrazki gry",
+    "scenes": "Obrazki gry „Skąd jest ten głos?” to własne ilustracje Dialectio, przekazane do domeny publicznej (CC0 1.0): można ich swobodnie używać bez podawania autora.",
+    "archiveTitle": "Nagrania z otwartego archiwum",
+    "archive": "Część nagrań w grze „Skąd jest ten głos?” to fragmenty filmów na wolnych licencjach z Wikimedia Commons (filmy Wikitongues, wikiekspedycje, telewizja regionalna, nagrania gwar; CC0, CC BY lub CC BY-SA, licencja jest podana pod każdym nagraniem). Wycinamy fragment bez imienia i miejscowości mówcy; cały film z opisem otwiera się po odpowiedzi."
   },
   "Privacy": {
     "title": "Polityka prywatności",
     "metaDescription": "Jakie dane zbiera Dialectio i jak je wykorzystuje.",
-    "updated": "Aktualizacja: 15 listopada 2026 r.",
+    "updated": "Aktualizacja: 3 grudnia 2026 r.",
     "intro": "Z Dialectio można korzystać bez rejestracji. Nie używamy śledzących plików cookie i nie przekazujemy danych sieciom reklamowym.",
     "contribTitle": "Gdy dodajesz słowo",
     "contrib": "Przechowujemy to, co wpiszesz w formularzu: słowo, język lub gwarę, miejscowość i nagranie głosu (opcjonalnie), a także to, że wysłało je Twoje konto. Po sprawdzeniu obok słowa mogą być pokazane imię z konta i miejscowość. Wysyłając zgłoszenie, zgadzasz się na jego publikację przez Dialectio.",
@@ -234,7 +243,9 @@
     "accountTitle": "Jeśli się rejestrujesz",
     "account": "Przechowujemy adres e-mail, imię i skrót hasła (samo hasło nie jest przechowywane ani odtwarzalne ze skrótu). Przy logowaniu przez Google otrzymujemy od Google tylko Twój (potwierdzony) adres e-mail i imię; hasło nie jest wtedy potrzebne. Po zalogowaniu przeglądarka dostaje cookie sesji — służy wyłącznie do utrzymania zalogowania. Twoje głosy i odpowiedzi na karty kontrolne są powiązane z kontem. Konto można usunąć w profilu: e-mail, imię i sesje znikają od razu, głosy zostają anonimowe. Języki i gwary z Twojego profilu oraz wyniki testów są przechowywane na koncie i usuwane razem z nim; dodane przez Ciebie słowa zostają na stronie już bez Twojego imienia. Wiadomości (potwierdzenie adresu, nowe hasło, linki do logowania) wysyłamy przez Brevo (Sendinblue SAS, Francja): serwis otrzymuje tylko Twój adres i treść wiadomości. Jeśli składasz wniosek o status eksperta, przechowujemy jego treść; działania eksperta na słowach trafiają do dziennika zmian z jego imieniem.",
     "commentsTitle": "Dyskusje o słowach",
-    "comments": "Komentarze w dyskusjach o słowach są publiczne: każdy widzi je z imieniem z Twojego profilu i datą. Możesz edytować lub usunąć swój komentarz; usunięcie konta usuwa wszystkie Twoje komentarze. Zgłoszenia komentarzy przechowujemy z hashem identyfikatora zgłaszającego (nie z imieniem), aby jedna osoba nie zgłaszała dwa razy."
+    "comments": "Komentarze w dyskusjach o słowach są publiczne: każdy widzi je z imieniem z Twojego profilu i datą. Możesz edytować lub usunąć swój komentarz; usunięcie konta usuwa wszystkie Twoje komentarze. Zgłoszenia komentarzy przechowujemy z hashem identyfikatora zgłaszającego (nie z imieniem), aby jedna osoba nie zgłaszała dwa razy.",
+    "voiceTitle": "Nagrania głosu w grze „Skąd jest ten głos?”",
+    "voice": "Jeśli nagrywasz swój głos, przechowujemy dźwięk, język, obrazek i podane miejsce (miejscowość albo tylko region lub kraj; „Jestem tu teraz” zaokrągla miejsce, tak jak przy słowach). Gracze słyszą nagranie bez Twojego imienia, a miejsce widzą dopiero po swoim znaczniku; imię widać tylko wtedy, gdy sam(a) piszesz w dyskusji nagrania. Znaczniki graczy przechowujemy z numerem uczestnika albo skrótem (hashem) identyfikatora przeglądarki gościa. Nagranie przechowujemy, dopóki go nie usuniesz (w profilu) albo nie usuniesz konta: wtedy znikają plik dźwiękowy, znaczniki i dyskusja. Do otwartego korpusu żywej mowy (CC BY 4.0) nagranie trafia tylko za Twoją osobną zgodą, bez imienia i konta: dźwięk, język, region i obrazek. Po usunięciu nie włączamy nagrania do kolejnych wydań korpusu, ale nie możemy odwołać kopii pobranych wcześniej. Punkty i odznaki uczestników widać w rankingu pod nazwą profilu; można się ukryć w profilu."
   },
   "Home": {
     "heading": "Mapa dialektów i języków",
@@ -246,7 +257,9 @@
     "dialectsHint": "Jedno pojęcie — różne słowa w różnych zakątkach Ukrainy.",
     "gameTitle": "Gra „Sprawdź słowa”",
     "gameText": "Mówi się tak czy nie? Jedno kliknięcie na słowo pomaga mapie.",
-    "gamePlay": "Graj"
+    "gamePlay": "Graj",
+    "voiceTitle": "Gra „Skąd jest ten głos?”",
+    "voiceText": "Posłuchaj, jak ktoś opisuje obrazek, i zgadnij na mapie, skąd pochodzi."
   },
   "Dialects": {
     "title": "Gwary i języki regionalne",
@@ -370,7 +383,7 @@
   "Terms": {
     "title": "Regulamin",
     "metaDescription": "Zasady korzystania z Dialectio: dane, zgłoszenia, odpowiedzialność.",
-    "updated": "Aktualizacja: 15 listopada 2026 r.",
+    "updated": "Aktualizacja: 3 grudnia 2026 r.",
     "serviceTitle": "Czym jest Dialectio",
     "service": "Dialectio to popularnonaukowa strona, która pokazuje na mapie, jak brzmią słowa w różnych językach i gwarach. Część słów zebrano automatycznie lub to niezweryfikowane szkice (znak „≈”), więc dane mogą zawierać błędy. Strona nie zastępuje słownika ani opracowania naukowego.",
     "contentTitle": "Korzystanie z treści strony",
@@ -385,7 +398,9 @@
     "changes": "Możemy aktualizować ten regulamin; data aktualizacji jest podana na górze strony.",
     "contact": "Pytania i skargi: <link>dialectio.team@gmail.com</link>.",
     "discussionsTitle": "Dyskusje",
-    "discussions": "W dyskusjach mogą pisać zarejestrowani użytkownicy, w dowolnym języku. Komentarz pojawia się od razu i odpowiada za niego autor. Każdy może zgłosić komentarz; po trzech zgłoszeniach od różnych użytkowników jest on ukrywany do decyzji redaktora. Redaktorzy i eksperci gwary mogą ukryć lub usunąć komentarz naruszający zasady lub prawo."
+    "discussions": "W dyskusjach mogą pisać zarejestrowani użytkownicy, w dowolnym języku. Komentarz pojawia się od razu i odpowiada za niego autor. Każdy może zgłosić komentarz; po trzech zgłoszeniach od różnych użytkowników jest on ukrywany do decyzji redaktora. Redaktorzy i eksperci gwary mogą ukryć lub usunąć komentarz naruszający zasady lub prawo.",
+    "voiceTitle": "Nagrania głosu",
+    "voice": "Nagrywaj tylko własny głos i tylko jeśli masz co najmniej 16 lat. Nie podawaj imion, adresów ani numerów telefonów, nie nagrywaj cudzych głosów, muzyki ani przekleństw. Bez zgody na korpus nagranie jest używane tylko w grze na tej stronie i możesz je usunąć w każdej chwili. Nagranie trafia do gry od razu; po trzech zgłoszeniach uczestników jest ukrywane do decyzji redaktora, a redaktorzy mogą ukryć lub usunąć nagranie łamiące te zasady. Punkty zdobywają tylko uczestnicy; za sztuczne nabijanie punktów (kilka kont, podpowiedzi) możemy je anulować i ograniczyć dostęp."
   },
   "Imprint": {
     "title": "Nota prawna",
@@ -680,12 +695,168 @@
     "reports": "zgłoszeń: {count}",
     "badge": {
       "expert": "ekspert",
-      "editor": "redaktor"
-    }
+      "editor": "redaktor",
+      "speaker": "mówca"
+    },
+    "titleRecording": "Dyskusja o nagraniu",
+    "noCommentsRecording": "Nikt jeszcze nie pisał. Skąd według Ciebie jest mówca i co to zdradziło?",
+    "placeholderRecording": "Które słowa lub wymowa zdradziły miejsce? Pisz w dowolnym języku."
   },
   "Points": {
     "close": "Zamknij",
     "people": "{count, plural, =0 {Dodane bez użytkownika} one {# użytkownik mówi, że tak się tu mówi} few {# użytkowników mówi, że tak się tu mówi} many {# użytkowników mówi, że tak się tu mówi} other {# użytkownika mówi, że tak się tu mówi}}",
     "disputed": "Miejscowi mają wątpliwości: kilka osób stąd mówi, że tak się nie mówi. Jeśli u Ciebie tak się mówi, kliknij „Tak”."
+  },
+  "Games": {
+    "title": "Gry",
+    "metaDescription": "Gry o językach i gwarach: zgadnij, skąd pochodzi głos, i sprawdzaj słowa.",
+    "intro": "Graj i pomagaj mapie: zgaduj, skąd pochodzi głos, nagraj swoją gwarę i sprawdzaj słowa.",
+    "yourScore": "Twoje punkty: {points}",
+    "voiceTitle": "Skąd jest ten głos?",
+    "voiceText": "Posłuchaj, jak ktoś opisuje obrazek, i zaznacz na mapie, skąd pochodzi.",
+    "recordTitle": "Nagraj swój głos",
+    "recordText": "Opisz obrazek tak, jak mówisz w domu — niech inni zgadują, skąd jesteś.",
+    "checkTitle": "Sprawdź słowa",
+    "checkText": "Mówi się tak czy nie? Jedno kliknięcie na słowo.",
+    "leaderboardTitle": "Ranking",
+    "leaderboardMeta": "Najlepsi gracze Dialectio w tym tygodniu i wszech czasów: zgadywanie głosów, nagrania, sprawdzanie słów.",
+    "leaderboardText": "Kto najlepiej zgaduje głosy i najbardziej pomaga słownikowi: w tym tygodniu i od początku.",
+    "thisWeek": "Ten tydzień",
+    "allTime": "Od początku",
+    "allLanguages": "Wszystkie języki",
+    "leaderboardError": "Nie udało się wczytać rankingu.",
+    "leaderboardEmpty": "Nikogo tu jeszcze nie ma. Zagraj pierwszy!",
+    "you": "Ty",
+    "pointsShort": "{points}",
+    "leaderboardNote": "Punkty: za znaczniki w grze „Skąd jest ten głos?”; mówca dostaje +1 za każdy znacznik bliżej niż 100 km (do 50 za nagranie) i +20, gdy nagranie jest w grze tydzień; +1 za dobrą odpowiedź w „Sprawdź słowa”; +10 za przyjęte dodane słowo; +10 za odznakę. Tydzień zaczyna się w poniedziałek (czas kijowski). Swoje imię możesz ukryć w profilu.",
+    "leaderboardGuest": "Punkty zbierają uczestnicy.",
+    "signIn": "Zaloguj się lub zarejestruj"
+  },
+  "Voice": {
+    "title": "Skąd jest ten głos?",
+    "metaDescription": "Gra: posłuchaj, jak ktoś opisuje obrazek swoją gwarą, i zgadnij na mapie, skąd pochodzi.",
+    "intro": "Posłuchaj, jak ktoś własnymi słowami opisuje obrazek, i zaznacz na mapie, skąd twoim zdaniem pochodzi. Im bliżej, tym więcej punktów.",
+    "loading": "Ładowanie…",
+    "error": "Nie udało się załadować.",
+    "again": "Spróbuj ponownie",
+    "empty": "W tym języku nie ma jeszcze nagrań, których nie słyszałeś(-aś).",
+    "recordYours": "Nagraj swój głos",
+    "progress": "Nagranie {n} z {of}",
+    "points": "{points, plural, one {# punkt} few {# punkty} many {# punktów} other {# punktu}}",
+    "seeAnswer": "Zielony znacznik — skąd jest mówca, fioletowy — twój.",
+    "markHint": "Kliknij na mapie, skąd twoim zdaniem jest mówca.",
+    "next": "Dalej",
+    "summary": "Wynik",
+    "discuss": "Nagranie i dyskusja",
+    "answer": "Odpowiedz",
+    "total": "{points, plural, one {# punkt} few {# punkty} many {# punktów} other {# punktu}} za {count, plural, one {# nagranie} few {# nagrania} many {# nagrań} other {# nagrania}}",
+    "guestHint": "Zaloguj się, aby punkty zapisywały się w profilu.",
+    "signIn": "Zaloguj się",
+    "playAgain": "Zagraj jeszcze raz",
+    "share": "Udostępnij",
+    "shareText": "Zdobyłem(-am) {points} punktów w grze „Skąd jest ten głos?” na Dialectio. Zgadniesz lepiej?",
+    "from": "Mówca pochodzi z:",
+    "distance": "{km} km od twojego znacznika",
+    "repeated": "już odpowiadałeś(-aś) na to nagranie",
+    "scoringTitle": "Jak liczone są punkty",
+    "scoringStep": "do {km} km — {points}",
+    "scoringCountry": "trafiony kraj — jeszcze +{points}",
+    "scoringScale": "Dla angielskiego, hiszpańskiego i francuskiego odległości są większe: mówi się nimi na większych obszarach.",
+    "scene": {
+      "football": "Dzieci grają w piłkę na podwórku",
+      "market": "Targ: sprzedawczyni, kupujący, kot pod straganem",
+      "kitchen": "Babcia piecze w kuchni, wnuk bierze pieroga",
+      "rain": "Deszcz na przystanku, autobus chlapie z kałuży",
+      "winter": "Zima na wsi: dzieci zjeżdżają na sankach, za nimi biegnie pies",
+      "beach": "Plaża: dziewczynka buduje zamek, mewa kradnie kanapkę",
+      "picnic": "Piknik: pies ucieka z kiełbasą, dziewczynka biegnie za nim",
+      "bicycle": "Dziadek z wnukiem naprawiają rower z przebitą oponą",
+      "feast": "Święto przy stole: tort ze świeczkami, dziadek wznosi kieliszek",
+      "morning": "Poranek: dzwoni budzik, kot budzi właściciela, kawa kipi"
+    },
+    "recordTitle": "Nagraj swój głos",
+    "membersOnly": "Nagrywać głos mogą tylko członkowie: zaloguj się lub zarejestruj.",
+    "saved": "Dziękujemy! Twoje nagranie jest już w grze.",
+    "yourRecording": "Twoje nagranie",
+    "play": "Graj",
+    "recordIntro": "Opisz obrazek tak, jak mówisz w domu, w swojej wsi czy mieście. Inni gracze będą słuchać i zgadywać, skąd jesteś. Im trafniej cię zgadują, tym więcej punktów dostajesz: +1 za każde oznaczenie blisko twoich stron (do 50) i jeszcze +20, gdy nagranie będzie w grze tydzień.",
+    "stepLanguage": "1. Język",
+    "stepPicture": "2. Obrazek",
+    "otherPicture": "Inny obrazek",
+    "recordTask": "Opowiedz własnymi słowami, co dzieje się na obrazku: kto tam jest, co robi, co będzie dalej. 20–60 sekund. Mów tak jak w domu, nie „książkowo”. Nie podawaj swojego imienia, adresu ani imion innych osób.",
+    "stepRecord": "3. Nagranie",
+    "stop": "Zatrzymaj",
+    "recordAgain": "Nagraj ponownie",
+    "record": "Nagraj",
+    "micError": "Brak dostępu do mikrofonu. Zezwól na niego w przeglądarce.",
+    "tooShort": "Nagranie jest za krótkie: potrzeba co najmniej {seconds} sekund.",
+    "stepPlace": "4. Skąd jesteś?",
+    "placeHint": "Miejsce, gdzie dorastałeś(-aś) lub gdzie tak się mówi. Graczom pokazujemy tylko miejscowość lub region — nigdy dokładniej.",
+    "consent": "Zgadzam się, aby mój głos był przechowywany i odtwarzany w grze. Nagranie mogę usunąć w każdej chwili (<privacy>prywatność</privacy>).",
+    "adult": "Mam co najmniej 16 lat i to mój własny głos.",
+    "corpus": "Zezwalam na użycie nagrania w otwartym korpusie mowy (CC BY 4.0) do badań.",
+    "sending": "Wysyłanie…",
+    "send": "Wyślij nagranie",
+    "sendError": "Nie udało się wysłać. Spróbuj ponownie.",
+    "tooMany": "Za dużo nagrań w ciągu godziny. Spróbuj później.",
+    "notFound": "Nie znaleziono nagrania: mogło zostać usunięte.",
+    "guesses": "{count, plural, =0 {nikt jeszcze nie zgadywał} one {zgadywano # raz} other {zgadywano # razy}}",
+    "average": "średnio {km} km",
+    "mine": "To twoje nagranie: {place}.",
+    "report": "Zgłoś",
+    "reportReason": "Co jest nie tak? (cudzy głos, imię lub adres, obelgi…)",
+    "reportSend": "Wyślij zgłoszenie",
+    "reported": "Dziękujemy, otrzymaliśmy zgłoszenie.",
+    "cancel": "Anuluj",
+    "delete": "Usuń nagranie",
+    "deleteConfirm": "Usunąć to nagranie na zawsze? Dźwięk, znaczniki graczy i dyskusja znikną.",
+    "hiddenNote": "Nagranie jest ukryte po zgłoszeniach lub przez redaktora: gracze go nie widzą, dopóki redaktor go nie przejrzy.",
+    "hiddenShort": "ukryte",
+    "discussionTitle": "Dyskusja",
+    "profileTitle": "„Skąd jest ten głos?”",
+    "profilePoints": "Twoje punkty: {points}",
+    "noRecordings": "Nie nagrałeś(-aś) jeszcze swojego głosu.",
+    "newAchievement": "Nowa odznaka: {name}",
+    "onLeaderboard": "Pokazuj moje imię w rankingu",
+    "leaderboardLink": "ranking",
+    "achievementsTitle": "Odznaki",
+    "myRecordings": "Moje nagrania",
+    "myGuesses": "Nagrania, które zgadywałem(-am)",
+    "noGuesses": "Nie zgadywałeś(-aś) jeszcze żadnego nagrania.",
+    "myGuessesHint": "Posłuchaj ponownie poza grą: punkty nie są już naliczane. Nagrania, przy których się pomyliłeś(-aś), pomogą wyćwiczyć słuch.",
+    "allLanguages": "Wszystkie języki",
+    "worstFirst": "Najpierw najgorsze",
+    "showMore": "Pokaż więcej ({count})",
+    "resultText": "Posłuchaj, jak mówią ludzie z różnych stron, i zgadnij na mapie, skąd są. Zdobędziesz więcej?",
+    "resultPlay": "Zagraj",
+    "achievement": {
+      "first_recording": {
+        "name": "Pierwsze nagranie",
+        "text": "Nagraj swój głos."
+      },
+      "first_from_region": {
+        "name": "Pionier",
+        "text": "Pierwsze nagranie z Twojego regionu lub kraju."
+      },
+      "five_recordings": {
+        "name": "Gawędziarz",
+        "text": "5 nagrań w jednym języku."
+      },
+      "bullseye": {
+        "name": "W dziesiątkę!",
+        "text": "Znacznik bliżej niż 50 km."
+      },
+      "streak": {
+        "name": "Dobra passa",
+        "text": "10 znaczników z rzędu bliżej niż 250 km."
+      },
+      "region_expert": {
+        "name": "Znawca regionu",
+        "text": "10 znaczników bliżej niż 100 km dla nagrań z jednego regionu."
+      }
+    },
+    "archiveCard": "Nagranie z otwartego archiwum: ktoś mówi tak, jak mówi się u niego w domu. Skąd pochodzi?",
+    "credit": "Nagranie: {author}",
+    "archiveSource": "Całe nagranie z opisem (Wikimedia Commons)"
   }
 }

@@ -1,10 +1,11 @@
 /** The project's own pages, in the order the menus list them. */
 export const INFO_PAGES = [
   "dialects",
-  "check",
+  "games",
   "community",
   "false-friends",
   "about",
+  "check",
   "sources",
   "support",
   "privacy",

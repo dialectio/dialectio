@@ -3,7 +3,7 @@ and their sessions. Guests keep using the site without an account."""
 
 from datetime import datetime
 
-from sqlalchemy import DateTime, ForeignKey, String, func
+from sqlalchemy import Boolean, DateTime, ForeignKey, String, func
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.models.base import Base
@@ -24,6 +24,8 @@ class User(Base):
     # When the member proved they own the email (Google sign-in; email links later)
     email_verified_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     role: Mapped[str] = mapped_column(String(20), default=MEMBER, server_default=MEMBER)
+    # Shown by name on the games' leaderboard (members can hide in the profile)
+    on_leaderboard: Mapped[bool] = mapped_column(Boolean, default=True, server_default="true")
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
 

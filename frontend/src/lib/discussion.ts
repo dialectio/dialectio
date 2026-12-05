@@ -42,7 +42,7 @@ export type WordCard = {
 export type WordComment = {
   id: number;
   author: string;
-  badge: "expert" | "editor" | null;
+  badge: "expert" | "editor" | "speaker" | null;
   body: string;
   created_at: string;
   edited_at: string | null;
@@ -54,7 +54,8 @@ export type WordComment = {
 };
 
 export type Discussion = {
-  card: WordCard;
+  /** A word's card; null for a recording of the voice game */
+  card: WordCard | null;
   comments: WordComment[];
   can_moderate: boolean;
 };
@@ -62,16 +63,22 @@ export type Discussion = {
 /** The longest comment the API takes */
 export const MAX_COMMENT = 2000;
 
-export const getDiscussion = (formId: number) =>
-  apiCall<Discussion>(`/api/forms/${formId}/discussion`);
+/** What is discussed: a word (one form) or a recording of the voice game. */
+export type Thread = { formId: number } | { recordingId: number };
+
+const threadPath = (thread: Thread) =>
+  "formId" in thread ? `/api/forms/${thread.formId}` : `/api/voice/recordings/${thread.recordingId}`;
+
+export const getDiscussion = (thread: Thread) =>
+  apiCall<Discussion>(`${threadPath(thread)}/discussion`);
 
 export const addComment = (
-  formId: number,
+  thread: Thread,
   body: string,
   replyTo: number | null,
   captcha: string,
 ) =>
-  apiCall<Discussion>(`/api/forms/${formId}/comments`, "POST", {
+  apiCall<Discussion>(`${threadPath(thread)}/comments`, "POST", {
     body,
     reply_to: replyTo,
     captcha,

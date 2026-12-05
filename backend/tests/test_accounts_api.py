@@ -84,6 +84,8 @@ def test_a_member_votes_as_themselves_with_more_weight(client: TestClient) -> No
         client.post(
             "/api/check/gold", json={"voter": browser_id, "token": card["gold"], "value": expected}
         )
+    # A point for each right control answer
+    assert client.get("/api/scores/mine").json()["total"] == len(quiz["cards"])
     detail = client.get("/api/concepts/by-slug/potato").json()
     form = next(
         f for lang in detail["languages"] if lang["code"].startswith("ukr-") for f in lang["forms"]

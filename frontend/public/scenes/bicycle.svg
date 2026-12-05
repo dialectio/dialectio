@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <title>Grandfather and grandson repair a bicycle with a flat tyre</title>
+  <!-- Dialectio scene, CC0 -->
+  <defs>
+    <style>
+      .o{stroke:#2d2a3e;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+      .l{fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#e8f4e0"/>
+  <!-- the shed wall with tools -->
+  <rect x="0" y="0" width="800" height="330" fill="#d9b48a"/>
+  <path d="M0 60 h800 M0 120 h800 M0 180 h800 M0 240 h800 M0 300 h800" stroke="#b08860" stroke-width="3"/>
+  <rect x="80" y="70" width="220" height="140" fill="#b07a4f" class="o"/>
+  <g class="o"><path d="M110 90 v60 M100 150 h20 v40 h-20z" fill="#8b8ba0"/><path d="M160 90 v70" stroke-width="8"/><circle cx="160" cy="170" r="12" fill="#e8433a"/><path d="M210 90 l20 20 l-10 10 l-20 -20z M220 110 l40 70" fill="#8b8ba0"/><path d="M270 90 v90 M260 90 h20" stroke-width="5"/></g>
+  <!-- window -->
+  <rect x="520" y="50" width="160" height="120" fill="#bfe3ff" class="o"/>
+  <path d="M600 50 v120 M520 110 h160" stroke="#2d2a3e" stroke-width="4"/>
+  <circle cx="650" cy="80" r="14" fill="#ffd54a"/>
+  <!-- floor -->
+  <rect y="330" width="800" height="170" fill="#a9a29a"/>
+  <path d="M0 330 h800" stroke="#2d2a3e" stroke-width="3"/>
+  <!-- the bicycle upside down, the front tyre flat -->
+  <g transform="translate(400 380)">
+    <circle cx="-110" cy="-80" r="62" fill="none" class="o" stroke-width="10"/>
+    <circle cx="-110" cy="-80" r="62" fill="none" stroke="#4b4b63" stroke-width="6"/>
+    <path d="M-110 -142 v124 M-172 -80 h124 M-154 -124 l88 88 M-66 -124 l-88 88" stroke="#9a9ab0" stroke-width="2"/>
+    <path d="M50 -80 m-62 0 a62 62 0 0 1 124 0 q0 40 -24 54 q-38 14 -76 0 q-24 -14 -24 -54z" fill="none" class="o" stroke-width="10"/>
+    <path d="M50 -80 m-62 0 a62 62 0 0 1 124 0 q0 40 -24 54 q-38 14 -76 0 q-24 -14 -24 -54z" fill="none" stroke="#4b4b63" stroke-width="6"/>
+    <path d="M50 -142 v110 M-12 -80 h124" stroke="#9a9ab0" stroke-width="2"/>
+    <path d="M-110 -80 l60 -80 h90 l10 80 M-50 -160 l-60 80 M-50 -160 l90 0 l-80 80 h-70" fill="none" stroke="#2f6fb3" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M-60 -160 v26 M-80 -134 h40" stroke="#2d2a3e" stroke-width="8" stroke-linecap="round"/>
+    <path d="M50 -80 l-10 -80 M40 -160 v30 M20 -128 q20 10 40 0" class="l" stroke="#2d2a3e" stroke-width="7"/>
+    <circle cx="-30" cy="-80" r="14" fill="#8b8ba0" class="o"/>
+    <!-- flat-tyre hiss -->
+    <path d="M110 -46 q16 -4 20 6 M116 -30 q14 0 16 10" class="l" stroke="#2d2a3e" stroke-width="2"/>
+  </g>
+  <!-- a basin of water with bubbles -->
+  <g transform="translate(600 440)">
+    <path d="M-50 -30 h100 l-10 40 h-80z" fill="#8b8ba0" class="o"/>
+    <path d="M-48 -28 h96" stroke="#4a90c2" stroke-width="6"/>
+    <g fill="#fff" class="o" stroke-width="2"><circle cx="-10" cy="-40" r="6"/><circle cx="6" cy="-54" r="4"/><circle cx="16" cy="-42" r="5"/></g>
+  </g>
+  <!-- grandfather with the pump -->
+  <g transform="translate(230 450)">
+    <path d="M-14 0 L-16 -70 M14 0 L16 -70" class="o l" stroke-width="12"/>
+    <path d="M-14 0 L-16 -70 M14 0 L16 -70" class="l" stroke="#4b4b63" stroke-width="9"/>
+    <rect x="-28" y="-150" width="56" height="86" rx="16" fill="#7bbf6a" class="o"/>
+    <path d="M-20 -130 L-50 -100 M20 -130 L44 -96" class="o l" stroke-width="12"/>
+    <path d="M-20 -130 L-50 -100 M20 -130 L44 -96" class="l" stroke="#7bbf6a" stroke-width="9"/>
+    <rect x="-60" y="-110" width="16" height="96" rx="4" fill="#e8433a" class="o"/>
+    <path d="M-72 -112 h40" stroke="#2d2a3e" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-52 -14 q40 30 120 -10 q60 -30 100 -60" class="l" stroke="#2d2a3e" stroke-width="4"/>
+    <circle cx="0" cy="-176" r="24" fill="#f1c7a3" class="o"/>
+    <path d="M-24 -184 q24 -34 48 0 q-10 -8 -24 -8 q-14 0 -24 8z" fill="#4b4b63" class="o"/>
+    <path d="M-26 -186 h52" stroke="#2d2a3e" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-14 -162 q14 14 28 0 q-6 -6 -14 -4 q-8 -2 -14 4z" fill="#e9e9ef" class="o" stroke-width="2"/>
+    <circle cx="-8" cy="-178" r="7" fill="none" class="o" stroke-width="2"/><circle cx="8" cy="-178" r="7" fill="none" class="o" stroke-width="2"/>
+  </g>
+  <!-- grandson kneeling with a wrench, oily cheek -->
+  <g transform="translate(470 460)">
+    <path d="M-20 0 h40 M-10 0 L-14 -30 M10 0 L20 -30" class="o l" stroke-width="10"/>
+    <path d="M-10 0 L-14 -30 M10 0 L20 -30" class="l" stroke="#2f6fb3" stroke-width="7"/>
+    <rect x="-20" y="-90" width="40" height="64" rx="14" fill="#ffd54a" class="o"/>
+    <path d="M-14 -76 L-40 -100 M14 -76 L40 -60" class="o l" stroke-width="10"/>
+    <path d="M-14 -76 L-40 -100 M14 -76 L40 -60" class="l" stroke="#f1c7a3" stroke-width="7"/>
+    <path d="M-40 -100 l-10 -18 m-6 4 l10 -10 m6 34 l-8 -10" class="l" stroke="#6b6b80" stroke-width="6"/>
+    <circle cx="0" cy="-110" r="18" fill="#f1c7a3" class="o"/>
+    <path d="M-18 -114 q18 -28 36 0 q-8 -8 -18 -8 q-10 0 -18 8z" fill="#e0a050" class="o"/>
+    <circle cx="-6" cy="-112" r="2.5" fill="#2d2a3e"/><circle cx="6" cy="-112" r="2.5" fill="#2d2a3e"/>
+    <path d="M-6 -100 q6 -4 12 0" class="l" stroke="#2d2a3e" stroke-width="2.5"/>
+    <ellipse cx="10" cy="-104" rx="5" ry="3" fill="#2d2a3e" opacity=".6"/>
+  </g>
+  <!-- a cat watching from a box -->
+  <rect x="680" y="360" width="90" height="60" fill="#d9a066" class="o"/>
+  <g transform="translate(725 362)">
+    <circle cx="0" cy="-16" r="16" fill="#6b6b80" class="o"/>
+    <path d="M-12 -26 l-3 -14 10 8 M12 -26 l3 -14 -10 8" fill="#6b6b80" class="o"/>
+    <circle cx="-5" cy="-18" r="2.5" fill="#ffd54a"/><circle cx="5" cy="-18" r="2.5" fill="#ffd54a"/>
+  </g>
+</svg>

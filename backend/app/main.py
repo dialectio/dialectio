@@ -24,8 +24,10 @@ from app.api import (
     points,
     profile,
     regions,
+    scores,
     speaker,
     stats,
+    voice,
 )
 from app.config import MEDIA_DIR, MEDIA_URL_PREFIX, settings
 from app.db.session import engine
@@ -55,6 +57,9 @@ app.include_router(profile.router)
 app.include_router(false_friends.router)
 app.include_router(community.router)
 app.include_router(points.router)
+app.include_router(voice.router)
+app.include_router(voice.editor_router)
+app.include_router(scores.router)
 
 app.add_middleware(GZipMiddleware, minimum_size=1000)
 app.add_middleware(

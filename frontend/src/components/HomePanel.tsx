@@ -102,6 +102,23 @@ export default function HomePanel({
         </span>
       </Link>
 
+      {/* "Where is this voice from?": listen to a speaker and mark the place on a map */}
+      <Link
+        href="/games/voice"
+        className="-mt-3 flex items-center gap-3 rounded-lg border border-sky-500/40 bg-sky-400/10 p-4 !no-underline hover:bg-sky-400/20"
+      >
+        <span aria-hidden="true" className="text-3xl">
+          🎙️
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold">{t("voiceTitle")}</span>
+          <span className="block text-sm opacity-80">{t("voiceText")}</span>
+        </span>
+        <span className="shrink-0 rounded-md bg-sky-600 px-3 py-1.5 text-sm font-medium text-white">
+          {t("gamePlay")}
+        </span>
+      </Link>
+
       {others.length > 0 && (
         <section>
           <h2 className="font-medium">{t("dialectsTitle")}</h2>

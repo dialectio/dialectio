@@ -107,7 +107,11 @@
     "commentHide": "hide",
     "commentRestore": "show and close the reports",
     "commentDelete": "delete",
-    "guest": "guest"
+    "guest": "guest",
+    "recordings": "Reported or hidden voice recordings ({count})",
+    "recordingComment": "Recording #{id}",
+    "openRecording": "recording page",
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
   },
   "Word": {
     "title": "{word} en distintos idiomas — escritura y pronunciación | Dialectio",
@@ -175,7 +179,8 @@
     "false-friends": "Falsos amigos",
     "community": "Comunidad",
     "menu": "Menú",
-    "support": "Apoyar"
+    "support": "Apoyar",
+    "games": "Juegos"
   },
   "About": {
     "title": "Acerca del proyecto",
@@ -208,12 +213,16 @@
     "tts": "Donde no hay una grabación real, la pronunciación se sintetiza con Piper, solo con voces cuya licencia lo permite. Estas grabaciones llevan la marca TTS.",
     "ownTitle": "Datos propios de Dialectio",
     "own": "Las palabras añadidas por los editores, los borradores y las traducciones automáticas de Dialectio están protegidos por derechos de autor (todos los derechos reservados). Las aportaciones de los visitantes se publican con su permiso.",
-    "descriptions": "Descripciones"
+    "descriptions": "Descripciones",
+    "scenesTitle": "Dibujos del juego",
+    "scenes": "Los dibujos de «¿De dónde es esta voz?» son ilustraciones propias de Dialectio, cedidas al dominio público (CC0 1.0): cualquiera puede usarlas libremente sin citar al autor.",
+    "archiveTitle": "Grabaciones de un archivo abierto",
+    "archive": "Algunas grabaciones de «¿De dónde es esta voz?» son fragmentos de vídeos con licencia libre en Wikimedia Commons (vídeos de Wikitongues, wikiexpediciones, televisión regional, grabaciones de dialectos; CC0, CC BY o CC BY-SA, la licencia figura bajo cada grabación). Cortamos un fragmento sin el nombre ni la ciudad de la persona; el vídeo completo y su descripción se abren después de tu respuesta."
   },
   "Privacy": {
     "title": "Política de privacidad",
     "metaDescription": "Qué datos recoge Dialectio y cómo los utiliza.",
-    "updated": "Actualizado: 15 de noviembre de 2026",
+    "updated": "Actualizado: 3 de diciembre de 2026",
     "intro": "Puedes usar Dialectio sin cuenta. No usamos cookies de seguimiento ni compartimos datos con redes publicitarias.",
     "contribTitle": "Cuando añades una palabra",
     "contrib": "Guardamos lo que escribes en el formulario: la palabra, el idioma o dialecto, el lugar y una grabación de voz (opcional), y que la envió tu cuenta. Tras la revisión, el nombre de tu cuenta y el lugar pueden mostrarse junto a la palabra. Al enviar una aportación, permites que Dialectio la publique.",
@@ -234,7 +243,9 @@
     "accountTitle": "Si te registras",
     "account": "Guardamos tu correo, tu nombre y un hash de tu contraseña (la contraseña no se guarda ni se puede recuperar del hash). Si entras con Google, Google solo nos facilita tu dirección de correo (verificada) y tu nombre; en ese caso no hace falta contraseña. Al entrar, el navegador recibe una cookie de sesión, que solo sirve para mantenerte dentro. Tus votos y respuestas a las tarjetas de control quedan ligados a la cuenta. Puedes borrar la cuenta en tu perfil: correo, nombre y sesiones desaparecen enseguida; los votos se quedan anónimos. Los idiomas y variedades de tu perfil y los resultados de tus pruebas de hablante se guardan con la cuenta y se borran con ella; las palabras que añadiste siguen en el sitio, ya sin tu nombre. Los correos (confirmación de la dirección, contraseña nueva, enlaces para entrar) se envían a través de Brevo (Sendinblue SAS, Francia): solo recibe tu dirección y el propio correo. Si solicitas ser experto, guardamos el texto de la solicitud; lo que un experto hace con las palabras queda en el registro de cambios con su nombre.",
     "commentsTitle": "Debates sobre palabras",
-    "comments": "Los comentarios en los debates sobre palabras son públicos: todos los ven con el nombre de tu perfil y la fecha. Puedes editar o eliminar tu comentario; al eliminar la cuenta se eliminan todos tus comentarios. Guardamos las denuncias de comentarios con un hash del identificador de quien denuncia (no con su nombre), para que nadie denuncie dos veces."
+    "comments": "Los comentarios en los debates sobre palabras son públicos: todos los ven con el nombre de tu perfil y la fecha. Puedes editar o eliminar tu comentario; al eliminar la cuenta se eliminan todos tus comentarios. Guardamos las denuncias de comentarios con un hash del identificador de quien denuncia (no con su nombre), para que nadie denuncie dos veces.",
+    "voiceTitle": "Grabaciones de voz en «¿De dónde es esta voz?»",
+    "voice": "Si grabas tu voz, guardamos el audio, el idioma, el dibujo y el lugar que indicaste (una localidad o solo la región o el país; «Estoy aquí ahora» redondea el lugar, como con las palabras). Los jugadores oyen la grabación sin tu nombre y ven el lugar solo después de su propia marca; tu nombre solo aparece si escribes tú en el debate de la grabación. Las marcas de los jugadores se guardan con el número de miembro o un hash del identificador del navegador del invitado. La grabación se guarda hasta que la eliminas (en tu perfil) o eliminas tu cuenta: entonces se borran también el archivo de audio, las marcas y el debate. Una grabación entra en el corpus abierto de habla viva (CC BY 4.0) solo con tu consentimiento aparte, sin tu nombre ni tu cuenta: audio, idioma, región y dibujo. Tras eliminarla, no la incluimos en las siguientes versiones del corpus, pero no podemos retirar las copias descargadas antes. Los puntos y logros de los miembros aparecen en la clasificación con su nombre de perfil; puedes ocultarte en tu perfil."
   },
   "Home": {
     "heading": "Mapa de dialectos y lenguas",
@@ -246,7 +257,9 @@
     "dialectsHint": "Una misma cosa, palabras distintas en España y América Latina.",
     "gameTitle": "Juego: Revisa palabras",
     "gameText": "¿Se dice así o no? Un clic por palabra ayuda al mapa.",
-    "gamePlay": "Jugar"
+    "gamePlay": "Jugar",
+    "voiceTitle": "Juego «¿De dónde es esta voz?»",
+    "voiceText": "Escucha cómo alguien describe un dibujo y adivina en el mapa de dónde es."
   },
   "Dialects": {
     "title": "Dialectos y lenguas regionales",
@@ -370,7 +383,7 @@
   "Terms": {
     "title": "Condiciones de uso",
     "metaDescription": "Normas de uso de Dialectio: datos, aportaciones, responsabilidad.",
-    "updated": "Actualizado: 15 de noviembre de 2026",
+    "updated": "Actualizado: 3 de diciembre de 2026",
     "serviceTitle": "Qué es Dialectio",
     "service": "Dialectio es un sitio de divulgación que muestra en un mapa cómo suenan las palabras en distintos idiomas y dialectos. Algunas palabras se recogieron automáticamente o son borradores sin verificar (marca «≈»), por lo que los datos pueden contener errores. El sitio no sustituye a un diccionario ni a una obra de referencia científica.",
     "contentTitle": "Uso de los contenidos",
@@ -385,7 +398,9 @@
     "changes": "Podemos actualizar estas condiciones; la fecha de la última actualización figura al principio de la página.",
     "contact": "Preguntas y reclamaciones: <link>dialectio.team@gmail.com</link>.",
     "discussionsTitle": "Debates",
-    "discussions": "Los miembros registrados pueden escribir en los debates, en cualquier idioma. Un comentario aparece al momento y su autor es responsable de él. Cualquiera puede denunciar un comentario; tras tres denuncias de distintos miembros se oculta hasta que decida un editor. Los editores y los expertos de la variedad pueden ocultar o eliminar un comentario que incumpla las normas de conducta o la ley."
+    "discussions": "Los miembros registrados pueden escribir en los debates, en cualquier idioma. Un comentario aparece al momento y su autor es responsable de él. Cualquiera puede denunciar un comentario; tras tres denuncias de distintos miembros se oculta hasta que decida un editor. Los editores y los expertos de la variedad pueden ocultar o eliminar un comentario que incumpla las normas de conducta o la ley.",
+    "voiceTitle": "Grabaciones de voz",
+    "voice": "Graba solo tu propia voz y solo si tienes 16 años o más. No digas nombres, direcciones ni teléfonos, y no grabes voces ajenas, música ni palabrotas. Sin el consentimiento para el corpus, la grabación se usa solo en el juego de este sitio y puedes eliminarla cuando quieras. La grabación entra en el juego al instante; tras tres denuncias de miembros se oculta hasta que decida un editor, y los editores pueden ocultar o eliminar grabaciones que incumplan estas normas. Solo los miembros ganan puntos; si se inflan (varias cuentas, pistas), podemos anularlos y limitar el acceso."
   },
   "Imprint": {
     "title": "Aviso legal",
@@ -680,12 +695,168 @@
     "reports": "denuncias: {count}",
     "badge": {
       "expert": "experto",
-      "editor": "editor"
-    }
+      "editor": "editor",
+      "speaker": "hablante"
+    },
+    "titleRecording": "Debate de la grabación",
+    "noCommentsRecording": "Nadie ha escrito todavía. ¿De dónde crees que es quien habla y qué te dio la pista?",
+    "placeholderRecording": "¿Qué palabras o sonidos delataron el lugar? Escribe en cualquier idioma."
   },
   "Points": {
     "close": "Cerrar",
     "people": "{count, plural, =0 {Añadida sin miembro} one {# miembro dice que aquí se dice así} other {# miembros dicen que aquí se dice así}}",
     "disputed": "Los locales lo dudan: algunas personas de aquí dicen que no se dice así. Si en tu zona se dice así, pulsa «Sí»."
+  },
+  "Games": {
+    "title": "Juegos",
+    "metaDescription": "Juegos sobre lenguas y dialectos: adivina de dónde es una voz y revisa palabras.",
+    "intro": "Juega y ayuda al mapa: adivina de dónde es una voz, graba tu propio dialecto y revisa palabras.",
+    "yourScore": "Tus puntos: {points}",
+    "voiceTitle": "¿De dónde es esta voz?",
+    "voiceText": "Escucha a alguien describir un dibujo y marca en el mapa de dónde es.",
+    "recordTitle": "Graba tu voz",
+    "recordText": "Describe un dibujo como hablas en casa y deja que los demás adivinen de dónde eres.",
+    "checkTitle": "Revisa las palabras",
+    "checkText": "¿Se dice así o no? Un clic por palabra.",
+    "leaderboardTitle": "Clasificación",
+    "leaderboardMeta": "Los mejores jugadores de Dialectio esta semana y de siempre: adivinar voces, grabaciones, revisar palabras.",
+    "leaderboardText": "Quién adivina mejor las voces y más ayuda al diccionario, esta semana y desde siempre.",
+    "thisWeek": "Esta semana",
+    "allTime": "Siempre",
+    "allLanguages": "Todos los idiomas",
+    "leaderboardError": "No se pudo cargar la clasificación.",
+    "leaderboardEmpty": "Aún no hay nadie. ¡Juega primero!",
+    "you": "tú",
+    "pointsShort": "{points}",
+    "leaderboardNote": "Puntos: por las marcas en «¿De dónde es esta voz?»; quien habla recibe +1 por cada marca a menos de 100 km (hasta 50 por grabación) y +20 cuando la grabación lleva una semana en el juego; +1 por cada respuesta correcta en «Revisa las palabras»; +10 por una palabra añadida y aceptada; +10 por un logro. La semana empieza el lunes (hora de Kyiv). Puedes ocultar tu nombre en el perfil.",
+    "leaderboardGuest": "Los puntos son para los miembros.",
+    "signIn": "Iniciar sesión o registrarse"
+  },
+  "Voice": {
+    "title": "¿De dónde es esta voz?",
+    "metaDescription": "Un juego: escucha a alguien describir un dibujo en su dialecto y adivina en el mapa de dónde es.",
+    "intro": "Escucha a alguien describir un dibujo con sus propias palabras y marca en el mapa de dónde crees que es. Cuanto más cerca, más puntos.",
+    "loading": "Cargando…",
+    "error": "No se pudo cargar.",
+    "again": "Reintentar",
+    "empty": "Todavía no hay grabaciones en esta lengua que no hayas escuchado.",
+    "recordYours": "Graba tu voz",
+    "progress": "Grabación {n} de {of}",
+    "points": "{points, plural, one {# punto} other {# puntos}}",
+    "seeAnswer": "El marcador verde indica de dónde es la persona; el morado es el tuyo.",
+    "markHint": "Haz clic en el mapa donde crees que es la persona.",
+    "next": "Siguiente",
+    "summary": "Resultado",
+    "discuss": "Grabación y comentarios",
+    "answer": "Responder",
+    "total": "{points, plural, one {# punto} other {# puntos}} en {count, plural, one {# grabación} other {# grabaciones}}",
+    "guestHint": "Inicia sesión para guardar tus puntos en tu perfil.",
+    "signIn": "Iniciar sesión",
+    "playAgain": "Jugar otra vez",
+    "share": "Compartir",
+    "shareText": "Saqué {points} puntos en «¿De dónde es esta voz?» en Dialectio. ¿Me superas?",
+    "from": "La persona es de:",
+    "distance": "a {km} km de tu marcador",
+    "repeated": "ya habías respondido a esta grabación",
+    "scoringTitle": "Cómo se cuentan los puntos",
+    "scoringStep": "hasta {km} km — {points}",
+    "scoringCountry": "país acertado — otros +{points}",
+    "scoringScale": "En inglés, español y francés las distancias son mayores: se hablan en territorios más extensos.",
+    "scene": {
+      "football": "Niños jugando al fútbol en el patio",
+      "market": "Un mercado: la vendedora, compradores, un gato bajo el puesto",
+      "kitchen": "La abuela hornea en la cocina y el nieto coge una empanada",
+      "rain": "Lluvia en la parada, el autobús salpica un charco",
+      "winter": "Invierno en un pueblo: niños en trineo y un perro corriendo detrás",
+      "beach": "La playa: una niña hace un castillo de arena, una gaviota roba un bocadillo",
+      "picnic": "Un pícnic: el perro se escapa con las salchichas, una niña lo persigue",
+      "bicycle": "El abuelo y su nieto arreglan una bici con una rueda pinchada",
+      "feast": "Una fiesta en la mesa: tarta con velas, el abuelo levanta la copa",
+      "morning": "La mañana: suena el despertador, el gato despierta a su dueño, el café se sale"
+    },
+    "recordTitle": "Graba tu voz",
+    "membersOnly": "Solo los miembros pueden grabar su voz: inicia sesión o crea una cuenta.",
+    "saved": "¡Gracias! Tu grabación ya está en el juego.",
+    "yourRecording": "Tu grabación",
+    "play": "Jugar",
+    "recordIntro": "Describe el dibujo como hablas en casa, en tu pueblo o ciudad. Otras personas escucharán y adivinarán de dónde eres. Cuanto más cerca acierten, más puntos ganas: +1 por cada marca cerca de tu tierra (hasta 50) y +20 más cuando la grabación lleve una semana en el juego.",
+    "stepLanguage": "1. Lengua",
+    "stepPicture": "2. Dibujo",
+    "otherPicture": "Otro dibujo",
+    "recordTask": "Cuenta con tus palabras qué pasa en el dibujo: quién está, qué hace, qué pasará después. 20–60 segundos. Habla como en casa, no «como en los libros». No digas tu nombre, tu dirección ni nombres de otras personas.",
+    "stepRecord": "3. Grabación",
+    "stop": "Detener",
+    "recordAgain": "Grabar de nuevo",
+    "record": "Grabar",
+    "micError": "Sin acceso al micrófono. Permítelo en el navegador.",
+    "tooShort": "La grabación es demasiado corta: al menos {seconds} segundos.",
+    "stepPlace": "4. ¿De dónde eres?",
+    "placeHint": "Donde creciste o donde se habla así. A los jugadores solo les mostramos la localidad o la región, nunca más exacto.",
+    "consent": "Acepto que mi voz se guarde y se reproduzca en el juego. Puedo borrar la grabación en cualquier momento (<privacy>privacidad</privacy>).",
+    "adult": "Tengo 16 años o más y es mi propia voz.",
+    "corpus": "Permito usar la grabación en el corpus abierto del habla (CC BY 4.0) para la investigación.",
+    "sending": "Enviando…",
+    "send": "Enviar la grabación",
+    "sendError": "No se pudo enviar. Inténtalo de nuevo.",
+    "tooMany": "Demasiadas grabaciones en una hora. Inténtalo más tarde.",
+    "notFound": "Grabación no encontrada: puede que se haya borrado.",
+    "guesses": "{count, plural, =0 {nadie ha adivinado todavía} one {adivinada # vez} other {adivinada # veces}}",
+    "average": "{km} km de media",
+    "mine": "Es tu grabación: {place}.",
+    "report": "Denunciar",
+    "reportReason": "¿Qué pasa? (voz de otra persona, nombre o dirección, insultos…)",
+    "reportSend": "Enviar la denuncia",
+    "reported": "Gracias, hemos recibido la denuncia.",
+    "cancel": "Cancelar",
+    "delete": "Eliminar la grabación",
+    "deleteConfirm": "¿Eliminar esta grabación para siempre? Se borrarán el audio, las marcas de los jugadores y el debate.",
+    "hiddenNote": "La grabación está oculta tras denuncias o por un editor: los jugadores no la ven hasta que un editor la revise.",
+    "hiddenShort": "oculta",
+    "discussionTitle": "Debate",
+    "profileTitle": "«¿De dónde es esta voz?»",
+    "profilePoints": "Tus puntos: {points}",
+    "noRecordings": "Aún no has grabado tu voz.",
+    "newAchievement": "Nuevo logro: {name}",
+    "onLeaderboard": "Mostrar mi nombre en la clasificación",
+    "leaderboardLink": "clasificación",
+    "achievementsTitle": "Logros",
+    "myRecordings": "Mis grabaciones",
+    "myGuesses": "Grabaciones que he adivinado",
+    "noGuesses": "Todavía no has adivinado ninguna grabación.",
+    "myGuessesHint": "Escúchalas de nuevo fuera del juego: ya no suman puntos. Las que fallaste te ayudan a entrenar el oído.",
+    "allLanguages": "Todos los idiomas",
+    "worstFirst": "Peores primero",
+    "showMore": "Mostrar más ({count})",
+    "resultText": "Escucha cómo habla la gente de distintos lugares y adivina en el mapa de dónde es. ¿Sacarás más puntos?",
+    "resultPlay": "Jugar",
+    "achievement": {
+      "first_recording": {
+        "name": "Primera grabación",
+        "text": "Graba tu voz."
+      },
+      "first_from_region": {
+        "name": "Pionero",
+        "text": "La primera grabación de tu región o país."
+      },
+      "five_recordings": {
+        "name": "Narrador",
+        "text": "5 grabaciones en un idioma."
+      },
+      "bullseye": {
+        "name": "¡En el blanco!",
+        "text": "Una marca a menos de 50 km."
+      },
+      "streak": {
+        "name": "Racha",
+        "text": "10 marcas seguidas a menos de 250 km."
+      },
+      "region_expert": {
+        "name": "Experto local",
+        "text": "10 marcas a menos de 100 km en grabaciones de una región."
+      }
+    },
+    "archiveCard": "Una grabación de un archivo abierto: alguien habla como se habla en su casa. ¿De dónde es?",
+    "credit": "Grabación: {author}",
+    "archiveSource": "La grabación completa con su descripción (Wikimedia Commons)"
   }
 }
