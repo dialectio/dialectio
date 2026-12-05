@@ -32,10 +32,10 @@ export function defaultLanguage(locale: string): VoiceLanguage {
 export const LANGUAGE_BOUNDS: Record<VoiceLanguage, number[]> = {
   ukr: [22, 44, 40.5, 52.5],
   pol: [14, 49, 24.5, 55],
-  deu: [5.5, 45.5, 17.5, 55.2],
+  deu: [5.5, 43.5, 26.5, 55.2], // with the German-speaking islands in Hungary and Transylvania
   fra: [-5.5, 41.5, 9.5, 51.5],
   spa: [-118, -56, 5, 44],
-  eng: [-125, 20, 10, 60],
+  eng: [-125, 10, 10, 61], // North America, the Caribbean, the British Isles with Shetland
 };
 
 /** A place's name in the interface language. */
