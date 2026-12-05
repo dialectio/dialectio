@@ -779,7 +779,7 @@
     "saved": "Merci ! Votre enregistrement est déjà dans le jeu.",
     "yourRecording": "Votre enregistrement",
     "play": "Jouer",
-    "recordIntro": "Décrivez l’image comme vous parlez chez vous, dans votre village ou votre ville. Les autres joueurs écouteront et devineront d’où vous venez.",
+    "recordIntro": "Décrivez l’image comme vous parlez chez vous, dans votre village ou votre ville. Les autres joueurs écouteront et devineront d’où vous venez. Plus on vous devine précisément, plus vous gagnez de points : +1 pour chaque repère près de chez vous (jusqu’à 50) et encore +20 quand l’enregistrement est dans le jeu depuis une semaine.",
     "stepLanguage": "1. Langue",
     "stepPicture": "2. Image",
     "otherPicture": "Une autre image",

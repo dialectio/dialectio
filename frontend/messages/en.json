@@ -779,7 +779,7 @@
     "saved": "Thank you! Your recording is in the game now.",
     "yourRecording": "Your recording",
     "play": "Play",
-    "recordIntro": "Describe the picture the way you speak at home, in your village or town. Other players will listen and guess where you are from.",
+    "recordIntro": "Describe the picture the way you speak at home, in your village or town. Other players will listen and guess where you are from. The closer they guess, the more points you get: +1 for each mark near your home (up to 50) and +20 more once the recording has been in the game for a week.",
     "stepLanguage": "1. Language",
     "stepPicture": "2. Picture",
     "otherPicture": "Another picture",
