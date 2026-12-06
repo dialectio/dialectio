@@ -207,5 +207,82 @@
     "start": 77.6,
     "end": 116.4,
     "note": "Manderscheid, Eifel. Passage: a wedding custom, after he names the town."
+  },
+  {
+    "clip": "eng-simon-cumbria",
+    "file": "WIKITONGUES- Simon speaking Cumbrian.webm",
+    "language": "eng",
+    "region": "GB-NW",
+    "credit": "Wikitongues, Simon Roper",
+    "license": "CC BY 3.0",
+    "start": 138.2,
+    "end": 180.6,
+    "note": "Cumbrian dialect (town not given). Passage: his grandfather's motto, after he names the dialect and the county."
+  },
+  {
+    "clip": "eng-david-aberdeen",
+    "file": "WIKITONGUES- David speaking Doric Scots and English.webm",
+    "language": "eng",
+    "geonames": 2657832,
+    "credit": "Wikitongues, David Campbell",
+    "license": "CC BY 3.0",
+    "start": 21.6,
+    "end": 96.2,
+    "note": "Doric (north-east Scots), grew up in the north-east of Scotland (Aberdeen as its city). Passage: the fisher skipper's interview, after he names the region."
+  },
+  {
+    "clip": "eng-christine-shetland",
+    "file": "WIKITONGUES- Christine speaking Shetlandic.webm",
+    "language": "eng",
+    "geonames": 2644605,
+    "credit": "Christine de Luca",
+    "license": "CC BY 3.0",
+    "start": 480.9,
+    "end": 550.9,
+    "note": "Shetlandic (Lerwick as Shetland's town). Passage: her dialect poem 'Discontinuity', after the glossary that names Shetland."
+  },
+  {
+    "clip": "eng-caroline-charleston",
+    "file": "WIKITONGUES- Caroline speaking Gullah and English.webm",
+    "language": "eng",
+    "geonames": 4574324,
+    "credit": "Wikitongues, Carolyn Jabulile White",
+    "license": "CC BY 3.0",
+    "start": 41.0,
+    "end": 102.0,
+    "note": "Gullah storyteller from Charleston, South Carolina. Passage: plantation food, after she names the city."
+  },
+  {
+    "clip": "eng-ashmi-new-york",
+    "file": "Ashmi 20200622 eng.ogg",
+    "language": "eng",
+    "geonames": 5128581,
+    "credit": "Wikitongues, Ashmi",
+    "license": "CC BY-SA 4.0",
+    "start": 55.0,
+    "end": 98.8,
+    "note": "Born and living in New York City. Passage: the census message, after she names the city."
+  },
+  {
+    "clip": "deu-maria-perbal",
+    "file": "WIKITONGUES- Mária speaking Swabian and Hungarian.webm",
+    "language": "deu",
+    "geonames": 3046487,
+    "credit": "Wikitongues, Márton Tóth",
+    "license": "CC BY-SA 4.0",
+    "start": 6.0,
+    "end": 89.6,
+    "note": "Danube Swabian in Perbál, Hungary. Passage: a story from her farm life."
+  },
+  {
+    "clip": "pol-cieszyn-ciasteczka",
+    "file": "Ganz swoi.webm",
+    "language": "pol",
+    "geonames": 3101321,
+    "credit": "Publiclunch",
+    "license": "CC BY-SA 4.0",
+    "start": 6.0,
+    "end": 56.0,
+    "note": "Cieszyn Silesian (town assumed from the dialect: Cieszyn). Passage: a poem about Christmas biscuits, before the dialect is named."
   }
 ]
