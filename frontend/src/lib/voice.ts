@@ -33,7 +33,7 @@ export const LANGUAGE_BOUNDS: Record<VoiceLanguage, number[]> = {
   ukr: [22, 44, 40.5, 52.5],
   pol: [14, 49, 24.5, 55],
   deu: [5.5, 43.5, 26.5, 55.2], // with the German-speaking islands in Hungary and Transylvania
-  fra: [-5.5, 41.5, 9.5, 51.5],
+  fra: [-95, 28, 10, 53], // France, Belgium, Switzerland, Quebec, New England, Louisiana
   spa: [-118, -56, 5, 44],
   eng: [-125, 10, 10, 61], // North America, the Caribbean, the British Isles with Shetland
 };

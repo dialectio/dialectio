@@ -123,13 +123,13 @@
   {
     "clip": "eng-louis-lafayette",
     "file": "WIKITONGUES- Louis speaking Louisiana French & English.webm",
-    "language": "eng",
+    "language": "fra",
     "geonames": 4330145,
     "credit": "Wikitongues",
     "license": "CC BY 3.0",
     "start": 188.0,
     "end": 212.6,
-    "note": "Lafayette, Louisiana (speaks English here). Passage: why he speaks French."
+    "note": "Lafayette, Louisiana. Passage (in Louisiana French): why he speaks French. The clip name keeps 'eng' because recordings are matched by it."
   },
   {
     "clip": "ukr-opishnia-kasha",
@@ -284,5 +284,38 @@
     "start": 6.0,
     "end": 56.0,
     "note": "Cieszyn Silesian (town assumed from the dialect: Cieszyn). Passage: a poem about Christmas biscuits, before the dialect is named."
+  },
+  {
+    "clip": "fra-maxime-quebec",
+    "file": "WIKITONGUES- Maxime speaking Québecois French.webm",
+    "language": "fra",
+    "region": "CA-QC",
+    "credit": "Wikitongues, Maxime Rioux",
+    "license": "CC BY-SA 4.0",
+    "start": 88.8,
+    "end": 165.3,
+    "note": "From Québec (town not given). Passage: the Scrabble story in an Estonian café (travel, not his home)."
+  },
+  {
+    "clip": "fra-christian-berlin-nh",
+    "file": "WIKITONGUES- Christian speaking New England French.webm",
+    "language": "fra",
+    "geonames": 5083330,
+    "credit": "Wikitongues",
+    "license": "CC BY 3.0",
+    "start": 89.9,
+    "end": 113.9,
+    "note": "New England French of the Berlin area, New Hampshire (Androscoggin river). Passage: the language may die out, after he names the region."
+  },
+  {
+    "clip": "pol-otmar-jablunkov",
+    "file": "WIKITONGUES- Otmar speaking Po Naszymu.webm",
+    "language": "pol",
+    "geonames": 3074593,
+    "credit": "Wikitongues, Robert Keresztesy",
+    "license": "CC BY-SA 4.0",
+    "start": 40.4,
+    "end": 88.1,
+    "note": "Po naszymu (Cieszyn Silesian of the Czech side, Goral). Town assumed: Jablunkov area. Passage: shepherds' culture, before he greets the Romanian Gorals."
   }
 ]
