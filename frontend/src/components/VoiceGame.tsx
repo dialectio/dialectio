@@ -19,6 +19,7 @@ import {
   sendGuess,
   STEPS,
   type VoiceCard,
+  type VoiceCredit,
   type VoiceLanguage,
   VOICE_LANGUAGES,
 } from "@/lib/voice";
@@ -92,19 +93,25 @@ export function VoiceCardView({ card }: { card: VoiceCard }) {
         </div>
       )}
       <audio key={card.id} controls preload="none" src={audioUrl(card.audio)} className="w-full" />
-      {card.credit && (
-        <p className="text-xs opacity-70">
-          {t("credit", { author: card.credit.author })} ·{" "}
-          {card.credit.license_url ? (
-            <a href={card.credit.license_url} target="_blank" rel="noopener noreferrer" className="underline">
-              {card.credit.license}
-            </a>
-          ) : (
-            card.credit.license
-          )}
-        </p>
-      )}
+      {card.credit && <CreditLine credit={card.credit} />}
     </div>
+  );
+}
+
+/** "Recording: author · license"; before the mark the author is still hidden. */
+function CreditLine({ credit }: { credit: VoiceCredit }) {
+  const t = useTranslations("Voice");
+  return (
+    <p className="text-xs opacity-70">
+      {credit.author ? t("credit", { author: credit.author }) : t("creditAfterAnswer")} ·{" "}
+      {credit.license_url ? (
+        <a href={credit.license_url} target="_blank" rel="noopener noreferrer" className="underline">
+          {credit.license}
+        </a>
+      ) : (
+        credit.license
+      )}
+    </p>
   );
 }
 
@@ -134,6 +141,11 @@ export function ResultLine({ result }: { result: GuessResult }) {
             {t(result.answer.source_url.includes("Lingua_Libre") ? "archiveWordsSource" : "archiveSource")}
           </a>
         </p>
+      )}
+      {result.answer.credit && (
+        <div className="mt-1">
+          <CreditLine credit={result.answer.credit} />
+        </div>
       )}
       {result.achievements && result.achievements.length > 0 && (
         <div className="mt-2">

@@ -858,6 +858,7 @@
     "archiveCard": "Un enregistrement d’une archive ouverte : quelqu’un parle comme on parle chez lui. D’où vient-il ?",
     "archiveWordsCard": "Un enregistrement de l’archive ouverte Lingua Libre : quelqu’un lit des mots et des expressions comme on les dit chez lui. D’où vient-il ?",
     "credit": "Enregistrement : {author}",
+    "creditAfterAnswer": "L’auteur est indiqué après la réponse",
     "archiveSource": "L’enregistrement complet et sa description (Wikimedia Commons)",
     "archiveWordsSource": "Tous les enregistrements de cette personne (Lingua Libre, Wikimedia Commons)"
   }

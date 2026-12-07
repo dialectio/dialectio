@@ -858,6 +858,7 @@
     "archiveCard": "Nagranie z otwartego archiwum: ktoś mówi tak, jak mówi się u niego w domu. Skąd pochodzi?",
     "archiveWordsCard": "Nagranie z otwartego archiwum Lingua Libre: ktoś czyta słowa i wyrażenia tak, jak mówi u siebie w domu. Skąd pochodzi?",
     "credit": "Nagranie: {author}",
+    "creditAfterAnswer": "Autor zostanie podany po odpowiedzi",
     "archiveSource": "Całe nagranie z opisem (Wikimedia Commons)",
     "archiveWordsSource": "Wszystkie nagrania tej osoby (Lingua Libre, Wikimedia Commons)"
   }

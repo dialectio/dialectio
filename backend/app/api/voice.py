@@ -246,10 +246,11 @@ LICENSE_URLS = {
 
 
 class Credit(BaseModel):
-    """Whom an archive recording is credited to. The file's page comes only with the answer:
-    its title names the dialect."""
+    """Whom an archive recording is credited to. The author and the file's page come only with
+    the answer: names like "Kharkivian" or a file title naming the dialect give the place away."""
 
-    author: str
+    # None on a card before the player's mark
+    author: str | None
     license: str
     license_url: str | None
     # Lingua Libre: words and phrases read one by one, not free speech
@@ -268,12 +269,12 @@ class Card(BaseModel):
     credit: Credit | None = None
 
 
-def credit_of(recording: VoiceRecording) -> Credit | None:
+def credit_of(recording: VoiceRecording, with_author: bool = True) -> Credit | None:
     source = recording.source
     if source is None:
         return None
     return Credit(
-        author=recording.credit or source.name,
+        author=(recording.credit or source.name) if with_author else None,
         license=source.license,
         license_url=LICENSE_URLS.get(source.license),
         words=source.name.startswith(LINGUA_LIBRE),
@@ -292,7 +293,7 @@ def card(recording: VoiceRecording) -> Card:
         scene=recording.scene,
         audio=audio_url(recording),
         duration_s=recording.duration_s,
-        credit=credit_of(recording),
+        credit=credit_of(recording, with_author=False),
     )
 
 
@@ -343,6 +344,8 @@ class Answer(BaseModel):
     region_names: dict[str, str]
     # An archive recording's file page (its title tells the dialect, so only with the answer)
     source_url: str | None = None
+    # An archive recording's author and license
+    credit: Credit | None = None
 
 
 class Mark(BaseModel):
@@ -374,6 +377,7 @@ def answer_of(recording: VoiceRecording) -> Answer:
         place_names=place,
         region_names=region_names,
         source_url=recording.source.url if recording.source else None,
+        credit=credit_of(recording),
     )
 
 

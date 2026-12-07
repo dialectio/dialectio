@@ -858,6 +858,7 @@
     "archiveCard": "Запис з відкритого архіву: людина говорить так, як говорять у неї вдома. Звідки вона?",
     "archiveWordsCard": "Запис з відкритого архіву Lingua Libre: людина вимовляє слова й вирази так, як звикла вдома. Звідки вона?",
     "credit": "Запис: {author}",
+    "creditAfterAnswer": "Автора буде вказано після відповіді",
     "archiveSource": "Повний запис з описом (Wikimedia Commons)",
     "archiveWordsSource": "Усі записи цього мовця (Lingua Libre, Wikimedia Commons)"
   }

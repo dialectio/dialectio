@@ -858,6 +858,7 @@
     "archiveCard": "Eine Aufnahme aus einem offenen Archiv: Jemand spricht so, wie man bei ihm zu Hause spricht. Woher kommt die Person?",
     "archiveWordsCard": "Eine Aufnahme aus dem offenen Archiv Lingua Libre: Jemand liest Wörter und Wendungen so, wie man sie bei ihm zu Hause sagt. Woher kommt die Person?",
     "credit": "Aufnahme: {author}",
+    "creditAfterAnswer": "Die Urheberin oder der Urheber wird nach der Antwort genannt",
     "archiveSource": "Die ganze Aufnahme mit Beschreibung (Wikimedia Commons)",
     "archiveWordsSource": "Alle Aufnahmen dieser Person (Lingua Libre, Wikimedia Commons)"
   }

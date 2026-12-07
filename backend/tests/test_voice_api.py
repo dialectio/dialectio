@@ -303,7 +303,7 @@ def test_archive_recordings_are_credited_and_earn_no_speaker_points() -> None:
         page = player.get(f"/api/voice/recordings/{recording_id}", params={"voter": voter}).json()
         assert page["card"]["scene"] is None
         assert page["card"]["credit"] == {
-            "author": "Wikitongues, Test Speaker",
+            "author": None,
             "license": "CC BY-SA 4.0",
             "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
             "words": False,
@@ -317,6 +317,8 @@ def test_archive_recordings_are_credited_and_earn_no_speaker_points() -> None:
         result = response.json()
         assert result["mark"]["points"] == 110
         assert result["answer"]["source_url"].startswith("https://commons.wikimedia.org/")
+        # The author only with the answer: a name may give the place away
+        assert result["answer"]["credit"]["author"] == "Wikitongues, Test Speaker"
         with SessionLocal() as session:
             assert not session.scalars(
                 select(ScoreEvent).where(ScoreEvent.ref_id == recording_id,
