@@ -21,12 +21,29 @@ const site = (locale: string) => ({
 });
 
 /** The home page: the website and its open data. */
+/** The project's own profiles: they tie the brand name to the site in search engines. */
+const SOCIAL_PROFILES = [
+  "https://bsky.app/profile/dialectio.bsky.social",
+  "https://www.instagram.com/dialectio.team/",
+  "https://www.threads.com/@dialectio.team",
+];
+
 export function siteData(locale: string, description: string) {
   const url = `${SITE_URL}/${locale}`;
   return {
     "@context": CONTEXT,
     "@graph": [
-      { "@type": "WebSite", name: "Dialectio", url, inLanguage: locale, description },
+      // Google takes the site's name from the WebSite of the root page: the name and
+      // alternateName keep "Dialectio" from being read as a typo of other brands.
+      {
+        "@type": "WebSite",
+        name: "Dialectio",
+        alternateName: ["dialectio.org", "Діалектіо"],
+        url: `${SITE_URL}/`,
+        inLanguage: locale,
+        description,
+        publisher: { "@id": `${SITE_URL}/#organization` },
+      },
       {
         "@type": "Dataset",
         name: "Dialectio",
@@ -37,7 +54,14 @@ export function siteData(locale: string, description: string) {
         // The data mixes licenses (Wikidata CC0, Wiktionary CC BY-SA, our own words): the terms
         // page lists them. Google Search Console flags a Dataset without a license.
         license: `${url}/terms`,
-        creator: { "@type": "Organization", name: "Dialectio", url: SITE_URL },
+        creator: { "@id": `${SITE_URL}/#organization` },
+      },
+      {
+        "@type": "Organization",
+        "@id": `${SITE_URL}/#organization`,
+        name: "Dialectio",
+        url: `${SITE_URL}/`,
+        sameAs: SOCIAL_PROFILES,
       },
     ],
   };

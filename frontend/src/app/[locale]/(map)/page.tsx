@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import HomePanel from "@/components/HomePanel";
 import JsonLd from "@/components/JsonLd";
 import { getConceptBySlug, listFeaturedConcepts } from "@/lib/api";
+import { pageMetadata } from "@/lib/metadata";
 import { siteData } from "@/lib/structuredData";
 import { dialectLanguage } from "@/lib/visitor";
 
@@ -19,7 +20,8 @@ function dayNumber() {
 export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata" });
-  return { title: t("homeTitle"), description: t("description") };
+  // canonical and hreflang like the other pages, with the full title (no " · Dialectio")
+  return { ...pageMetadata(locale, "", "", t("description")), title: t("homeTitle") };
 }
 
 export default async function Home({ params }: PageProps<"/[locale]">) {

@@ -36,7 +36,11 @@ export async function generateMetadata({
 }: LayoutProps<"/[locale]">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata" });
-  return { title: "Dialectio", description: t("description") };
+  return {
+    title: "Dialectio",
+    description: t("description"),
+    openGraph: { siteName: "Dialectio", locale, type: "website" },
+  };
 }
 
 export default async function LocaleLayout({
