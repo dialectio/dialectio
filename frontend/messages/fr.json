@@ -217,7 +217,7 @@
     "scenesTitle": "Images du jeu",
     "scenes": "Les images de « D’où vient cette voix ? » sont des illustrations propres à Dialectio, versées dans le domaine public (CC0 1.0) : chacun peut les utiliser librement sans citer l’auteur.",
     "archiveTitle": "Enregistrements d’une archive ouverte",
-    "archive": "Certains enregistrements de « D’où vient cette voix ? » sont des extraits de vidéos sous licence libre sur Wikimedia Commons (vidéos Wikitongues, wikiexpéditions, télévision régionale, enregistrements de dialectes ; CC0, CC BY ou CC BY-SA, la licence figure sous chaque enregistrement). Nous coupons un extrait sans le nom ni la ville de la personne ; la vidéo complète et sa description s’ouvrent après votre réponse."
+    "archive": "Certains enregistrements de « D’où vient cette voix ? » sont des extraits de vidéos sous licence libre sur Wikimedia Commons (vidéos Wikitongues, wikiexpéditions, télévision régionale, enregistrements de dialectes ; CC0, CC BY ou CC BY-SA, la licence figure sous chaque enregistrement). Nous coupons un extrait sans le nom ni la ville de la personne ; la vidéo complète et sa description s’ouvrent après votre réponse. D’autres sont des mots et des expressions qu’une personne a enregistrés pour Lingua Libre (CC BY-SA, CC BY ou CC0) : nous en réunissons plusieurs en un enregistrement et prenons le lieu dans le profil de la personne (où elle a appris la langue ou où elle habite)."
   },
   "Privacy": {
     "title": "Politique de confidentialité",
@@ -856,7 +856,9 @@
       }
     },
     "archiveCard": "Un enregistrement d’une archive ouverte : quelqu’un parle comme on parle chez lui. D’où vient-il ?",
+    "archiveWordsCard": "Un enregistrement de l’archive ouverte Lingua Libre : quelqu’un lit des mots et des expressions comme on les dit chez lui. D’où vient-il ?",
     "credit": "Enregistrement : {author}",
-    "archiveSource": "L’enregistrement complet et sa description (Wikimedia Commons)"
+    "archiveSource": "L’enregistrement complet et sa description (Wikimedia Commons)",
+    "archiveWordsSource": "Tous les enregistrements de cette personne (Lingua Libre, Wikimedia Commons)"
   }
 }

@@ -26,6 +26,8 @@ from app.models.places import Settlement
 
 # The languages the game is played in: the interface languages
 VOICE_LANGUAGES = ("ukr", "eng", "pol", "deu", "spa", "fra")
+# Sources of archive recordings joined from a Lingua Libre speaker's words start with this
+LINGUA_LIBRE = "Lingua Libre"
 
 # Kinds of score events
 GUESS = "guess"

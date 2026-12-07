@@ -217,7 +217,7 @@
     "scenesTitle": "Dibujos del juego",
     "scenes": "Los dibujos de «¿De dónde es esta voz?» son ilustraciones propias de Dialectio, cedidas al dominio público (CC0 1.0): cualquiera puede usarlas libremente sin citar al autor.",
     "archiveTitle": "Grabaciones de un archivo abierto",
-    "archive": "Algunas grabaciones de «¿De dónde es esta voz?» son fragmentos de vídeos con licencia libre en Wikimedia Commons (vídeos de Wikitongues, wikiexpediciones, televisión regional, grabaciones de dialectos; CC0, CC BY o CC BY-SA, la licencia figura bajo cada grabación). Cortamos un fragmento sin el nombre ni la ciudad de la persona; el vídeo completo y su descripción se abren después de tu respuesta."
+    "archive": "Algunas grabaciones de «¿De dónde es esta voz?» son fragmentos de vídeos con licencia libre en Wikimedia Commons (vídeos de Wikitongues, wikiexpediciones, televisión regional, grabaciones de dialectos; CC0, CC BY o CC BY-SA, la licencia figura bajo cada grabación). Cortamos un fragmento sin el nombre ni la ciudad de la persona; el vídeo completo y su descripción se abren después de tu respuesta. Otras son palabras y expresiones que una persona grabó para Lingua Libre (CC BY-SA, CC BY o CC0): unimos varias en una sola grabación y tomamos el lugar del perfil de la persona (donde aprendió la lengua o donde vive)."
   },
   "Privacy": {
     "title": "Política de privacidad",
@@ -856,7 +856,9 @@
       }
     },
     "archiveCard": "Una grabación de un archivo abierto: alguien habla como se habla en su casa. ¿De dónde es?",
+    "archiveWordsCard": "Una grabación del archivo abierto Lingua Libre: alguien lee palabras y expresiones como las dice en su casa. ¿De dónde es?",
     "credit": "Grabación: {author}",
-    "archiveSource": "La grabación completa con su descripción (Wikimedia Commons)"
+    "archiveSource": "La grabación completa con su descripción (Wikimedia Commons)",
+    "archiveWordsSource": "Todas las grabaciones de esta persona (Lingua Libre, Wikimedia Commons)"
   }
 }

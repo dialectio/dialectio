@@ -45,7 +45,13 @@ export const placeName = (names: Names, locale: string) =>
 export const sceneImage = (scene: string) => `/scenes/${scene}.svg`;
 
 /** Whom an archive recording (Wikitongues) is credited to */
-export type VoiceCredit = { author: string; license: string; license_url: string | null };
+export type VoiceCredit = {
+  author: string;
+  license: string;
+  license_url: string | null;
+  /** Lingua Libre: words and phrases read one by one, joined into one recording */
+  words?: boolean;
+};
 
 export type VoiceCard = {
   id: number;

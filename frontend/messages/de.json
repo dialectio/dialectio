@@ -217,7 +217,7 @@
     "scenesTitle": "Bilder des Spiels",
     "scenes": "Die Bilder von „Woher kommt diese Stimme?“ sind eigene Illustrationen von Dialectio und gemeinfrei (CC0 1.0): Jeder darf sie ohne Namensnennung frei verwenden.",
     "archiveTitle": "Aufnahmen aus einem offenen Archiv",
-    "archive": "Einige Aufnahmen in „Woher kommt diese Stimme?“ sind Ausschnitte frei lizenzierter Videos auf Wikimedia Commons (Wikitongues-Videos, Wiki-Expeditionen, Regionalfernsehen, Dialektaufnahmen; CC0, CC BY oder CC BY-SA, die Lizenz steht unter jeder Aufnahme). Wir schneiden einen Ausschnitt ohne Namen und Heimatort der Person aus; das ganze Video mit Beschreibung öffnet sich nach deiner Antwort."
+    "archive": "Einige Aufnahmen in „Woher kommt diese Stimme?“ sind Ausschnitte frei lizenzierter Videos auf Wikimedia Commons (Wikitongues-Videos, Wiki-Expeditionen, Regionalfernsehen, Dialektaufnahmen; CC0, CC BY oder CC BY-SA, die Lizenz steht unter jeder Aufnahme). Wir schneiden einen Ausschnitt ohne Namen und Heimatort der Person aus; das ganze Video mit Beschreibung öffnet sich nach deiner Antwort. Andere sind Wörter und Wendungen, die eine Person für Lingua Libre eingesprochen hat (CC BY-SA, CC BY oder CC0): Wir fügen mehrere davon zu einer Aufnahme zusammen und nehmen den Ort aus dem Profil der Person (wo sie die Sprache gelernt hat oder wo sie wohnt)."
   },
   "Privacy": {
     "title": "Datenschutzerklärung",
@@ -856,7 +856,9 @@
       }
     },
     "archiveCard": "Eine Aufnahme aus einem offenen Archiv: Jemand spricht so, wie man bei ihm zu Hause spricht. Woher kommt die Person?",
+    "archiveWordsCard": "Eine Aufnahme aus dem offenen Archiv Lingua Libre: Jemand liest Wörter und Wendungen so, wie man sie bei ihm zu Hause sagt. Woher kommt die Person?",
     "credit": "Aufnahme: {author}",
-    "archiveSource": "Die ganze Aufnahme mit Beschreibung (Wikimedia Commons)"
+    "archiveSource": "Die ganze Aufnahme mit Beschreibung (Wikimedia Commons)",
+    "archiveWordsSource": "Alle Aufnahmen dieser Person (Lingua Libre, Wikimedia Commons)"
   }
 }
