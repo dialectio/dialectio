@@ -16,8 +16,10 @@ where they learned the language) give a clip of several of their recordings join
 such an entry lists `files` (and the joined clip's `seconds`) instead of one file's `start` and
 `end`, and its source is the speaker's Commons category.
 
-Loading is re-runnable: a clip's recording is matched by its audio path, and archive recordings
-whose clip left the file are deleted (with their marks and discussion).
+Loading is re-runnable: a clip's recording is matched by its audio path (or, for a renamed clip,
+by its former name in `was`), and archive recordings whose clip left the file are deleted (with
+their marks and discussion). Clip names must not give the place away: the player hears the clip
+from its URL before answering, so names are the language and a neutral tag.
 """
 
 import hashlib
@@ -248,6 +250,15 @@ def load() -> None:
             source = upsert_source(session, name, url, item["license"])
             settlement, region, lng, lat = place_of(session, item)
             recording = session.scalar(select(VoiceRecording).where(VoiceRecording.audio == audio))
+            if recording is None and "was" in item:
+                # A renamed clip keeps its recording (marks, discussion); its old file goes
+                old = f"{MEDIA_PREFIX}{item['was']}.m4a"
+                recording = session.scalar(
+                    select(VoiceRecording).where(VoiceRecording.audio == old)
+                )
+                if recording is not None:
+                    (MEDIA_DIR / old).unlink(missing_ok=True)
+                    recording.audio = audio
             if recording is None:
                 recording = VoiceRecording(audio=audio)
                 session.add(recording)
@@ -259,6 +270,7 @@ def load() -> None:
             recording.region = region
             recording.lng, recording.lat = lng, lat
             recording.duration_s = round(seconds(item))
+        session.flush()  # the last renamed clip too, before looking for clips that left
         gone = session.scalars(
             select(VoiceRecording).where(
                 VoiceRecording.source_id.is_not(None), VoiceRecording.audio.not_in(keep)

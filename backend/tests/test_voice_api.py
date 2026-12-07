@@ -84,9 +84,15 @@ def test_a_player_marks_a_recording_once_and_learns_the_answer() -> None:
     voter = "guest-browser-voice-1"
 
     # Before the mark: no place in the round nor on the recording's page
-    round_ = (
-        TestClient(app).get("/api/voice/round", params={"language": "ukr", "voter": voter}).json()
-    )
+    # A round is 5 random recordings of the language (archive ones too): ask until it comes
+    for _ in range(50):
+        round_ = (
+            TestClient(app)
+            .get("/api/voice/round", params={"language": "ukr", "voter": voter})
+            .json()
+        )
+        if recording_id in [c["id"] for c in round_["cards"]]:
+            break
     assert recording_id in [c["id"] for c in round_["cards"]]
     assert "lng" not in round_["cards"][0]
     page = (
