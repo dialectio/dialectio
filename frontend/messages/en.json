@@ -858,6 +858,7 @@
     "archiveCard": "A recording from an open archive: someone speaks the way people speak at home. Where are they from?",
     "archiveWordsCard": "A recording from the open Lingua Libre archive: someone reads words and phrases the way they say them at home. Where are they from?",
     "credit": "Recording: {author}",
+    "creditAfterAnswer": "The author is named after your answer",
     "archiveSource": "The full recording with its description (Wikimedia Commons)",
     "archiveWordsSource": "All recordings of this speaker (Lingua Libre, Wikimedia Commons)"
   }

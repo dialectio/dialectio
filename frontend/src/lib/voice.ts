@@ -44,9 +44,10 @@ export const placeName = (names: Names, locale: string) =>
 
 export const sceneImage = (scene: string) => `/scenes/${scene}.svg`;
 
-/** Whom an archive recording (Wikitongues) is credited to */
+/** Whom an archive recording (Wikitongues, Lingua Libre) is credited to */
 export type VoiceCredit = {
-  author: string;
+  /** null on a card before the player's mark: a name may give the place away */
+  author: string | null;
   license: string;
   license_url: string | null;
   /** Lingua Libre: words and phrases read one by one, joined into one recording */
@@ -72,6 +73,8 @@ export type VoiceAnswer = {
   region_names: Names;
   /** An archive recording's file page: only with the answer, its title names the dialect */
   source_url?: string | null;
+  /** An archive recording's author and license */
+  credit?: VoiceCredit | null;
 };
 
 export type VoiceMark = { lng: number; lat: number; distance_km: number; points: number };

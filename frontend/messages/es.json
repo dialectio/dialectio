@@ -858,6 +858,7 @@
     "archiveCard": "Una grabación de un archivo abierto: alguien habla como se habla en su casa. ¿De dónde es?",
     "archiveWordsCard": "Una grabación del archivo abierto Lingua Libre: alguien lee palabras y expresiones como las dice en su casa. ¿De dónde es?",
     "credit": "Grabación: {author}",
+    "creditAfterAnswer": "La autoría se indica después de responder",
     "archiveSource": "La grabación completa con su descripción (Wikimedia Commons)",
     "archiveWordsSource": "Todas las grabaciones de esta persona (Lingua Libre, Wikimedia Commons)"
   }
