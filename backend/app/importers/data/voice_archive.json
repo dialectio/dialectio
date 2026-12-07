@@ -1,6 +1,7 @@
 [
   {
-    "clip": "deu-sebastian-rosenheim",
+    "clip": "deu-4df122",
+    "was": "deu-sebastian-rosenheim",
     "file": "Bavarian (Wikitongues).ogg",
     "language": "deu",
     "geonames": 2915438,
@@ -11,7 +12,8 @@
     "note": "Bavarian; grew up in Großkarolinenfeld near Rosenheim. Passage: his flat, holiday, no home places."
   },
   {
-    "clip": "deu-carolin-sechsaemterland",
+    "clip": "deu-d79a90",
+    "was": "deu-carolin-sechsaemterland",
     "file": "WIKITONGUES- Carolin speaking Bavarian.webm",
     "language": "deu",
     "geonames": 2805762,
@@ -22,7 +24,8 @@
     "note": "North Bavarian of the Sechsämterland (village near the Czech border, placed at Wunsiedel). Passage: skiing, friends, autumn evenings."
   },
   {
-    "clip": "deu-fabia-zuerich",
+    "clip": "deu-8f51dc",
+    "was": "deu-fabia-zuerich",
     "file": "WIKITONGUES- Fabia speaking Swiss German.webm",
     "language": "deu",
     "geonames": 2657896,
@@ -33,7 +36,8 @@
     "note": "Zurich German. Passage: family words, before she mentions the cantons."
   },
   {
-    "clip": "pol-marta-suprasl",
+    "clip": "pol-36d897",
+    "was": "pol-marta-suprasl",
     "file": "WIKITONGUES- Marta Speaking Polish.webm",
     "language": "pol",
     "geonames": 757758,
@@ -44,7 +48,8 @@
     "note": "From Supraśl near Białystok. Passage: what home means (says 'w Polsce' only)."
   },
   {
-    "clip": "pol-piotr-czerwionka",
+    "clip": "pol-9fc40b",
+    "was": "pol-piotr-czerwionka",
     "file": "WIKITONGUES- Piotr speaking Silesian and English.webm",
     "language": "pol",
     "geonames": 3100974,
@@ -55,7 +60,8 @@
     "note": "Silesian, Czerwionka-Leszczyny. Passage: learning Spanish and Czech."
   },
   {
-    "clip": "fra-bryan-bruxelles",
+    "clip": "fra-66ff97",
+    "was": "fra-bryan-bruxelles",
     "file": "WIKITONGUES- Bryan speaking French and English.webm",
     "language": "fra",
     "geonames": 2800866,
@@ -66,7 +72,8 @@
     "note": "Brussels French. Passage: being proud of one's accent."
   },
   {
-    "clip": "spa-raul-zaachila",
+    "clip": "spa-118367",
+    "was": "spa-raul-zaachila",
     "file": "Raul Speaking Zaachila Zapotec And Spanish.webm",
     "language": "spa",
     "geonames": 3514189,
@@ -77,7 +84,8 @@
     "note": "Villa de Zaachila, Oaxaca (Spanish with Zapotec words). Passage: market days."
   },
   {
-    "clip": "spa-andrea-totonicapan",
+    "clip": "spa-4c08a7",
+    "was": "spa-andrea-totonicapan",
     "file": "WIKITONGUES- Andrea speaking Spanish.webm",
     "language": "spa",
     "geonames": 3588258,
@@ -88,7 +96,8 @@
     "note": "K'iche' woman from Totonicapán, Guatemala; Spanish was her first language. Passage: relearning her grandparents' language."
   },
   {
-    "clip": "spa-azariah-honduras",
+    "clip": "spa-c99008",
+    "was": "spa-azariah-honduras",
     "file": "WIKITONGUES- Azariah speaking Spanish.webm",
     "language": "spa",
     "region": "HND",
@@ -99,7 +108,8 @@
     "note": "Honduras (town unknown). Passage: a greeting to all Latinos, after the country is named."
   },
   {
-    "clip": "spa-regina-puerto-rico",
+    "clip": "spa-5c562d",
+    "was": "spa-regina-puerto-rico",
     "file": "WIKITONGUES- Regina speaking Spanish.webm",
     "language": "spa",
     "region": "PRI",
@@ -110,7 +120,8 @@
     "note": "Puerto Rico (town unknown). Passage: Spanish and English feelings."
   },
   {
-    "clip": "eng-james-sheffield",
+    "clip": "eng-7b7170",
+    "was": "eng-james-sheffield",
     "file": "James speaking West Riding Yorkshire English.webm",
     "language": "eng",
     "geonames": 2638077,
@@ -121,7 +132,8 @@
     "note": "Sheffield, Yorkshire dialect. Passage: a Christmas present for his mum."
   },
   {
-    "clip": "eng-louis-lafayette",
+    "clip": "fra-d82a4a",
+    "was": "eng-louis-lafayette",
     "file": "WIKITONGUES- Louis speaking Louisiana French & English.webm",
     "language": "fra",
     "geonames": 4330145,
@@ -132,7 +144,8 @@
     "note": "Lafayette, Louisiana. Passage (in Louisiana French): why he speaks French. The clip name keeps 'eng' because recordings are matched by it."
   },
   {
-    "clip": "ukr-opishnia-kasha",
+    "clip": "ukr-75fc26",
+    "was": "ukr-opishnia-kasha",
     "file": "Krupci 01.webm",
     "language": "ukr",
     "geonames": 698462,
@@ -143,7 +156,8 @@
     "note": "Narrator of the Opishnia ecomuseum (Zinkiv district, Poltava oblast). Passage: rolled porridge vs zatirka, eggs; before she names Dykanka and Poltava."
   },
   {
-    "clip": "ukr-kharkiv-wikipedia",
+    "clip": "ukr-89033e",
+    "was": "ukr-kharkiv-wikipedia",
     "file": "Interesting about Wikipedia by Kharkivian. 2. Principles of Wikipedia.webm",
     "language": "ukr",
     "geonames": 706483,
@@ -154,7 +168,8 @@
     "note": "Kharkiv. Passage: why Wikipedia has no ads (after he says his name)."
   },
   {
-    "clip": "ukr-khmelnytskyi-poshta",
+    "clip": "ukr-d75fe4",
+    "was": "ukr-khmelnytskyi-poshta",
     "file": "Село і люди - Пошта.ogv",
     "language": "ukr",
     "geonames": 706369,
@@ -165,7 +180,8 @@
     "note": "Khmelnytskyi regional TV presenter. Passage: reforms of vocational schools and the post, before the city is named."
   },
   {
-    "clip": "ukr-sumy-hrytsenko",
+    "clip": "ukr-6012c9",
+    "was": "ukr-sumy-hrytsenko",
     "file": "Інтерв'ю з вікіпедистом Андрієм Гриценко.webm",
     "language": "ukr",
     "region": "UA-59",
@@ -176,7 +192,8 @@
     "note": "Andrii Hrytsenko, teacher working in Sumy oblast (town not given). Passage: an article a day, before he names the oblast."
   },
   {
-    "clip": "deu-brigitte-wasserliesch",
+    "clip": "deu-b4309f",
+    "was": "deu-brigitte-wasserliesch",
     "file": "Ees Mu-sell Moselfränkisch Dialekt from Wasserliesch (Mosel).ogv",
     "language": "deu",
     "geonames": 2813728,
@@ -187,7 +204,8 @@
     "note": "Moselle Franconian of Wasserliesch. Passage: the 1938 swimming accident; no Mosel or village name."
   },
   {
-    "clip": "deu-horst-kastellaun",
+    "clip": "deu-d4e4ca",
+    "was": "deu-horst-kastellaun",
     "file": "Hohl-opa.ogv",
     "language": "deu",
     "geonames": 2892485,
@@ -198,7 +216,8 @@
     "note": "Hunsrück (Moselle Franconian), Kastellaun. His poem 'Opa'."
   },
   {
-    "clip": "deu-carlo-manderscheid",
+    "clip": "deu-783f9c",
+    "was": "deu-carlo-manderscheid",
     "file": "Manderscheid-padilla.ogv",
     "language": "deu",
     "geonames": 2873970,
@@ -209,7 +228,8 @@
     "note": "Manderscheid, Eifel. Passage: a wedding custom, after he names the town."
   },
   {
-    "clip": "eng-simon-cumbria",
+    "clip": "eng-1de878",
+    "was": "eng-simon-cumbria",
     "file": "WIKITONGUES- Simon speaking Cumbrian.webm",
     "language": "eng",
     "region": "GB-NW",
@@ -220,7 +240,8 @@
     "note": "Cumbrian dialect (town not given). Passage: his grandfather's motto, after he names the dialect and the county."
   },
   {
-    "clip": "eng-david-aberdeen",
+    "clip": "eng-d8b9df",
+    "was": "eng-david-aberdeen",
     "file": "WIKITONGUES- David speaking Doric Scots and English.webm",
     "language": "eng",
     "geonames": 2657832,
@@ -231,7 +252,8 @@
     "note": "Doric (north-east Scots), grew up in the north-east of Scotland (Aberdeen as its city). Passage: the fisher skipper's interview, after he names the region."
   },
   {
-    "clip": "eng-christine-shetland",
+    "clip": "eng-d6dc72",
+    "was": "eng-christine-shetland",
     "file": "WIKITONGUES- Christine speaking Shetlandic.webm",
     "language": "eng",
     "geonames": 2644605,
@@ -242,7 +264,8 @@
     "note": "Shetlandic (Lerwick as Shetland's town). Passage: her dialect poem 'Discontinuity', after the glossary that names Shetland."
   },
   {
-    "clip": "eng-caroline-charleston",
+    "clip": "eng-82da4b",
+    "was": "eng-caroline-charleston",
     "file": "WIKITONGUES- Caroline speaking Gullah and English.webm",
     "language": "eng",
     "geonames": 4574324,
@@ -253,7 +276,8 @@
     "note": "Gullah storyteller from Charleston, South Carolina. Passage: plantation food, after she names the city."
   },
   {
-    "clip": "eng-ashmi-new-york",
+    "clip": "eng-ebb0c6",
+    "was": "eng-ashmi-new-york",
     "file": "Ashmi 20200622 eng.ogg",
     "language": "eng",
     "geonames": 5128581,
@@ -264,7 +288,8 @@
     "note": "Born and living in New York City. Passage: the census message, after she names the city."
   },
   {
-    "clip": "deu-maria-perbal",
+    "clip": "deu-f8fe1a",
+    "was": "deu-maria-perbal",
     "file": "WIKITONGUES- Mária speaking Swabian and Hungarian.webm",
     "language": "deu",
     "geonames": 3046487,
@@ -275,7 +300,8 @@
     "note": "Danube Swabian in Perbál, Hungary. Passage: a story from her farm life."
   },
   {
-    "clip": "pol-cieszyn-ciasteczka",
+    "clip": "pol-c47ec9",
+    "was": "pol-cieszyn-ciasteczka",
     "file": "Ganz swoi.webm",
     "language": "pol",
     "geonames": 3101321,
@@ -286,7 +312,8 @@
     "note": "Cieszyn Silesian (town assumed from the dialect: Cieszyn). Passage: a poem about Christmas biscuits, before the dialect is named."
   },
   {
-    "clip": "fra-maxime-quebec",
+    "clip": "fra-5c35d3",
+    "was": "fra-maxime-quebec",
     "file": "WIKITONGUES- Maxime speaking Québecois French.webm",
     "language": "fra",
     "region": "CA-QC",
@@ -297,7 +324,8 @@
     "note": "From Québec (town not given). Passage: the Scrabble story in an Estonian café (travel, not his home)."
   },
   {
-    "clip": "fra-christian-berlin-nh",
+    "clip": "fra-520d28",
+    "was": "fra-christian-berlin-nh",
     "file": "WIKITONGUES- Christian speaking New England French.webm",
     "language": "fra",
     "geonames": 5083330,
@@ -308,7 +336,8 @@
     "note": "New England French of the Berlin area, New Hampshire (Androscoggin river). Passage: the language may die out, after he names the region."
   },
   {
-    "clip": "pol-otmar-jablunkov",
+    "clip": "pol-9b69d4",
+    "was": "pol-otmar-jablunkov",
     "file": "WIKITONGUES- Otmar speaking Po Naszymu.webm",
     "language": "pol",
     "geonames": 3074593,
@@ -319,7 +348,8 @@
     "note": "Po naszymu (Cieszyn Silesian of the Czech side, Goral). Town assumed: Jablunkov area. Passage: shepherds' culture, before he greets the Romanian Gorals."
   },
   {
-    "clip": "eng-ll-rachlel",
+    "clip": "eng-b7df96",
+    "was": "eng-ll-rachlel",
     "files": [
       "LL-Q1860 (eng)-Rachlel-How does coronavirus spread?.wav",
       "LL-Q1860 (eng)-Rachlel-sea level rise.wav",
@@ -347,7 +377,8 @@
     "note": "Lingua Libre: How does coronavirus spread? / sea level rise / carbon dioxide emissions / anthropogenic climate change / How does it spread? / How does the virus spread? / climate impact research / How will i catch coronavirus? / How does the disease spread? / climate change mitigation / fog / snake / ear / dry / sun / cruel / weak"
   },
   {
-    "clip": "eng-ll-vccortex",
+    "clip": "eng-0e0835",
+    "was": "eng-ll-vccortex",
     "files": [
       "LL-Q1860 (eng)-VCcortex-reason.wav",
       "LL-Q1860 (eng)-VCcortex-directive.wav",
@@ -380,7 +411,8 @@
     "note": "Lingua Libre: reason / directive / renewable / statistical / theatrical / lifelong / eligibility / watt / textual / chow / smartphone / stylish / exclusively / coastal / structural / moderator / pharmaceutical / individually / explicitly / posterior / mountain / spinal"
   },
   {
-    "clip": "eng-ll-perfectsoundwhatever",
+    "clip": "eng-6d24b9",
+    "was": "eng-ll-perfectsoundwhatever",
     "files": [
       "LL-Q1860 (eng)-PerfectSoundWhatever-economic.wav",
       "LL-Q1860 (eng)-PerfectSoundWhatever-grey.wav",
@@ -401,7 +433,8 @@
     "note": "Lingua Libre: economic / grey / consensus / municipality / recording / northeast / ending / approximately / traditional / southeast"
   },
   {
-    "clip": "eng-ll-lirazelf",
+    "clip": "eng-c1078c",
+    "was": "eng-ll-lirazelf",
     "files": [
       "LL-Q1860 (eng)-Lirazelf-flower.wav",
       "LL-Q1860 (eng)-Lirazelf-grass.wav",
@@ -436,7 +469,8 @@
     "note": "Lingua Libre: flower / grass / sky / right / ice / big / yellow / round / heavy / dirty / woman / mountain / bone / child / when / far / hair / tongue / weak / foot / slice / year / smooth / sea"
   },
   {
-    "clip": "deu-ll-past",
+    "clip": "deu-2e9a22",
+    "was": "deu-ll-past",
     "files": [
       "LL-Q188 (deu)-Patrick Strasser-Mikhail (Past)-Zahn.wav",
       "LL-Q188 (deu)-Patrick Strasser-Mikhail (Past)-schwarz.wav",
@@ -471,7 +505,8 @@
     "note": "Lingua Libre: Zahn / schwarz / hier / leben / wie / ich / Wolke / grün / Herz / schweben / was / schmutzig / drücken / sehen / halten / glatt / Tier / Haut / drehen / stechen / fünf / gehen / eng / Feder"
   },
   {
-    "clip": "deu-ll-camelcasenick",
+    "clip": "deu-4d14a0",
+    "was": "deu-ll-camelcasenick",
     "files": [
       "LL-Q188 (deu)-CamelCaseNick-Stock.wav",
       "LL-Q188 (deu)-CamelCaseNick-richtig.wav",
@@ -503,7 +538,8 @@
     "note": "Lingua Libre: Stock / richtig / waschen / Stern / Mann / kommen / Himmel / Vater / Mutter / Schlange / drücken / leben / Nebel / schwer / Herz / Zahn / Zunge / weit / Feder / Eingeweide / Sie"
   },
   {
-    "clip": "deu-ll-lucas-werkmeister",
+    "clip": "deu-4cf05d",
+    "was": "deu-ll-lucas-werkmeister",
     "files": [
       "LL-Q188 (deu)-Lucas Werkmeister-Name.wav",
       "LL-Q188 (deu)-Lucas Werkmeister-Quecksilber.wav",
@@ -536,7 +572,8 @@
     "note": "Lingua Libre: Name / Quecksilber / Jahr / Blut / kommen / jagen / verfault / töten / Blume / halten / blasen / sagen / leben / Laus / kurz / Staub / stehen / Zinn / Feuer / Vogel / Straße / nass"
   },
   {
-    "clip": "fra-ll-mathieu-kappler",
+    "clip": "fra-ddbc20",
+    "was": "fra-ll-mathieu-kappler",
     "files": [
       "LL-Q150 (fra)-Mathieu Kappler-chronologie de révolutions et de rébellions.wav",
       "LL-Q150 (fra)-Mathieu Kappler-urbi et orbi.wav",
@@ -561,7 +598,8 @@
     "note": "Lingua Libre: chronologie de révolutions et de rébellions / urbi et orbi / arrêt de jeu / personne à mobilité réduite / frère quatre bras / ça ne fait rien / messe de minuit / psychiatrie de liaison / régner en maîtresse / décider en maîtresse / véhicule du diamant / office des morts / messe de suffrage / maison départementale des personnes handicapées"
   },
   {
-    "clip": "fra-ll-pierre-mll",
+    "clip": "fra-4f182a",
+    "was": "fra-ll-pierre-mll",
     "files": [
       "LL-Q150 (fra)-Pierre MLL-liste de publications importantes en informatique.wav",
       "LL-Q150 (fra)-Pierre MLL-unité de recherche en neuroéthique.wav",
@@ -584,7 +622,8 @@
     "note": "Lingua Libre: liste de publications importantes en informatique / unité de recherche en neuroéthique / réseau de neurones / causes de la transidentité / produit informatique standard / Potentiel postsynaptique excitateur / Analyse d'images mémoire / cellule de lieu / Théorie de l'espace de travail global / Vérification de conformité architecturale / stimulation électrique transcrânienne / Théorie de l'information intégrée"
   },
   {
-    "clip": "fra-ll-victordtmtc",
+    "clip": "fra-1bb816",
+    "was": "fra-ll-victordtmtc",
     "files": [
       "LL-Q150 (fra)-VictorDtmtc-tempo.wav",
       "LL-Q150 (fra)-VictorDtmtc-irresponsable.wav",
@@ -614,7 +653,8 @@
     "note": "Lingua Libre: tempo / irresponsable / ingrédient / bouleversé / design / corvette / embarrassant / rêverie / yuan / surnaturel / inapproprié / convaincant / palier / gênant / bibine / thérapeute / container / rassemblement / partial"
   },
   {
-    "clip": "fra-ll-sagnamadr",
+    "clip": "fra-a4584b",
+    "was": "fra-ll-sagnamadr",
     "files": [
       "LL-Q150 (fra)-Sagnamadr-se tenir debout.wav",
       "LL-Q150 (fra)-Sagnamadr-pot de fleur.wav",
@@ -642,7 +682,8 @@
     "note": "Lingua Libre: se tenir debout / pot de fleur / démon de midi / deux poids, deux mesures / criminel de guerre / lieu de travail / cour de cassation / boite de réception / carte de débit / maillots de bain / de sorte que / cuillères à café / cornet à pistons / les cordonniers sont toujours les plus mal chaussés / objecteur de conscience / cuiller à soupe / lunettes de plongée"
   },
   {
-    "clip": "fra-ll-lightd31",
+    "clip": "fra-32763e",
+    "was": "fra-ll-lightd31",
     "files": [
       "LL-Q150 (fra)-LightD31-en dépit de.wav",
       "LL-Q150 (fra)-LightD31-de toute façon.wav",
@@ -664,7 +705,8 @@
     "note": "Lingua Libre: en dépit de / de toute façon / fringues / désorienté / destructif / éligibilité / encornet / espionne / enchères / ethnicité / dépréciatif"
   },
   {
-    "clip": "fra-ll-acadienenexil",
+    "clip": "fra-0edbc3",
+    "was": "fra-ll-acadienenexil",
     "files": [
       "LL-Q150 (fra)-Acadienenexil-épais.wav",
       "LL-Q150 (fra)-Acadienenexil-mâle.wav",
@@ -702,7 +744,8 @@
     "note": "Lingua Libre: épais / mâle / agneau / meurtre / socialisme / bonheur / dehors / million / nier / aspect / creux / épée / paume / beignet / piquer / déjeuner / rat / fêter / fête / pécheur / quatrième / chocolat / beauté / mal / feutre / lierre / nièce"
   },
   {
-    "clip": "fra-ll-plutonora",
+    "clip": "fra-8ec4a0",
+    "was": "fra-ll-plutonora",
     "files": [
       "LL-Q150 (fra)-Plutonora-Retour des cendres.wav",
       "LL-Q150 (fra)-Plutonora-vingt.wav",
@@ -736,7 +779,8 @@
     "note": "Lingua Libre: Retour des cendres / vingt / cacahuète / extérieur / pécheur / rat / millionnaire / extraordinaire / menuisier / jeune / paume / brun / bonheur / fêter / million / pomme / explosion / feutre / médecin / blanc / influence / nier / piquer"
   },
   {
-    "clip": "fra-ll-oncle2larry",
+    "clip": "fra-abab85",
+    "was": "fra-ll-oncle2larry",
     "files": [
       "LL-Q150 (fra)-Oncle2larry-fêter.wav",
       "LL-Q150 (fra)-Oncle2larry-cinquième.wav",
@@ -761,7 +805,8 @@
     "note": "Lingua Libre: fêter / cinquième / rat / meurtre / nier / quatrième / bonheur / extérieur / bouleau / jeune / menuisier / blanc / maintenant / maître"
   },
   {
-    "clip": "pol-ll-olaf",
+    "clip": "pol-899b5a",
+    "was": "pol-ll-olaf",
     "files": [
       "LL-Q809 (pol)-Olaf-na co dzień.wav",
       "LL-Q809 (pol)-Olaf-przejście dla pieszych.wav",
@@ -788,7 +833,8 @@
     "note": "Lingua Libre: na co dzień / przejście dla pieszych / o mało co / iść ku czemuś / bądź co bądź / tu i ówdzie / ze względu na / ząb zupa zębowa, dąb zupa dębowa / stać nad przepaścią / stół z powyłamywanymi nogami / nie chwal dnia przed zachodem słońca / tu i tam / marzę o czymś / osiedle typu miejskiego / w związku z / łyżka do butów"
   },
   {
-    "clip": "pol-ll-poemat",
+    "clip": "pol-236e8d",
+    "was": "pol-ll-poemat",
     "files": [
       "LL-Q809 (pol)-Poemat-klasyczny pomór świń.wav",
       "LL-Q809 (pol)-Poemat-znać się jak kozioł na katarynce.wav",
@@ -810,7 +856,8 @@
     "note": "Lingua Libre: klasyczny pomór świń / znać się jak kozioł na katarynce / wycofać się na z góry upatrzone pozycje / bredzić niestworzone rzeczy / wyprowadzić z równowagi / porażenie prądem elektrycznym / z grubej rury / prosimy o niepalenie / dopóty dzban wodę nosi, dopóki mu się ucho nie urwie / skleroza nie choroba, tylko nogi bolą / znać się jak gęś na szafranie"
   },
   {
-    "clip": "pol-ll-kamil09875",
+    "clip": "pol-105099",
+    "was": "pol-ll-kamil09875",
     "files": [
       "LL-Q809 (pol)-InfamousProceedings (Kamil09875)-nie.wav",
       "LL-Q809 (pol)-InfamousProceedings (Kamil09875)-nauka.wav",
@@ -835,7 +882,8 @@
     "no_category": true
   },
   {
-    "clip": "pol-ll-tashi",
+    "clip": "pol-9cf18c",
+    "was": "pol-ll-tashi",
     "files": [
       "LL-Q809 (pol)-Tashi-w cały świat.wav",
       "LL-Q809 (pol)-Tashi-posypać sobie głowę popiołem.wav",
@@ -859,7 +907,8 @@
     "note": "Lingua Libre: w cały świat / posypać sobie głowę popiołem / międzynarodowy alfabet fonetyczny / ach i och / moja racja jest mojsza / albo rybki, albo akwarium / owinąć sobie wokół palca / przechodzić do porządku dziennego / przejść do porządku dziennego / behawior / ale / behawior / analog"
   },
   {
-    "clip": "pol-ll-matlin",
+    "clip": "pol-0240cd",
+    "was": "pol-ll-matlin",
     "files": [
       "LL-Q809 (pol)-Matlin-gdy.wav",
       "LL-Q809 (pol)-Matlin-czekać.wav",
@@ -890,7 +939,8 @@
     "note": "Lingua Libre: gdy / czekać / moment / zazwyczaj / naprawdę / chronić / pokój / dane / siedzieć / czas / czarny / walczyć / zjeść / szkoda / ostrożnie / dwa / nigdzie / ubrania / historia / zwłaszcza"
   },
   {
-    "clip": "spa-ll-emanuelps27",
+    "clip": "spa-b1fb24",
+    "was": "spa-ll-emanuelps27",
     "files": [
       "LL-Q1321 (spa)-Emanuelps27-polémica.wav",
       "LL-Q1321 (spa)-Emanuelps27-mansión.wav",
@@ -919,7 +969,8 @@
     "note": "Lingua Libre: polémica / mansión / enjugar / arancel / apelación / consumidor / mercader / báscula / costear / equivocado / creador / sirviente / próspero / válvula / instancia / evacuación / dinámico / semestre"
   },
   {
-    "clip": "spa-ll-txtdgtl",
+    "clip": "spa-b90a60",
+    "was": "spa-ll-txtdgtl",
     "files": [
       "LL-Q1321 (spa)-Txtdgtl-Fruto de la papa.wav",
       "LL-Q1321 (spa)-Txtdgtl-nombre de color.wav",
@@ -951,7 +1002,8 @@
     "note": "Lingua Libre: Fruto de la papa / nombre de color / primer día de clases / escuela de postgrado / Asado de novia / aproximadamente / turismo / cereza / objeto / perro / también / gallina / cerebro / parque / medio / acuerdo / dos / pera / escuela / bronce / incendio"
   },
   {
-    "clip": "spa-ll-florenciac",
+    "clip": "spa-892103",
+    "was": "spa-ll-florenciac",
     "files": [
       "LL-Q1321 (spa)-Florenciac-grillo.wav",
       "LL-Q1321 (spa)-Florenciac-zorra.wav",
@@ -970,7 +1022,8 @@
     "note": "Lingua Libre: grillo / zorra / lluvia / chucho / compañía / mañana / palangana / chancho"
   },
   {
-    "clip": "ukr-ll-tohaomg",
+    "clip": "ukr-9d22d9",
+    "was": "ukr-ll-tohaomg",
     "files": [
       "LL-Q8798 (ukr)-Tohaomg-робити з мухи слона.wav",
       "LL-Q8798 (ukr)-Tohaomg-абдукція очного яблука.wav",
@@ -991,7 +1044,8 @@
     "note": "Lingua Libre: робити з мухи слона / абдукція очного яблука / боятися як чорт свяченої води / з легким серцем / з вогню та в полум'я / кидати слова на вітер / крапка з комою / тримати язик за зубами / аби до кого / вовчі ягоди звичайні"
   },
   {
-    "clip": "ukr-ll-bicolino34",
+    "clip": "ukr-ace514",
+    "was": "ukr-ll-bicolino34",
     "files": [
       "LL-Q8798 (ukr)-Bicolino34-абсолютна додаткова вартість.wav",
       "LL-Q8798 (ukr)-Bicolino34-класична китайська мова.wav",
@@ -1013,7 +1067,8 @@
     "note": "Lingua Libre: абсолютна додаткова вартість / класична китайська мова / займенники японської мови / абсолютна земельна рента / абсолютна величина дійсного числа / Лексика японської мови / абсолютна вологість повітря / граматика японської мови / абсолютно чорне тіло / фонетика японської мови / класична японська мова"
   },
   {
-    "clip": "eng-ll-arlo-barnes",
+    "clip": "eng-d0331f",
+    "was": "eng-ll-arlo-barnes",
     "files": [
       "LL-Q1860 (eng)-Arlo Barnes-cube.wav",
       "LL-Q1860 (eng)-Arlo Barnes-consulate.wav",
@@ -1048,7 +1103,8 @@
     "note": "Lingua Libre: cube / consulate / captive / landscape / cone / impose / eclipse / anatomy / defender / resurrection / revolt / calculation / circulation / certainty / diabetes / prediction / furthermore / flexible / accountant / bumper / destroyer / anthem / geography / ark"
   },
   {
-    "clip": "deu-ll-ionenlaser",
+    "clip": "deu-c9328a",
+    "was": "deu-ll-ionenlaser",
     "files": [
       "LL-Q188 (deu)-Ionenlaser-Wind.wav",
       "LL-Q188 (deu)-Ionenlaser-schlagen.wav",
@@ -1080,7 +1136,8 @@
     "note": "Lingua Libre: Wind / schlagen / Fuß / drücken / groß / Vater / fern / Schlange / Name / Herz / trocken / drehen / Frucht / kratzen / Zahn / denken / Sie / vier / schweben / nicht / Blatt"
   },
   {
-    "clip": "fra-ll-wikilucas00",
+    "clip": "fra-bf7c98",
+    "was": "fra-ll-wikilucas00",
     "files": [
       "LL-Q150 (fra)-WikiLucas00-chercher le poil dans l’œuf.wav",
       "LL-Q150 (fra)-WikiLucas00-donner des preuves.wav",
@@ -1109,7 +1166,8 @@
     "note": "Lingua Libre: chercher le poil dans l’œuf / donner des preuves / bec de gaz / aller dans le mur / faire la foire / déplacer des montagnes / battre des paupières / jouer la montre / à la tienne / faire la fine bouche / mettre à mal / nom d’un chien / avoir la bouche sucrée / avoir plusieurs casquettes / faire la loi / avoir les dents qui rayent le parquet / la tache du péché / donner le sein"
   },
   {
-    "clip": "fra-ll-dswissk",
+    "clip": "fra-52b6f7",
+    "was": "fra-ll-dswissk",
     "files": [
       "LL-Q150 (fra)-DSwissK-virement de bord.wav",
       "LL-Q150 (fra)-DSwissK-extinction des feux.wav",
@@ -1135,7 +1193,8 @@
     "note": "Lingua Libre: virement de bord / extinction des feux / dans sa barbe / étoile des glaciers / château de l'évêque / c’est l’hôpital qui se moque de la charité / fruit de la passion / doigt de pied / à l’instar de / vaisseau de ligne / black metal symphonique / conjonction de coordination / école primaire des garçons / maison de commune / point de drisse"
   },
   {
-    "clip": "fra-ll-culex",
+    "clip": "fra-a56698",
+    "was": "fra-ll-culex",
     "files": [
       "LL-Q150 (fra)-Fabricio Cardenas (Culex)-hauteur de vanité.wav",
       "LL-Q150 (fra)-Fabricio Cardenas (Culex)-et badadi et badada.wav",
@@ -1163,7 +1222,8 @@
     "note": "Lingua Libre: hauteur de vanité / et badadi et badada / chasseur à pied / planche à cru / arc de triomphe / secret des affaires / corbeau de fer / journalisme en ligne / cours de plinthe / cuillère à absinthe / aire de transition / planche à bras / à beau mentir qui vient de loin / chapeau de gendarme / surf de plage / pointe de diamant / position des pieds"
   },
   {
-    "clip": "pol-ll-foka-paulina-anna-studniczka",
+    "clip": "pol-eeea38",
+    "was": "pol-ll-foka-paulina-anna-studniczka",
     "files": [
       "LL-Q809 (pol)-Foka – Paulina Anna Studniczka-czego oczy nie widzą, tego sercu nie żal.wav",
       "LL-Q809 (pol)-Foka – Paulina Anna Studniczka-mieć pstro w głowie.wav",
@@ -1184,7 +1244,8 @@
     "no_category": true
   },
   {
-    "clip": "spa-ll-miguelalancs",
+    "clip": "spa-8aabb8",
+    "was": "spa-ll-miguelalancs",
     "files": [
       "LL-Q1321 (spa)-MiguelAlanCS-chupe de camarones.wav",
       "LL-Q1321 (spa)-MiguelAlanCS-Asado de novia.wav",
@@ -1211,7 +1272,8 @@
     "note": "Lingua Libre: chupe de camarones / Asado de novia / Arroz con pato / caldo de pollo / arroz con marisco / Arroz con pollo / carpa / mote / papa / chacra / oca / diccionario / guampa / guacho / llama / zapallo"
   },
   {
-    "clip": "spa-ll-marreromarco",
+    "clip": "spa-0ad006",
+    "was": "spa-ll-marreromarco",
     "files": [
       "LL-Q1321 (spa)-Marreromarco-Velocidad de los animales.wav",
       "LL-Q1321 (spa)-Marreromarco-Biología estacional del hámster siberiano.wav",
@@ -1234,7 +1296,8 @@
     "note": "Lingua Libre: Velocidad de los animales / Biología estacional del hámster siberiano / lluvia de animales / animal de servicio / seguro de mascotas / cuarto de baño / tienda de animales / de vez en cuando / arma de fuego / cepillo de dientes / fin de semana / devorador de hombres"
   },
   {
-    "clip": "eng-ll-grendelkhan",
+    "clip": "eng-5a62ab",
+    "was": "eng-ll-grendelkhan",
     "files": [
       "LL-Q1860 (eng)-Grendelkhan-little by little.wav",
       "LL-Q1860 (eng)-Grendelkhan-bullet.wav",
@@ -1269,7 +1332,8 @@
     "note": "Lingua Libre: little by little / bullet / heat / music / day / insult / amen / reporter / father / grab / plane / wood / vision / army / experienced / smaller / position / attend / smoking / heavy / false / otherwise / cry / concentrate"
   },
   {
-    "clip": "fra-ll-denisdeshawi",
+    "clip": "fra-371dc2",
+    "was": "fra-ll-denisdeshawi",
     "files": [
       "LL-Q150 (fra)-DenisdeShawi-avoir la chienne de sa vie.wav",
       "LL-Q150 (fra)-DenisdeShawi-bearings de roue.wav",
@@ -1297,7 +1361,8 @@
     "note": "Lingua Libre: avoir la chienne de sa vie / bearings de roue / hareng de lac / blanc de baleine / se péter les bretelles / rongeux de balustre / party de filles / tirer la plug / en grande pompe / rêver en couleur / arranger le portrait / à cinq cennes / montée de lait / aller de soi / ligne de parti / mouche à feu / péter le feu"
   },
   {
-    "clip": "eng-ll-flame-not-lame",
+    "clip": "eng-fbb67c",
+    "was": "eng-ll-flame-not-lame",
     "files": [
       "LL-Q1860 (eng)-Flame, not lame-portable.wav",
       "LL-Q1860 (eng)-Flame, not lame-chief.wav",
