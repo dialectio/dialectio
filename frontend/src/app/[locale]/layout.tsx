@@ -7,6 +7,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AccountProvider } from "@/components/Account";
 import Analytics from "@/components/Analytics";
 import { routing } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/api";
 
 import "flag-icons/css/flag-icons.min.css";
 import "../globals.css";
@@ -37,6 +38,8 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata" });
   return {
+    // absolute og:image / twitter:image addresses (else Next falls back to localhost)
+    metadataBase: new URL(SITE_URL),
     title: "Dialectio",
     description: t("description"),
     openGraph: { siteName: "Dialectio", locale, type: "website" },
