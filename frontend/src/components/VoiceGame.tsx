@@ -88,7 +88,7 @@ export function VoiceCardView({ card }: { card: VoiceCard }) {
           <span aria-hidden="true" className="text-3xl">
             🎧
           </span>
-          <p className="text-sm">{t("archiveCard")}</p>
+          <p className="text-sm">{t(card.credit?.words ? "archiveWordsCard" : "archiveCard")}</p>
         </div>
       )}
       <audio key={card.id} controls preload="none" src={audioUrl(card.audio)} className="w-full" />
@@ -130,7 +130,8 @@ export function ResultLine({ result }: { result: GuessResult }) {
       {result.answer.source_url && (
         <p className="text-sm">
           <a href={result.answer.source_url} target="_blank" rel="noopener noreferrer" className="underline">
-            {t("archiveSource")}
+            {/* a Lingua Libre speaker's Commons category, else the video's file page */}
+            {t(result.answer.source_url.includes("Lingua_Libre") ? "archiveWordsSource" : "archiveSource")}
           </a>
         </p>
       )}

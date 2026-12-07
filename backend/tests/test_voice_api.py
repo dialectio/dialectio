@@ -300,6 +300,7 @@ def test_archive_recordings_are_credited_and_earn_no_speaker_points() -> None:
             "author": "Wikitongues, Test Speaker",
             "license": "CC BY-SA 4.0",
             "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "words": False,
         }
         assert page["answer"] is None
         response = player.post(
@@ -321,3 +322,13 @@ def test_archive_recordings_are_credited_and_earn_no_speaker_points() -> None:
             session.execute(delete(VoiceRecording).where(VoiceRecording.id == recording_id))
             session.execute(delete(Source).where(Source.id == source_id))
             session.commit()
+
+
+def test_lingua_libre_recordings_are_marked_as_words() -> None:
+    from app.api.voice import credit_of
+    from app.models import LINGUA_LIBRE, Source
+
+    source = Source(name=f"{LINGUA_LIBRE}: Speaker", url="https://commons.wikimedia.org/",
+                    license="CC0")
+    credit = credit_of(VoiceRecording(source=source, credit="Speaker"))
+    assert credit is not None and credit.words and credit.author == "Speaker"

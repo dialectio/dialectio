@@ -39,6 +39,7 @@ from app.config import MEDIA_DIR, MEDIA_URL_PREFIX
 from app.models import (
     HIDDEN,
     HIDE_AFTER,
+    LINGUA_LIBRE,
     VISIBLE,
     VOICE_LANGUAGES,
     RecordingReport,
@@ -251,6 +252,8 @@ class Credit(BaseModel):
     author: str
     license: str
     license_url: str | None
+    # Lingua Libre: words and phrases read one by one, not free speech
+    words: bool = False
 
 
 class Card(BaseModel):
@@ -273,6 +276,7 @@ def credit_of(recording: VoiceRecording) -> Credit | None:
         author=recording.credit or source.name,
         license=source.license,
         license_url=LICENSE_URLS.get(source.license),
+        words=source.name.startswith(LINGUA_LIBRE),
     )
 
 

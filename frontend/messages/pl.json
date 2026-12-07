@@ -217,7 +217,7 @@
     "scenesTitle": "Obrazki gry",
     "scenes": "Obrazki gry „Skąd jest ten głos?” to własne ilustracje Dialectio, przekazane do domeny publicznej (CC0 1.0): można ich swobodnie używać bez podawania autora.",
     "archiveTitle": "Nagrania z otwartego archiwum",
-    "archive": "Część nagrań w grze „Skąd jest ten głos?” to fragmenty filmów na wolnych licencjach z Wikimedia Commons (filmy Wikitongues, wikiekspedycje, telewizja regionalna, nagrania gwar; CC0, CC BY lub CC BY-SA, licencja jest podana pod każdym nagraniem). Wycinamy fragment bez imienia i miejscowości mówcy; cały film z opisem otwiera się po odpowiedzi."
+    "archive": "Część nagrań w grze „Skąd jest ten głos?” to fragmenty filmów na wolnych licencjach z Wikimedia Commons (filmy Wikitongues, wikiekspedycje, telewizja regionalna, nagrania gwar; CC0, CC BY lub CC BY-SA, licencja jest podana pod każdym nagraniem). Wycinamy fragment bez imienia i miejscowości mówcy; cały film z opisem otwiera się po odpowiedzi. Inne to słowa i wyrażenia, które jedna osoba nagrała dla Lingua Libre (CC BY-SA, CC BY lub CC0): łączymy kilka z nich w jedno nagranie, a miejsce bierzemy z profilu mówcy (gdzie nauczył się języka lub gdzie mieszka)."
   },
   "Privacy": {
     "title": "Polityka prywatności",
@@ -856,7 +856,9 @@
       }
     },
     "archiveCard": "Nagranie z otwartego archiwum: ktoś mówi tak, jak mówi się u niego w domu. Skąd pochodzi?",
+    "archiveWordsCard": "Nagranie z otwartego archiwum Lingua Libre: ktoś czyta słowa i wyrażenia tak, jak mówi u siebie w domu. Skąd pochodzi?",
     "credit": "Nagranie: {author}",
-    "archiveSource": "Całe nagranie z opisem (Wikimedia Commons)"
+    "archiveSource": "Całe nagranie z opisem (Wikimedia Commons)",
+    "archiveWordsSource": "Wszystkie nagrania tej osoby (Lingua Libre, Wikimedia Commons)"
   }
 }

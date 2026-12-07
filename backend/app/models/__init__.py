@@ -38,6 +38,7 @@ from app.models.trust import (
     FormChange,
 )
 from app.models.voice import (
+    LINGUA_LIBRE,
     VOICE_LANGUAGES,
     Achievement,
     RecordingReport,
@@ -47,6 +48,7 @@ from app.models.voice import (
 )
 
 __all__ = [
+    "LINGUA_LIBRE",
     "VOICE_LANGUAGES",
     "Achievement",
     "RecordingReport",
