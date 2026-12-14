@@ -308,6 +308,8 @@
   "DialectWord": {
     "pageTitle": "{word} — що означає це слово",
     "pageDescription": "«{word}» — діалектне слово, яке означає «{meaning}». Де так кажуть: {dialects}. Карта, вимова та інші діалектні назви.",
+    "pageTitleRegional": "{word} — що означає це регіональне слово",
+    "pageDescriptionRegional": "«{word}» — регіональне слово, яке означає «{meaning}». Де так кажуть: {dialects}. Карта, вимова та інші регіональні назви.",
     "kicker": "Діалектне слово",
     "means": "означає «{meaning}»",
     "usedIn": "Де так кажуть",

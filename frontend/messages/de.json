@@ -308,6 +308,8 @@
   "DialectWord": {
     "pageTitle": "{word}: was dieses ukrainische Dialektwort bedeutet",
     "pageDescription": "„{word}“ ist ein ukrainisches Dialektwort und bedeutet „{meaning}“. Wo man es sagt: {dialects}. Karte, Aussprache und andere Dialektwörter.",
+    "pageTitleRegional": "{word}: was dieses regionale Wort bedeutet",
+    "pageDescriptionRegional": "„{word}“ ist ein regionales Wort und bedeutet „{meaning}“. Wo man es sagt: {dialects}. Karte, Aussprache und andere regionale Wörter.",
     "kicker": "Ukrainisches Dialektwort",
     "means": "bedeutet „{meaning}“",
     "usedIn": "Wo man es sagt",

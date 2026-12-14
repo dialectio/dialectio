@@ -308,6 +308,8 @@
   "DialectWord": {
     "pageTitle": "{word} — co znaczy to ukraińskie słowo gwarowe",
     "pageDescription": "„{word}” to ukraińskie słowo gwarowe oznaczające „{meaning}”. Gdzie się tak mówi: {dialects}. Mapa, wymowa i inne nazwy gwarowe.",
+    "pageTitleRegional": "{word} — co znaczy to słowo regionalne",
+    "pageDescriptionRegional": "„{word}” to słowo regionalne oznaczające „{meaning}”. Gdzie się tak mówi: {dialects}. Mapa, wymowa i inne nazwy regionalne.",
     "kicker": "Ukraińskie słowo gwarowe",
     "means": "znaczy „{meaning}”",
     "usedIn": "Gdzie się tak mówi",

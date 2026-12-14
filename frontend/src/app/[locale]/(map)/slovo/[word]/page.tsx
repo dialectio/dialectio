@@ -5,7 +5,7 @@ import { cache } from "react";
 
 import DialectWordView from "@/components/DialectWordView";
 import JsonLd from "@/components/JsonLd";
-import { getDialectWord, localized, meaningOf } from "@/lib/api";
+import { getDialectWord, isUkrainianDialectWord, localized, meaningOf } from "@/lib/api";
 import { pageMetadata } from "@/lib/metadata";
 import { dialectWordData } from "@/lib/structuredData";
 
@@ -25,11 +25,17 @@ export async function generateMetadata({
       entry.meanings.flatMap((m) => m.dialects.map((d) => localized(locale, d.name_en, d.name_uk, d.names))),
     ),
   ].join(", ");
+  // German, English ... areas are not Ukrainian dialects
+  const ukrainian = entry.meanings.every(isUkrainianDialectWord);
   return pageMetadata(
     locale,
     `/slovo/${encodeURIComponent(entry.word.toLowerCase())}`,
-    t("pageTitle", { word: entry.word }),
-    t("pageDescription", { word: entry.word, meaning: meanings, dialects }),
+    t(ukrainian ? "pageTitle" : "pageTitleRegional", { word: entry.word }),
+    t(ukrainian ? "pageDescription" : "pageDescriptionRegional", {
+      word: entry.word,
+      meaning: meanings,
+      dialects,
+    }),
   );
 }
 
