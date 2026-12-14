@@ -308,6 +308,8 @@
   "DialectWord": {
     "pageTitle": "{word}: qué significa esta palabra dialectal ucraniana",
     "pageDescription": "«{word}» es una palabra dialectal ucraniana que significa «{meaning}». Dónde se dice: {dialects}. Mapa, pronunciación y otros nombres dialectales.",
+    "pageTitleRegional": "{word}: qué significa esta palabra regional",
+    "pageDescriptionRegional": "«{word}» es una palabra regional que significa «{meaning}». Dónde se dice: {dialects}. Mapa, pronunciación y otros nombres regionales.",
     "kicker": "Palabra dialectal ucraniana",
     "means": "significa «{meaning}»",
     "usedIn": "Dónde se dice",

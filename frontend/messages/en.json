@@ -308,6 +308,8 @@
   "DialectWord": {
     "pageTitle": "{word}: what this Ukrainian dialect word means",
     "pageDescription": "“{word}” is a Ukrainian dialect word meaning “{meaning}”. Where it is said: {dialects}. Map, pronunciation and other dialect names.",
+    "pageTitleRegional": "{word}: what this regional word means",
+    "pageDescriptionRegional": "“{word}” is a regional word meaning “{meaning}”. Where it is said: {dialects}. Map, pronunciation and other regional names.",
     "kicker": "Ukrainian dialect word",
     "means": "means “{meaning}”",
     "usedIn": "Where it is said",
