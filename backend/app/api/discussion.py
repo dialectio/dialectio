@@ -182,7 +182,10 @@ def card_of(session: Session, form: Form) -> Card:
         description_uk=concept.description_uk,
         descriptions=concept.descriptions,
         source=source.name if source else None,
-        source_url=source.url if source else None,
+        # A word imported from one page (a Wiktionary entry) links to it
+        source_url=form.note
+        if (form.note or "").startswith("https://")
+        else (source.url if source else None),
         license=source.license if source else None,
         contributor=form.contributor,
         unverified=form.status != APPROVED

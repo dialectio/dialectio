@@ -1,0 +1,7322 @@
+{
+ "_comment": "Regional words found by app.importers.wiktionary_regional from Wiktionary usage labels (CC BY-SA 4.0), tied to concepts automatically: drafts to be checked by speakers. Regenerate with `wiktionary_regional build`.",
+ "abdomen": {
+  "spa-rioplatense": [
+   "busa",
+   "buseca"
+  ],
+  "spa-spain": [
+   "tripa"
+  ]
+ },
+ "accountant": {
+  "spa-spain": [
+   "contable"
+  ]
+ },
+ "afterwards": {
+  "spa-andes": [
+   "al toque"
+  ],
+  "spa-chile": [
+   "al toque"
+  ],
+  "spa-rioplatense": [
+   "al toque"
+  ]
+ },
+ "again": {
+  "spa-centralamerica": [
+   "de nuez"
+  ],
+  "spa-mexico": [
+   "de nuez"
+  ]
+ },
+ "agenda": {
+  "spa-andes": [
+   "balotario"
+  ]
+ },
+ "alcoholic": {
+  "spa-chile": [
+   "caído al chuico",
+   "caído al litro",
+   "caído al frasco"
+  ]
+ },
+ "allegedly": {
+  "spa-centralamerica": [
+   "quesque"
+  ],
+  "spa-colombia": [
+   "quizque",
+   "quesque"
+  ],
+  "spa-mexico": [
+   "quesque"
+  ]
+ },
+ "ambition": {
+  "spa-andes": [
+   "angurria"
+  ],
+  "spa-chile": [
+   "angurria"
+  ],
+  "spa-rioplatense": [
+   "angurria"
+  ]
+ },
+ "anchor": {
+  "spa-caribbean": [
+   "jierro"
+  ]
+ },
+ "anger": {
+  "spa-caribbean": [
+   "calentura",
+   "yeyo"
+  ],
+  "spa-colombia": [
+   "yeyo"
+  ]
+ },
+ "angry": {
+  "spa-centralamerica": [
+   "jocho"
+  ],
+  "spa-chile": [
+   "choreado"
+  ],
+  "spa-rioplatense": [
+   "rayado"
+  ]
+ },
+ "annoyed": {
+  "spa-centralamerica": [
+   "tiriciento",
+   "tiricioso"
+  ]
+ },
+ "ant": {
+  "spa-andes": [
+   "huasho"
+  ],
+  "spa-rioplatense": [
+   "shishi"
+  ]
+ },
+ "anus": {
+  "spa-centralamerica": [
+   "sisiflís"
+  ]
+ },
+ "apartment": {
+  "spa-andes": [
+   "departamento"
+  ],
+  "spa-chile": [
+   "departamento"
+  ],
+  "spa-mexico": [
+   "departamento"
+  ],
+  "spa-rioplatense": [
+   "departamento"
+  ],
+  "spa-spain": [
+   "piso"
+  ]
+ },
+ "app": {
+  "spa-spain": [
+   "apli"
+  ]
+ },
+ "apricot": {
+  "spa-mexico": [
+   "chabacano"
+  ]
+ },
+ "argument": {
+  "spa-andes": [
+   "bronche"
+  ]
+ },
+ "arrogant": {
+  "spa-caribbean": [
+   "comparón"
+  ]
+ },
+ "ashamed": {
+  "spa-centralamerica": [
+   "chiveado"
+  ],
+  "spa-mexico": [
+   "chiveado"
+  ]
+ },
+ "ask": {
+  "spa-chile": [
+   "preduntar"
+  ]
+ },
+ "attention": {
+  "spa-rioplatense": [
+   "atenti"
+  ]
+ },
+ "avocado": {
+  "spa-andes": [
+   "palta"
+  ],
+  "spa-centralamerica": [
+   "shunte"
+  ],
+  "spa-chile": [
+   "palta"
+  ],
+  "spa-rioplatense": [
+   "palta"
+  ]
+ },
+ "bachelor": {
+  "spa-mexico": [
+   "jorro",
+   "cotorro"
+  ]
+ },
+ "backpack": {
+  "spa-centralamerica": [
+   "salveque",
+   "bulto",
+   "bolso"
+  ],
+  "spa-venezuela": [
+   "macuto"
+  ]
+ },
+ "backward": {
+  "spa-rioplatense": [
+   "atriqui"
+  ]
+ },
+ "bacon": {
+  "spa-caribbean": [
+   "beicon",
+   "tocineta"
+  ],
+  "spa-colombia": [
+   "tocineta"
+  ],
+  "spa-rioplatense": [
+   "panceta ahumada"
+  ],
+  "spa-spain": [
+   "beicon",
+   "bacón"
+  ],
+  "spa-venezuela": [
+   "tocineta"
+  ]
+ },
+ "bacterial": {
+  "spa-caribbean": [
+   "bacterial"
+  ],
+  "spa-chile": [
+   "bacterial"
+  ]
+ },
+ "bag": {
+  "spa-andes": [
+   "funda"
+  ],
+  "spa-caribbean": [
+   "funda",
+   "jaba"
+  ],
+  "spa-centralamerica": [
+   "chuspa"
+  ],
+  "spa-colombia": [
+   "talego"
+  ]
+ },
+ "baker": {
+  "spa-chile": [
+   "amasandero"
+  ]
+ },
+ "bakery": {
+  "spa-chile": [
+   "amasandería"
+  ]
+ },
+ "bald": {
+  "spa-chile": [
+   "pelado"
+  ],
+  "spa-rioplatense": [
+   "dolape",
+   "pelado"
+  ]
+ },
+ "ball": {
+  "spa-centralamerica": [
+   "chirola"
+  ]
+ },
+ "balloon": {
+  "spa-centralamerica": [
+   "vejiga",
+   "chimbomba",
+   "chirola"
+  ],
+  "spa-colombia": [
+   "bomba"
+  ],
+  "spa-venezuela": [
+   "bomba"
+  ]
+ },
+ "banana": {
+  "spa-andes": [
+   "banana",
+   "banano",
+   "guineo"
+  ],
+  "spa-caribbean": [
+   "guineo",
+   "fongo"
+  ],
+  "spa-centralamerica": [
+   "banano",
+   "guineo",
+   "mínimo"
+  ],
+  "spa-colombia": [
+   "banano"
+  ],
+  "spa-mexico": [
+   "guineo"
+  ],
+  "spa-rioplatense": [
+   "banana"
+  ],
+  "spa-venezuela": [
+   "cambur",
+   "guineo"
+  ]
+ },
+ "bankrupt": {
+  "spa-chile": [
+   "abollado"
+  ]
+ },
+ "barber": {
+  "spa-rioplatense": [
+   "coiffeur"
+  ]
+ },
+ "barely": {
+  "spa-colombia": [
+   "de papayita"
+  ]
+ },
+ "basketball": {
+  "spa-mexico": [
+   "basquetbol"
+  ]
+ },
+ "bastard": {
+  "spa-centralamerica": [
+   "cabrón"
+  ]
+ },
+ "beam": {
+  "spa-centralamerica": [
+   "tendal"
+  ]
+ },
+ "bean": {
+  "spa-centralamerica": [
+   "poroto"
+  ],
+  "spa-spain": [
+   "judía"
+  ],
+  "spa-venezuela": [
+   "caraota"
+  ]
+ },
+ "beard": {
+  "spa-spain": [
+   "bosque"
+  ]
+ },
+ "beat": {
+  "spa-chile": [
+   "causear"
+  ]
+ },
+ "beating": {
+  "spa-centralamerica": [
+   "riata"
+  ],
+  "spa-chile": [
+   "frisca"
+  ],
+  "spa-rioplatense": [
+   "biaba"
+  ]
+ },
+ "bedroom": {
+  "spa-chile": [
+   "pieza"
+  ],
+  "spa-colombia": [
+   "pieza"
+  ],
+  "spa-mexico": [
+   "recámara"
+  ],
+  "spa-rioplatense": [
+   "pieza"
+  ],
+  "spa-spain": [
+   "habitación"
+  ]
+ },
+ "beef": {
+  "spa-caribbean": [
+   "rotí"
+  ],
+  "spa-centralamerica": [
+   "matagón"
+  ]
+ },
+ "beer": {
+  "spa-andes": [
+   "birra"
+  ],
+  "spa-caribbean": [
+   "lagarto"
+  ],
+  "spa-centralamerica": [
+   "servantina",
+   "birra",
+   "bicha",
+   "birria",
+   "bica",
+   "cheve"
+  ],
+  "spa-chile": [
+   "birra"
+  ],
+  "spa-colombia": [
+   "pola"
+  ],
+  "spa-mexico": [
+   "cheve"
+  ],
+  "spa-rioplatense": [
+   "birra"
+  ],
+  "spa-spain": [
+   "birra",
+   "garimba"
+  ],
+  "spa-venezuela": [
+   "birra"
+  ]
+ },
+ "begin": {
+  "spa-caribbean": [
+   "decir"
+  ],
+  "spa-centralamerica": [
+   "decir"
+  ],
+  "spa-venezuela": [
+   "decir"
+  ]
+ },
+ "bell-pepper": {
+  "spa-andes": [
+   "pimentón"
+  ],
+  "spa-caribbean": [
+   "ají",
+   "ají dulce"
+  ],
+  "spa-centralamerica": [
+   "chile",
+   "chile dulce",
+   "chile morrón",
+   "chile pimiento",
+   "chiltoma",
+   "pimentón"
+  ],
+  "spa-chile": [
+   "pimentón"
+  ],
+  "spa-colombia": [
+   "pimentón"
+  ],
+  "spa-mexico": [
+   "chile",
+   "pimiento morrón"
+  ],
+  "spa-venezuela": [
+   "pimentón"
+  ]
+ },
+ "belt": {
+  "spa-caribbean": [
+   "cinto"
+  ],
+  "spa-centralamerica": [
+   "cincho",
+   "correa",
+   "faja"
+  ],
+  "spa-colombia": [
+   "correa"
+  ],
+  "spa-mexico": [
+   "faja"
+  ],
+  "spa-venezuela": [
+   "correa"
+  ]
+ },
+ "besides": {
+  "spa-centralamerica": [
+   "de ajuste",
+   "de chemís"
+  ]
+ },
+ "bicycle": {
+  "spa-andes": [
+   "chiva",
+   "bicla"
+  ],
+  "spa-centralamerica": [
+   "bicla"
+  ],
+  "spa-rioplatense": [
+   "chiva"
+  ]
+ },
+ "billboard": {
+  "spa-mexico": [
+   "espectacular"
+  ]
+ },
+ "black": {
+  "spa-caribbean": [
+   "charol"
+  ]
+ },
+ "blade": {
+  "spa-chile": [
+   "quisca"
+  ]
+ },
+ "blanket": {
+  "spa-andes": [
+   "frazada"
+  ],
+  "spa-caribbean": [
+   "colcha",
+   "frisa"
+  ],
+  "spa-centralamerica": [
+   "cobija"
+  ],
+  "spa-chile": [
+   "frazada"
+  ],
+  "spa-colombia": [
+   "cobija"
+  ],
+  "spa-mexico": [
+   "cobija"
+  ],
+  "spa-rioplatense": [
+   "frazada"
+  ],
+  "spa-venezuela": [
+   "cobija"
+  ]
+ },
+ "block": {
+  "spa-centralamerica": [
+   "bloc"
+  ],
+  "spa-rioplatense": [
+   "bloc"
+  ]
+ },
+ "blond": {
+  "spa-andes": [
+   "choco",
+   "gringo",
+   "suco"
+  ],
+  "spa-centralamerica": [
+   "macho",
+   "canche",
+   "chele",
+   "fulo"
+  ],
+  "spa-chile": [
+   "rucio"
+  ],
+  "spa-colombia": [
+   "mono"
+  ],
+  "spa-mexico": [
+   "güero"
+  ],
+  "spa-venezuela": [
+   "catire"
+  ]
+ },
+ "boil": {
+  "spa-caribbean": [
+   "jerver",
+   "jerber",
+   "jervir"
+  ],
+  "spa-centralamerica": [
+   "herver"
+  ],
+  "spa-mexico": [
+   "aburar"
+  ]
+ },
+ "boiler": {
+  "spa-andes": [
+   "calefón",
+   "terma"
+  ],
+  "spa-caribbean": [
+   "calefón"
+  ],
+  "spa-mexico": [
+   "bóiler"
+  ],
+  "spa-rioplatense": [
+   "calefón",
+   "termotanque"
+  ]
+ },
+ "booze": {
+  "spa-centralamerica": [
+   "tucún"
+  ],
+  "spa-chile": [
+   "copete"
+  ],
+  "spa-mexico": [
+   "chupe"
+  ],
+  "spa-spain": [
+   "bebercio",
+   "taco"
+  ]
+ },
+ "bore": {
+  "spa-mexico": [
+   "ruñir"
+  ]
+ },
+ "boring": {
+  "spa-andes": [
+   "turro"
+  ]
+ },
+ "bother": {
+  "spa-andes": [
+   "cabrear"
+  ],
+  "spa-caribbean": [
+   "cohetear"
+  ],
+  "spa-centralamerica": [
+   "chipiar"
+  ],
+  "spa-chile": [
+   "cabrear",
+   "fregar la pita",
+   "fregar la cachimba"
+  ],
+  "spa-mexico": [
+   "tallar",
+   "ahuizotar"
+  ]
+ },
+ "bottle": {
+  "spa-spain": [
+   "bótil"
+  ]
+ },
+ "bowling": {
+  "spa-rioplatense": [
+   "cheboli"
+  ]
+ },
+ "boxing": {
+  "spa-mexico": [
+   "box"
+  ]
+ },
+ "boycott": {
+  "spa-caribbean": [
+   "boicotín"
+  ]
+ },
+ "boyfriend": {
+  "spa-caribbean": [
+   "gebo"
+  ],
+  "spa-centralamerica": [
+   "bicho",
+   "tapón"
+  ],
+  "spa-chile": [
+   "pololo"
+  ],
+  "spa-rioplatense": [
+   "chongo"
+  ]
+ },
+ "bra": {
+  "spa-andes": [
+   "sostén"
+  ],
+  "spa-caribbean": [
+   "brasier"
+  ],
+  "spa-centralamerica": [
+   "brasier"
+  ],
+  "spa-chile": [
+   "sostén"
+  ],
+  "spa-colombia": [
+   "brasier"
+  ],
+  "spa-mexico": [
+   "brasier"
+  ],
+  "spa-rioplatense": [
+   "corpiño",
+   "soutien",
+   "ñocorpi"
+  ],
+  "spa-spain": [
+   "sujetador"
+  ],
+  "spa-venezuela": [
+   "sostén"
+  ]
+ },
+ "bracelet": {
+  "spa-caribbean": [
+   "manilla"
+  ],
+  "spa-colombia": [
+   "manilla"
+  ]
+ },
+ "break": {
+  "spa-caribbean": [
+   "esñocar"
+  ]
+ },
+ "breakfast": {
+  "spa-caribbean": [
+   "amanezco"
+  ]
+ },
+ "breast": {
+  "spa-centralamerica": [
+   "lirumba",
+   "mamela"
+  ],
+  "spa-mexico": [
+   "chichi"
+  ]
+ },
+ "bridge": {
+  "spa-centralamerica": [
+   "bóveda"
+  ]
+ },
+ "broke": {
+  "spa-centralamerica": [
+   "estril"
+  ]
+ },
+ "broom": {
+  "spa-chile": [
+   "escobillón"
+  ],
+  "spa-colombia": [
+   "pichanga"
+  ],
+  "spa-rioplatense": [
+   "escobillón"
+  ]
+ },
+ "brother": {
+  "spa-andes": [
+   "ñaño"
+  ]
+ },
+ "brown": {
+  "spa-andes": [
+   "café"
+  ],
+  "spa-caribbean": [
+   "carmelita"
+  ],
+  "spa-chile": [
+   "café"
+  ],
+  "spa-colombia": [
+   "café",
+   "carmelito"
+  ],
+  "spa-mexico": [
+   "café"
+  ],
+  "spa-spain": [
+   "moreno"
+  ]
+ },
+ "bucket": {
+  "spa-caribbean": [
+   "balde"
+  ],
+  "spa-centralamerica": [
+   "cubeta"
+  ],
+  "spa-mexico": [
+   "cubeta"
+  ],
+  "spa-venezuela": [
+   "tobo"
+  ]
+ },
+ "buckle": {
+  "spa-caribbean": [
+   "chapa"
+  ],
+  "spa-centralamerica": [
+   "chapa"
+  ]
+ },
+ "bullet": {
+  "spa-mexico": [
+   "cuete"
+  ]
+ },
+ "bullshit": {
+  "spa-chile": [
+   "leseras"
+  ],
+  "spa-spain": [
+   "pego"
+  ]
+ },
+ "bully": {
+  "spa-andes": [
+   "bullado"
+  ],
+  "spa-chile": [
+   "bullado"
+  ]
+ },
+ "bullying": {
+  "spa-andes": [
+   "lorneo"
+  ]
+ },
+ "bumper": {
+  "spa-caribbean": [
+   "bómper",
+   "defensa"
+  ],
+  "spa-centralamerica": [
+   "bómper",
+   "búmper"
+  ],
+  "spa-colombia": [
+   "bómper"
+  ],
+  "spa-mexico": [
+   "defensa"
+  ],
+  "spa-rioplatense": [
+   "paragolpes"
+  ]
+ },
+ "bunch": {
+  "spa-andes": [
+   "cerro"
+  ]
+ },
+ "burgundy": {
+  "spa-chile": [
+   "burdeo"
+  ]
+ },
+ "burn": {
+  "spa-mexico": [
+   "quemada"
+  ],
+  "spa-venezuela": [
+   "quemada"
+  ]
+ },
+ "bus": {
+  "spa-andes": [
+   "ómnibus"
+  ],
+  "spa-caribbean": [
+   "rufa"
+  ],
+  "spa-centralamerica": [
+   "chiva"
+  ],
+  "spa-chile": [
+   "micro"
+  ],
+  "spa-colombia": [
+   "chiva"
+  ],
+  "spa-mexico": [
+   "camión"
+  ],
+  "spa-rioplatense": [
+   "colectivo",
+   "micro",
+   "ómnibus",
+   "bondi"
+  ]
+ },
+ "butcher": {
+  "spa-rioplatense": [
+   "carniza"
+  ]
+ },
+ "butt": {
+  "spa-caribbean": [
+   "nai"
+  ],
+  "spa-centralamerica": [
+   "tambache"
+  ],
+  "spa-rioplatense": [
+   "pandulce"
+  ],
+  "spa-spain": [
+   "bullate"
+  ]
+ },
+ "butter": {
+  "spa-rioplatense": [
+   "manteca"
+  ]
+ },
+ "butterfly": {
+  "spa-colombia": [
+   "chapola"
+  ]
+ },
+ "cake": {
+  "spa-andes": [
+   "torta"
+  ],
+  "spa-caribbean": [
+   "bizcocho",
+   "cake"
+  ],
+  "spa-centralamerica": [
+   "cake",
+   "queque",
+   "queik"
+  ],
+  "spa-chile": [
+   "torta"
+  ],
+  "spa-colombia": [
+   "ponqué"
+  ],
+  "spa-rioplatense": [
+   "torta"
+  ],
+  "spa-venezuela": [
+   "torta"
+  ]
+ },
+ "calm": {
+  "spa-andes": [
+   "glaxo"
+  ]
+ },
+ "camera": {
+  "spa-andes": [
+   "kódak"
+  ],
+  "spa-centralamerica": [
+   "lente"
+  ]
+ },
+ "candy": {
+  "spa-caribbean": [
+   "chuchería"
+  ],
+  "spa-spain": [
+   "chuche",
+   "lamín",
+   "golmajería",
+   "chuchería"
+  ],
+  "spa-venezuela": [
+   "chuchería"
+  ]
+ },
+ "cannabis": {
+  "spa-centralamerica": [
+   "puro"
+  ]
+ },
+ "canvas": {
+  "spa-caribbean": [
+   "canvas"
+  ],
+  "spa-centralamerica": [
+   "canvas"
+  ]
+ },
+ "car": {
+  "spa-andes": [
+   "auto",
+   "carro",
+   "chuncho"
+  ],
+  "spa-caribbean": [
+   "máquina"
+  ],
+  "spa-centralamerica": [
+   "carro"
+  ],
+  "spa-chile": [
+   "auto"
+  ],
+  "spa-colombia": [
+   "carro"
+  ],
+  "spa-mexico": [
+   "carro",
+   "mueble"
+  ],
+  "spa-rioplatense": [
+   "auto"
+  ],
+  "spa-spain": [
+   "coche"
+  ],
+  "spa-venezuela": [
+   "carro"
+  ]
+ },
+ "carnival": {
+  "spa-andes": [
+   "umisha",
+   "yunsa",
+   "yunce"
+  ]
+ },
+ "carpet": {
+  "spa-colombia": [
+   "tapete"
+  ]
+ },
+ "cash": {
+  "spa-centralamerica": [
+   "güita"
+  ]
+ },
+ "cat": {
+  "spa-andes": [
+   "chucha",
+   "cocho"
+  ],
+  "spa-caribbean": [
+   "bollo"
+  ],
+  "spa-chile": [
+   "concha",
+   "cucho"
+  ],
+  "spa-mexico": [
+   "panocha"
+  ],
+  "spa-rioplatense": [
+   "concha"
+  ],
+  "spa-spain": [
+   "coño"
+  ],
+  "spa-venezuela": [
+   "bollo",
+   "cuca"
+  ]
+ },
+ "catch": {
+  "spa-andes": [
+   "emparar"
+  ]
+ },
+ "cell": {
+  "spa-centralamerica": [
+   "bartolina"
+  ]
+ },
+ "champagne": {
+  "spa-rioplatense": [
+   "champú"
+  ]
+ },
+ "chaos": {
+  "spa-chile": [
+   "loquerío"
+  ]
+ },
+ "chase": {
+  "spa-andes": [
+   "corretear"
+  ],
+  "spa-centralamerica": [
+   "corretear"
+  ],
+  "spa-chile": [
+   "corretear"
+  ],
+  "spa-colombia": [
+   "corretear"
+  ],
+  "spa-mexico": [
+   "corretear"
+  ],
+  "spa-venezuela": [
+   "corretear"
+  ]
+ },
+ "cheater": {
+  "spa-centralamerica": [
+   "truquero"
+  ]
+ },
+ "cheesecake": {
+  "spa-andes": [
+   "cheesecake"
+  ],
+  "spa-centralamerica": [
+   "cheesecake"
+  ],
+  "spa-chile": [
+   "cheesecake"
+  ],
+  "spa-colombia": [
+   "cheesecake"
+  ],
+  "spa-mexico": [
+   "pay de queso"
+  ],
+  "spa-rioplatense": [
+   "cheesecake"
+  ],
+  "spa-spain": [
+   "tarta de queso"
+  ],
+  "spa-venezuela": [
+   "torta de queso",
+   "cheesecake"
+  ]
+ },
+ "child-q7569": {
+  "spa-andes": [
+   "chiwchi"
+  ],
+  "spa-chile": [
+   "coltro"
+  ]
+ },
+ "choice": {
+  "spa-andes": [
+   "escogitación"
+  ]
+ },
+ "cigarette": {
+  "spa-andes": [
+   "tabaco"
+  ],
+  "spa-centralamerica": [
+   "cilindro"
+  ]
+ },
+ "clam": {
+  "spa-spain": [
+   "amayuela"
+  ]
+ },
+ "classroom": {
+  "spa-caribbean": [
+   "sala de clases"
+  ],
+  "spa-chile": [
+   "sala de clases"
+  ],
+  "spa-colombia": [
+   "salón de clases"
+  ],
+  "spa-mexico": [
+   "salón de clases"
+  ],
+  "spa-venezuela": [
+   "salón de clases"
+  ]
+ },
+ "close": {
+  "spa-venezuela": [
+   "taparear"
+  ]
+ },
+ "clown": {
+  "spa-chile": [
+   "catimbado",
+   "catimbao"
+  ]
+ },
+ "clutch": {
+  "spa-andes": [
+   "clutch",
+   "embrague"
+  ],
+  "spa-centralamerica": [
+   "clutch"
+  ],
+  "spa-chile": [
+   "embrague"
+  ],
+  "spa-colombia": [
+   "clutch"
+  ],
+  "spa-mexico": [
+   "clutch"
+  ],
+  "spa-rioplatense": [
+   "embrague"
+  ],
+  "spa-spain": [
+   "embrague"
+  ],
+  "spa-venezuela": [
+   "cloche",
+   "croche"
+  ]
+ },
+ "cocaine": {
+  "spa-caribbean": [
+   "yeyo"
+  ],
+  "spa-centralamerica": [
+   "esnov"
+  ],
+  "spa-chile": [
+   "marmaja"
+  ],
+  "spa-rioplatense": [
+   "cocucha",
+   "fafafa"
+  ]
+ },
+ "coffin": {
+  "spa-andes": [
+   "cajón"
+  ],
+  "spa-chile": [
+   "cajón"
+  ],
+  "spa-rioplatense": [
+   "cajón"
+  ],
+  "spa-venezuela": [
+   "urna"
+  ]
+ },
+ "cold": {
+  "spa-spain": [
+   "biruji"
+  ]
+ },
+ "comfort": {
+  "spa-caribbean": [
+   "acotejo"
+  ]
+ },
+ "comic": {
+  "spa-venezuela": [
+   "comiquita"
+  ]
+ },
+ "common": {
+  "spa-centralamerica": [
+   "guashquero"
+  ]
+ },
+ "companion": {
+  "spa-centralamerica": [
+   "cousín"
+  ]
+ },
+ "comparison": {
+  "spa-centralamerica": [
+   "comparanza"
+  ]
+ },
+ "composer": {
+  "spa-chile": [
+   "componedor"
+  ],
+  "spa-colombia": [
+   "componedor"
+  ],
+  "spa-mexico": [
+   "componedor"
+  ],
+  "spa-rioplatense": [
+   "componedor"
+  ]
+ },
+ "computer": {
+  "spa-spain": [
+   "ordenador"
+  ]
+ },
+ "concrete": {
+  "spa-venezuela": [
+   "masacote"
+  ]
+ },
+ "condom": {
+  "spa-rioplatense": [
+   "globito"
+  ]
+ },
+ "controller": {
+  "spa-spain": [
+   "mando"
+  ]
+ },
+ "cook": {
+  "spa-centralamerica": [
+   "ranchar"
+  ]
+ },
+ "core": {
+  "spa-spain": [
+   "pita"
+  ]
+ },
+ "costume": {
+  "spa-mexico": [
+   "fachas"
+  ]
+ },
+ "countdown": {
+  "spa-spain": [
+   "cuenta atrás"
+  ]
+ },
+ "country": {
+  "spa-rioplatense": [
+   "ispa"
+  ]
+ },
+ "courage": {
+  "spa-chile": [
+   "babilla"
+  ]
+ },
+ "courgette": {
+  "spa-andes": [
+   "zapallito italiano"
+  ],
+  "spa-caribbean": [
+   "zucchini"
+  ],
+  "spa-centralamerica": [
+   "zucchini"
+  ],
+  "spa-chile": [
+   "zapallo italiano"
+  ],
+  "spa-mexico": [
+   "calabacita"
+  ],
+  "spa-rioplatense": [
+   "zapallito"
+  ]
+ },
+ "coward": {
+  "spa-caribbean": [
+   "jaiba"
+  ]
+ },
+ "crane": {
+  "spa-andes": [
+   "wincha"
+  ],
+  "spa-centralamerica": [
+   "wincher"
+  ]
+ },
+ "crazy": {
+  "spa-spain": [
+   "zumbado"
+  ]
+ },
+ "crime": {
+  "spa-caribbean": [
+   "josear"
+  ]
+ },
+ "crossing": {
+  "spa-mexico": [
+   "crucero"
+  ]
+ },
+ "crowd": {
+  "spa-caribbean": [
+   "burujón"
+  ],
+  "spa-centralamerica": [
+   "piña"
+  ]
+ },
+ "cry": {
+  "spa-colombia": [
+   "mocosear"
+  ]
+ },
+ "cum": {
+  "spa-centralamerica": [
+   "chilate"
+  ],
+  "spa-mexico": [
+   "mecos"
+  ],
+  "spa-spain": [
+   "corrida",
+   "lefa"
+  ]
+ },
+ "curb": {
+  "spa-andes": [
+   "cordón"
+  ],
+  "spa-caribbean": [
+   "contén"
+  ],
+  "spa-centralamerica": [
+   "cordón"
+  ],
+  "spa-rioplatense": [
+   "cordón"
+  ]
+ },
+ "deaf": {
+  "spa-mexico": [
+   "choreco"
+  ]
+ },
+ "deal": {
+  "spa-chile": [
+   "arreglín"
+  ]
+ },
+ "debris": {
+  "spa-spain": [
+   "escombra"
+  ]
+ },
+ "debt": {
+  "spa-centralamerica": [
+   "dita"
+  ],
+  "spa-chile": [
+   "dita"
+  ],
+  "spa-mexico": [
+   "dita"
+  ]
+ },
+ "delicious": {
+  "spa-mexico": [
+   "deli"
+  ]
+ },
+ "dentist": {
+  "spa-rioplatense": [
+   "dientero"
+  ]
+ },
+ "depth": {
+  "spa-spain": [
+   "calo"
+  ]
+ },
+ "desk": {
+  "spa-andes": [
+   "carpeta"
+  ],
+  "spa-caribbean": [
+   "carpeta"
+  ],
+  "spa-mexico": [
+   "mesabanco"
+  ]
+ },
+ "destroy": {
+  "spa-centralamerica": [
+   "escocherar"
+  ]
+ },
+ "destruction": {
+  "spa-caribbean": [
+   "escante"
+  ]
+ },
+ "devil": {
+  "spa-andes": [
+   "shapshico"
+  ]
+ },
+ "diabetes": {
+  "spa-andes": [
+   "diabetis"
+  ],
+  "spa-centralamerica": [
+   "diábetis"
+  ]
+ },
+ "diarrhea": {
+  "spa-centralamerica": [
+   "churria",
+   "pitanga"
+  ],
+  "spa-chile": [
+   "churretera"
+  ]
+ },
+ "dick": {
+  "spa-andes": [
+   "pichi",
+   "pichula",
+   "pinga",
+   "chulapi"
+  ],
+  "spa-caribbean": [
+   "bicho",
+   "huevo",
+   "pinga"
+  ],
+  "spa-centralamerica": [
+   "chile ñafle",
+   "picha",
+   "pinga",
+   "turca",
+   "verga f carajo"
+  ],
+  "spa-chile": [
+   "chile ñafle",
+   "pico",
+   "tula"
+  ],
+  "spa-mexico": [
+   "chile ñafle",
+   "pito",
+   "verga f carajo"
+  ],
+  "spa-rioplatense": [
+   "pija",
+   "verga f carajo"
+  ],
+  "spa-spain": [
+   "cipote",
+   "tranca",
+   "tula"
+  ],
+  "spa-venezuela": [
+   "huevo",
+   "paloma",
+   "pinga"
+  ]
+ },
+ "die": {
+  "spa-andes": [
+   "rosquear"
+  ],
+  "spa-rioplatense": [
+   "rosquear",
+   "piantarse",
+   "cantar pal carnero"
+  ],
+  "spa-spain": [
+   "palmar"
+  ]
+ },
+ "dirty": {
+  "spa-centralamerica": [
+   "coche"
+  ]
+ },
+ "disappointment": {
+  "spa-centralamerica": [
+   "ahueve"
+  ]
+ },
+ "dismiss": {
+  "spa-centralamerica": [
+   "desbarrancar"
+  ]
+ },
+ "disorder": {
+  "spa-andes": [
+   "entrevero"
+  ],
+  "spa-caribbean": [
+   "julepe"
+  ],
+  "spa-centralamerica": [
+   "julepe"
+  ],
+  "spa-rioplatense": [
+   "entrevero"
+  ]
+ },
+ "disturbing": {
+  "spa-spain": [
+   "da yuyu"
+  ]
+ },
+ "divide": {
+  "spa-andes": [
+   "cisionar"
+  ]
+ },
+ "dog": {
+  "spa-rioplatense": [
+   "rope"
+  ]
+ },
+ "doll": {
+  "spa-rioplatense": [
+   "comuñe"
+  ],
+  "spa-spain": [
+   "llufa"
+  ]
+ },
+ "dove": {
+  "spa-andes": [
+   "tortolito",
+   "totaqui",
+   "urpila"
+  ],
+  "spa-mexico": [
+   "jonga"
+  ]
+ },
+ "down": {
+  "spa-rioplatense": [
+   "ajoba"
+  ]
+ },
+ "drawer": {
+  "spa-caribbean": [
+   "gaveta"
+  ],
+  "spa-rioplatense": [
+   "jonca"
+  ],
+  "spa-venezuela": [
+   "gaveta"
+  ]
+ },
+ "drink": {
+  "spa-centralamerica": [
+   "plosh",
+   "tictacazo",
+   "bajapanti"
+  ]
+ },
+ "drinking-straw": {
+  "spa-caribbean": [
+   "absorbente"
+  ],
+  "spa-mexico": [
+   "popote"
+  ],
+  "spa-rioplatense": [
+   "pajilla"
+  ],
+  "spa-spain": [
+   "pajilla"
+  ]
+ },
+ "driver": {
+  "spa-rioplatense": [
+   "fercho"
+  ]
+ },
+ "drought": {
+  "spa-caribbean": [
+   "seca"
+  ],
+  "spa-mexico": [
+   "seca"
+  ]
+ },
+ "drug": {
+  "spa-rioplatense": [
+   "menesunda"
+  ]
+ },
+ "drum": {
+  "spa-mexico": [
+   "piña"
+  ]
+ },
+ "drunk": {
+  "spa-andes": [
+   "huasca",
+   "wasca",
+   "machashca"
+  ],
+  "spa-caribbean": [
+   "rocho"
+  ],
+  "spa-centralamerica": [
+   "bolo",
+   "zumbero",
+   "teco"
+  ],
+  "spa-chile": [
+   "curadito",
+   "cocido",
+   "copeteado",
+   "chicho"
+  ],
+  "spa-mexico": [
+   "bolo"
+  ],
+  "spa-rioplatense": [
+   "choborra",
+   "copeteado"
+  ]
+ },
+ "duck": {
+  "spa-spain": [
+   "curro"
+  ]
+ },
+ "easy": {
+  "spa-spain": [
+   "quedón"
+  ]
+ },
+ "email": {
+  "spa-chile": [
+   "mail"
+  ],
+  "spa-rioplatense": [
+   "mail"
+  ]
+ },
+ "embarrassment": {
+  "spa-andes": [
+   "roche",
+   "palta"
+  ],
+  "spa-centralamerica": [
+   "ahueve"
+  ],
+  "spa-chile": [
+   "plancha",
+   "pudor"
+  ],
+  "spa-rioplatense": [
+   "pudor"
+  ],
+  "spa-spain": [
+   "corte",
+   "lacha"
+  ]
+ },
+ "envy": {
+  "spa-spain": [
+   "pelusa"
+  ]
+ },
+ "exaggerated": {
+  "spa-chile": [
+   "cuático"
+  ]
+ },
+ "excellent": {
+  "spa-andes": [
+   "paja",
+   "mostro"
+  ],
+  "spa-rioplatense": [
+   "lit",
+   "joya"
+  ]
+ },
+ "excessive": {
+  "spa-spain": [
+   "deco"
+  ]
+ },
+ "excited": {
+  "spa-rioplatense": [
+   "manija"
+  ]
+ },
+ "expensive": {
+  "spa-andes": [
+   "cariola"
+  ]
+ },
+ "extraordinary": {
+  "spa-andes": [
+   "maca"
+  ],
+  "spa-chile": [
+   "mansalino"
+  ]
+ },
+ "eye": {
+  "spa-caribbean": [
+   "farol"
+  ],
+  "spa-centralamerica": [
+   "farol"
+  ],
+  "spa-mexico": [
+   "farol"
+  ],
+  "spa-rioplatense": [
+   "farol"
+  ]
+ },
+ "fag": {
+  "spa-caribbean": [
+   "pargo"
+  ],
+  "spa-venezuela": [
+   "pargo"
+  ]
+ },
+ "fail": {
+  "spa-andes": [
+   "sonar"
+  ],
+  "spa-chile": [
+   "sonar"
+  ],
+  "spa-rioplatense": [
+   "sonar"
+  ]
+ },
+ "failure": {
+  "spa-andes": [
+   "mancada"
+  ]
+ },
+ "fake": {
+  "spa-andes": [
+   "sacha"
+  ]
+ },
+ "fall": {
+  "spa-centralamerica": [
+   "zapotazo"
+  ]
+ },
+ "false": {
+  "spa-andes": [
+   "sacha"
+  ]
+ },
+ "family": {
+  "spa-rioplatense": [
+   "flía"
+  ]
+ },
+ "fantasy": {
+  "spa-caribbean": [
+   "lirismo"
+  ]
+ },
+ "fat": {
+  "spa-chile": [
+   "guataca"
+  ]
+ },
+ "favor": {
+  "spa-rioplatense": [
+   "gauchada"
+  ]
+ },
+ "favourite": {
+  "spa-rioplatense": [
+   "ganchito"
+  ]
+ },
+ "fear": {
+  "spa-rioplatense": [
+   "chucho"
+  ]
+ },
+ "feast": {
+  "spa-centralamerica": [
+   "mastique"
+  ],
+  "spa-chile": [
+   "mastique"
+  ]
+ },
+ "fence": {
+  "spa-mexico": [
+   "barda"
+  ]
+ },
+ "fierce": {
+  "spa-spain": [
+   "quitahipos"
+  ]
+ },
+ "fight": {
+  "spa-chile": [
+   "agarrar"
+  ]
+ },
+ "fire": {
+  "spa-caribbean": [
+   "candela"
+  ],
+  "spa-chile": [
+   "gofel"
+  ],
+  "spa-spain": [
+   "candela"
+  ],
+  "spa-venezuela": [
+   "candela"
+  ]
+ },
+ "firefly": {
+  "spa-centralamerica": [
+   "candelilla"
+  ],
+  "spa-chile": [
+   "candelilla"
+  ]
+ },
+ "fist": {
+  "spa-centralamerica": [
+   "cato"
+  ]
+ },
+ "flee": {
+  "spa-andes": [
+   "desmanchar"
+  ],
+  "spa-caribbean": [
+   "jullirse",
+   "chaquetear"
+  ],
+  "spa-centralamerica": [
+   "chaquetear",
+   "desmanchar",
+   "refundirse"
+  ]
+ },
+ "floor": {
+  "spa-rioplatense": [
+   "sopi"
+  ],
+  "spa-spain": [
+   "suelo"
+  ]
+ },
+ "flour": {
+  "spa-andes": [
+   "chuno",
+   "pito"
+  ]
+ },
+ "flu": {
+  "spa-centralamerica": [
+   "gripola"
+  ]
+ },
+ "food": {
+  "spa-caribbean": [
+   "manyé"
+  ],
+  "spa-centralamerica": [
+   "gueish"
+  ]
+ },
+ "foot": {
+  "spa-rioplatense": [
+   "taba"
+  ],
+  "spa-spain": [
+   "pinrel"
+  ]
+ },
+ "friend": {
+  "spa-andes": [
+   "chochera"
+  ],
+  "spa-caribbean": [
+   "asere"
+  ],
+  "spa-centralamerica": [
+   "cousín"
+  ]
+ },
+ "fry": {
+  "spa-andes": [
+   "fritar"
+  ],
+  "spa-colombia": [
+   "fritar"
+  ],
+  "spa-rioplatense": [
+   "fritar"
+  ],
+  "spa-spain": [
+   "fritar"
+  ]
+ },
+ "fucking": {
+  "spa-mexico": [
+   "pinche"
+  ],
+  "spa-spain": [
+   "puto"
+  ]
+ },
+ "fuel": {
+  "spa-spain": [
+   "sogato"
+  ]
+ },
+ "gang": {
+  "spa-centralamerica": [
+   "gatada"
+  ]
+ },
+ "gasoline": {
+  "spa-andes": [
+   "bencina"
+  ],
+  "spa-chile": [
+   "bencina"
+  ],
+  "spa-rioplatense": [
+   "nafta"
+  ]
+ },
+ "ginger": {
+  "spa-andes": [
+   "kion"
+  ]
+ },
+ "girl": {
+  "spa-andes": [
+   "chibola"
+  ],
+  "spa-chile": [
+   "cabra",
+   "lola",
+   "chiquilla"
+  ],
+  "spa-mexico": [
+   "chamaca",
+   "morrita"
+  ],
+  "spa-rioplatense": [
+   "lola",
+   "nena",
+   "guaina"
+  ],
+  "spa-spain": [
+   "lola"
+  ]
+ },
+ "girlfriend": {
+  "spa-andes": [
+   "jerma",
+   "polola"
+  ],
+  "spa-caribbean": [
+   "geba"
+  ],
+  "spa-centralamerica": [
+   "pai"
+  ],
+  "spa-chile": [
+   "polola"
+  ]
+ },
+ "glass": {
+  "spa-spain": [
+   "cristal"
+  ]
+ },
+ "glue": {
+  "spa-colombia": [
+   "pegante"
+  ],
+  "spa-rioplatense": [
+   "cascola"
+  ]
+ },
+ "goalkeeper": {
+  "spa-rioplatense": [
+   "golero"
+  ],
+  "spa-spain": [
+   "portero"
+  ]
+ },
+ "goat": {
+  "spa-andes": [
+   "chiva"
+  ],
+  "spa-caribbean": [
+   "chiva"
+  ],
+  "spa-colombia": [
+   "chiva"
+  ],
+  "spa-rioplatense": [
+   "chiva"
+  ],
+  "spa-venezuela": [
+   "chiva"
+  ]
+ },
+ "goddamn": {
+  "spa-spain": [
+   "joroba",
+   "jolín"
+  ]
+ },
+ "goodbye": {
+  "spa-centralamerica": [
+   "gudbay"
+  ],
+  "spa-spain": [
+   "agur"
+  ]
+ },
+ "gossip": {
+  "spa-caribbean": [
+   "bochinche",
+   "brete"
+  ],
+  "spa-centralamerica": [
+   "bochinche",
+   "chambre",
+   "chirmol",
+   "cocoa",
+   "cuecho",
+   "vinazo"
+  ],
+  "spa-chile": [
+   "cahuín",
+   "copucha"
+  ],
+  "spa-mexico": [
+   "argüende"
+  ],
+  "spa-rioplatense": [
+   "chimento"
+  ],
+  "spa-spain": [
+   "cotilleo",
+   "marujeo",
+   "salseo",
+   "chismorreo"
+  ]
+ },
+ "gradually": {
+  "spa-chile": [
+   "de a poco"
+  ],
+  "spa-rioplatense": [
+   "de a poco"
+  ]
+ },
+ "grain": {
+  "spa-centralamerica": [
+   "yule"
+  ]
+ },
+ "gravel": {
+  "spa-andes": [
+   "ripio"
+  ],
+  "spa-chile": [
+   "ripio"
+  ],
+  "spa-rioplatense": [
+   "ripio"
+  ]
+ },
+ "greedy": {
+  "spa-venezuela": [
+   "chingo"
+  ]
+ },
+ "green": {
+  "spa-andes": [
+   "verdolaga"
+  ],
+  "spa-rioplatense": [
+   "verdolaga"
+  ]
+ },
+ "guardian": {
+  "spa-centralamerica": [
+   "calpián"
+  ]
+ },
+ "guitar": {
+  "spa-rioplatense": [
+   "viola"
+  ]
+ },
+ "hall": {
+  "spa-spain": [
+   "jol"
+  ]
+ },
+ "handsome": {
+  "spa-chile": [
+   "encachado"
+  ],
+  "spa-rioplatense": [
+   "buenmozo"
+  ]
+ },
+ "hang": {
+  "spa-rioplatense": [
+   "tildarse"
+  ]
+ },
+ "hangover": {
+  "spa-andes": [
+   "chaqui",
+   "chuchaqui",
+   "perseguidora",
+   "tistapi"
+  ],
+  "spa-caribbean": [
+   "hangover"
+  ],
+  "spa-centralamerica": [
+   "goma",
+   "goya"
+  ],
+  "spa-chile": [
+   "caña",
+   "hachazo"
+  ],
+  "spa-colombia": [
+   "guayabo"
+  ],
+  "spa-mexico": [
+   "cruda"
+  ],
+  "spa-venezuela": [
+   "ratón"
+  ]
+ },
+ "head": {
+  "spa-andes": [
+   "mitra",
+   "zabeca"
+  ],
+  "spa-caribbean": [
+   "chirimoya"
+  ],
+  "spa-centralamerica": [
+   "shola"
+  ],
+  "spa-chile": [
+   "zabiola",
+   "zabeca"
+  ],
+  "spa-rioplatense": [
+   "capocha",
+   "capocheta",
+   "melón",
+   "bocho",
+   "zabiola",
+   "balero",
+   "zabeca",
+   "sabiola"
+  ],
+  "spa-spain": [
+   "chorla"
+  ]
+ },
+ "heat": {
+  "spa-rioplatense": [
+   "lorca"
+  ],
+  "spa-spain": [
+   "calina"
+  ]
+ },
+ "herring": {
+  "spa-spain": [
+   "carabinero"
+  ]
+ },
+ "hey": {
+  "spa-colombia": [
+   "hopa"
+  ]
+ },
+ "highway": {
+  "spa-rioplatense": [
+   "multitrocha"
+  ]
+ },
+ "hit": {
+  "spa-caribbean": [
+   "jitear"
+  ],
+  "spa-centralamerica": [
+   "cinchonear"
+  ],
+  "spa-rioplatense": [
+   "ñacar"
+  ]
+ },
+ "holiday": {
+  "spa-andes": [
+   "feriado",
+   "día feriado"
+  ],
+  "spa-caribbean": [
+   "día feriado",
+   "día de fiesta"
+  ],
+  "spa-centralamerica": [
+   "día festivo",
+   "feriado",
+   "día feriado"
+  ],
+  "spa-chile": [
+   "día feriado"
+  ],
+  "spa-colombia": [
+   "día festivo"
+  ],
+  "spa-mexico": [
+   "día festivo"
+  ],
+  "spa-rioplatense": [
+   "feriado"
+  ],
+  "spa-spain": [
+   "día festivo"
+  ],
+  "spa-venezuela": [
+   "día feriado"
+  ]
+ },
+ "homework": {
+  "spa-rioplatense": [
+   "deberes"
+  ],
+  "spa-spain": [
+   "deberes"
+  ]
+ },
+ "homosexual": {
+  "spa-andes": [
+   "chimbombo",
+   "del otro lado"
+  ],
+  "spa-caribbean": [
+   "patuleco",
+   "del otro lado"
+  ],
+  "spa-centralamerica": [
+   "patuleco",
+   "tapón",
+   "del otro lado"
+  ],
+  "spa-chile": [
+   "colisa",
+   "huequito"
+  ],
+  "spa-colombia": [
+   "del otro lado"
+  ],
+  "spa-mexico": [
+   "del otro lado"
+  ],
+  "spa-rioplatense": [
+   "brisco",
+   "trolo"
+  ],
+  "spa-venezuela": [
+   "del otro lado"
+  ]
+ },
+ "honestly": {
+  "spa-mexico": [
+   "al chile",
+   "la neta"
+  ]
+ },
+ "horn": {
+  "spa-andes": [
+   "cacho"
+  ],
+  "spa-centralamerica": [
+   "cacho"
+  ],
+  "spa-chile": [
+   "cacho"
+  ],
+  "spa-colombia": [
+   "cacho"
+  ]
+ },
+ "horse": {
+  "spa-rioplatense": [
+   "tungo"
+  ]
+ },
+ "hot": {
+  "spa-spain": [
+   "albando"
+  ]
+ },
+ "house": {
+  "spa-spain": [
+   "keli"
+  ]
+ },
+ "hunger": {
+  "spa-andes": [
+   "hambrosio"
+  ],
+  "spa-rioplatense": [
+   "fiaca",
+   "ragú"
+  ],
+  "spa-spain": [
+   "gusa"
+  ]
+ },
+ "hungry": {
+  "spa-andes": [
+   "lambuso"
+  ],
+  "spa-rioplatense": [
+   "picar el bagre"
+  ],
+  "spa-venezuela": [
+   "hambroso"
+  ]
+ },
+ "hurry": {
+  "spa-centralamerica": [
+   "carrerear"
+  ],
+  "spa-venezuela": [
+   "ponerse los patines"
+  ]
+ },
+ "identify": {
+  "spa-chile": [
+   "funar"
+  ]
+ },
+ "ignorant": {
+  "spa-rioplatense": [
+   "negado"
+  ]
+ },
+ "ignore": {
+  "spa-centralamerica": [
+   "pichear"
+  ]
+ },
+ "imagine": {
+  "spa-rioplatense": [
+   "flashear"
+  ]
+ },
+ "immediately": {
+  "spa-centralamerica": [
+   "dealtiro"
+  ],
+  "spa-mexico": [
+   "ahoritita"
+  ]
+ },
+ "impulse": {
+  "spa-centralamerica": [
+   "cimbrón"
+  ]
+ },
+ "indicator": {
+  "spa-andes": [
+   "guiñador"
+  ],
+  "spa-colombia": [
+   "luz direccional"
+  ],
+  "spa-rioplatense": [
+   "luz de giro",
+   "guiño",
+   "guiñe"
+  ],
+  "spa-spain": [
+   "intermitente",
+   "luz intermitente"
+  ]
+ },
+ "indifferent": {
+  "spa-centralamerica": [
+   "tiriciento"
+  ],
+  "spa-rioplatense": [
+   "kaigüé"
+  ]
+ },
+ "infant": {
+  "spa-andes": [
+   "guagua"
+  ],
+  "spa-chile": [
+   "guagua"
+  ]
+ },
+ "intelligence": {
+  "spa-centralamerica": [
+   "coca"
+  ],
+  "spa-chile": [
+   "zabiola",
+   "zabeca"
+  ],
+  "spa-rioplatense": [
+   "bocho",
+   "balero",
+   "zabeca"
+  ]
+ },
+ "investigate": {
+  "spa-chile": [
+   "ratonear"
+  ]
+ },
+ "investor": {
+  "spa-rioplatense": [
+   "inversor"
+  ],
+  "spa-spain": [
+   "inversor"
+  ]
+ },
+ "jack": {
+  "spa-rioplatense": [
+   "crique"
+  ]
+ },
+ "jacket": {
+  "spa-andes": [
+   "casaca",
+   "chamarra",
+   "chompa"
+  ],
+  "spa-caribbean": [
+   "jacket",
+   "gabán"
+  ],
+  "spa-centralamerica": [
+   "chumpa"
+  ],
+  "spa-chile": [
+   "casaca"
+  ],
+  "spa-mexico": [
+   "chamarra"
+  ],
+  "spa-rioplatense": [
+   "campera"
+  ],
+  "spa-spain": [
+   "cazadora",
+   "americana"
+  ],
+  "spa-venezuela": [
+   "paltó"
+  ]
+ },
+ "jealousy": {
+  "spa-spain": [
+   "achares"
+  ]
+ },
+ "jeans": {
+  "spa-caribbean": [
+   "mahones",
+   "pitusa"
+  ],
+  "spa-mexico": [
+   "pantalones de mezclilla"
+  ],
+  "spa-spain": [
+   "tejanos"
+  ]
+ },
+ "jellyfish": {
+  "spa-andes": [
+   "aguamala",
+   "malagua"
+  ],
+  "spa-caribbean": [
+   "aguamala"
+  ],
+  "spa-centralamerica": [
+   "aguamala"
+  ],
+  "spa-colombia": [
+   "aguamala"
+  ],
+  "spa-mexico": [
+   "aguamala"
+  ],
+  "spa-rioplatense": [
+   "aguaviva"
+  ],
+  "spa-venezuela": [
+   "aguamala"
+  ]
+ },
+ "job": {
+  "spa-andes": [
+   "camello",
+   "chamba"
+  ],
+  "spa-centralamerica": [
+   "brete",
+   "cheje"
+  ],
+  "spa-chile": [
+   "laburo",
+   "pega"
+  ],
+  "spa-colombia": [
+   "camello"
+  ],
+  "spa-mexico": [
+   "chamba",
+   "talacha",
+   "jale"
+  ],
+  "spa-rioplatense": [
+   "laburo"
+  ],
+  "spa-spain": [
+   "curro"
+  ]
+ },
+ "juice": {
+  "spa-spain": [
+   "zumo"
+  ]
+ },
+ "kill": {
+  "spa-centralamerica": [
+   "piliar",
+   "apear",
+   "alivianar",
+   "palmar"
+  ],
+  "spa-rioplatense": [
+   "hacer boleta"
+  ]
+ },
+ "kind": {
+  "spa-colombia": [
+   "querido"
+  ]
+ },
+ "kindergarten": {
+  "spa-andes": [
+   "kínder"
+  ],
+  "spa-centralamerica": [
+   "kínder"
+  ],
+  "spa-colombia": [
+   "kínder"
+  ],
+  "spa-venezuela": [
+   "kínder"
+  ]
+ },
+ "knife": {
+  "spa-rioplatense": [
+   "naife"
+  ]
+ },
+ "lame": {
+  "spa-centralamerica": [
+   "zanco"
+  ]
+ },
+ "laptop": {
+  "spa-chile": [
+   "notebook"
+  ],
+  "spa-mexico": [
+   "lap"
+  ],
+  "spa-rioplatense": [
+   "notebook"
+  ]
+ },
+ "lawn": {
+  "spa-andes": [
+   "gramilla"
+  ],
+  "spa-caribbean": [
+   "grama"
+  ],
+  "spa-centralamerica": [
+   "grama",
+   "zacate",
+   "gramilla"
+  ],
+  "spa-chile": [
+   "pasto"
+  ],
+  "spa-colombia": [
+   "pasto"
+  ],
+  "spa-mexico": [
+   "pasto",
+   "zacate"
+  ],
+  "spa-rioplatense": [
+   "pasto",
+   "gramilla"
+  ],
+  "spa-venezuela": [
+   "grama"
+  ]
+ },
+ "lawsuit": {
+  "spa-caribbean": [
+   "julepe"
+  ]
+ },
+ "lazy": {
+  "spa-caribbean": [
+   "mangazón"
+  ],
+  "spa-rioplatense": [
+   "fiacún",
+   "pajoso",
+   "kaigüé"
+  ],
+  "spa-venezuela": [
+   "manganzón"
+  ]
+ },
+ "leg": {
+  "spa-spain": [
+   "cacha"
+  ]
+ },
+ "lesbian": {
+  "spa-andes": [
+   "arepera"
+  ],
+  "spa-colombia": [
+   "arepera"
+  ]
+ },
+ "liar": {
+  "spa-spain": [
+   "sacamuelas"
+  ]
+ },
+ "lie": {
+  "spa-andes": [
+   "ñanga",
+   "copucha"
+  ],
+  "spa-centralamerica": [
+   "cáshpira",
+   "chaira",
+   "guashca",
+   "guáshpira",
+   "chana"
+  ],
+  "spa-chile": [
+   "copucha"
+  ]
+ },
+ "lift": {
+  "spa-caribbean": [
+   "elevador"
+  ],
+  "spa-mexico": [
+   "elevador"
+  ]
+ },
+ "lighter": {
+  "spa-caribbean": [
+   "fosforera",
+   "lighter"
+  ],
+  "spa-centralamerica": [
+   "lighter"
+  ],
+  "spa-colombia": [
+   "briquet"
+  ],
+  "spa-spain": [
+   "mechero"
+  ],
+  "spa-venezuela": [
+   "yesquero"
+  ]
+ },
+ "likewise": {
+  "spa-andes": [
+   "con las mismas"
+  ]
+ },
+ "lime": {
+  "spa-mexico": [
+   "limón"
+  ]
+ },
+ "lipstick": {
+  "spa-mexico": [
+   "bilé",
+   "bilet"
+  ]
+ },
+ "lobster": {
+  "spa-mexico": [
+   "pigua"
+  ],
+  "spa-spain": [
+   "llocántaro"
+  ]
+ },
+ "lock": {
+  "spa-caribbean": [
+   "llavín"
+  ]
+ },
+ "loft": {
+  "spa-mexico": [
+   "tapanco"
+  ]
+ },
+ "lose": {
+  "spa-spain": [
+   "palmar"
+  ]
+ },
+ "loud": {
+  "spa-colombia": [
+   "duro"
+  ]
+ },
+ "lover": {
+  "spa-colombia": [
+   "tinieblo"
+  ]
+ },
+ "lunch": {
+  "spa-spain": [
+   "comida"
+  ]
+ },
+ "maid": {
+  "spa-caribbean": [
+   "chopa"
+  ],
+  "spa-centralamerica": [
+   "cholera",
+   "muca",
+   "nacha"
+  ],
+  "spa-chile": [
+   "asesora del hogar",
+   "nana"
+  ],
+  "spa-mexico": [
+   "chacha",
+   "gata"
+  ],
+  "spa-rioplatense": [
+   "mucama"
+  ],
+  "spa-spain": [
+   "asistenta",
+   "chacha",
+   "fregona"
+  ],
+  "spa-venezuela": [
+   "señora de servicio",
+   "cachifa"
+  ]
+ },
+ "maize": {
+  "spa-andes": [
+   "gransa"
+  ],
+  "spa-centralamerica": [
+   "elote",
+   "choclo"
+  ],
+  "spa-colombia": [
+   "jojoto"
+  ],
+  "spa-mexico": [
+   "elote"
+  ],
+  "spa-rioplatense": [
+   "pishinga"
+  ],
+  "spa-venezuela": [
+   "jojoto"
+  ]
+ },
+ "mall": {
+  "spa-rioplatense": [
+   "shopping"
+  ]
+ },
+ "manage": {
+  "spa-chile": [
+   "gerentear"
+  ]
+ },
+ "management": {
+  "spa-chile": [
+   "gerenteo"
+  ]
+ },
+ "maple": {
+  "spa-mexico": [
+   "maple"
+  ]
+ },
+ "marijuana": {
+  "spa-andes": [
+   "bayer"
+  ],
+  "spa-centralamerica": [
+   "monte",
+   "mota",
+   "moña"
+  ],
+  "spa-mexico": [
+   "mota"
+  ],
+  "spa-venezuela": [
+   "monte"
+  ]
+ },
+ "marketing": {
+  "spa-andes": [
+   "marketineo"
+  ]
+ },
+ "marry": {
+  "spa-centralamerica": [
+   "desbarrancarse"
+  ]
+ },
+ "mask": {
+  "spa-andes": [
+   "barbijo",
+   "tapaboca"
+  ],
+  "spa-caribbean": [
+   "tapaboca"
+  ],
+  "spa-rioplatense": [
+   "barbijo",
+   "tapaboca"
+  ]
+ },
+ "mason": {
+  "spa-andes": [
+   "albañel"
+  ]
+ },
+ "master": {
+  "spa-centralamerica": [
+   "magíster"
+  ],
+  "spa-colombia": [
+   "magíster"
+  ],
+  "spa-venezuela": [
+   "magíster"
+  ]
+ },
+ "masturbate": {
+  "spa-centralamerica": [
+   "chaquetearse"
+  ],
+  "spa-mexico": [
+   "chaquetearse"
+  ]
+ },
+ "masturbation": {
+  "spa-venezuela": [
+   "pajazo"
+  ]
+ },
+ "match": {
+  "spa-spain": [
+   "velilla"
+  ]
+ },
+ "mayor": {
+  "spa-caribbean": [
+   "síndico",
+   "síndica"
+  ],
+  "spa-mexico": [
+   "presidente municipal"
+  ],
+  "spa-rioplatense": [
+   "intendente"
+  ]
+ },
+ "mess": {
+  "spa-venezuela": [
+   "samplegorio"
+  ]
+ },
+ "milestone": {
+  "spa-rioplatense": [
+   "pirca"
+  ]
+ },
+ "milk": {
+  "spa-spain": [
+   "milk"
+  ]
+ },
+ "misery": {
+  "spa-rioplatense": [
+   "chiquitaje"
+  ]
+ },
+ "mix": {
+  "spa-caribbean": [
+   "mesturar"
+  ]
+ },
+ "mobile-phone": {
+  "spa-spain": [
+   "móvil"
+  ]
+ },
+ "money": {
+  "spa-andes": [
+   "lana"
+  ],
+  "spa-centralamerica": [
+   "pisto",
+   "feria",
+   "lana",
+   "rolas",
+   "tuco",
+   "maracandacas"
+  ],
+  "spa-chile": [
+   "lana"
+  ],
+  "spa-mexico": [
+   "lana",
+   "feria",
+   "marmaja"
+  ],
+  "spa-rioplatense": [
+   "menega",
+   "tarasca",
+   "teca"
+  ],
+  "spa-spain": [
+   "pasta",
+   "chapa",
+   "pela"
+  ],
+  "spa-venezuela": [
+   "cobres",
+   "real"
+  ]
+ },
+ "monkey": {
+  "spa-andes": [
+   "mico"
+  ],
+  "spa-centralamerica": [
+   "mico"
+  ],
+  "spa-colombia": [
+   "mico"
+  ],
+  "spa-mexico": [
+   "chango"
+  ]
+ },
+ "mop": {
+  "spa-andes": [
+   "trapeador"
+  ],
+  "spa-caribbean": [
+   "mapo",
+   "palo de trapear",
+   "suape",
+   "trapeador"
+  ],
+  "spa-centralamerica": [
+   "lampazo",
+   "trapeador",
+   "palopiso"
+  ],
+  "spa-colombia": [
+   "trapero"
+  ],
+  "spa-mexico": [
+   "mechudo",
+   "trapeador"
+  ],
+  "spa-rioplatense": [
+   "lampazo",
+   "bruja"
+  ],
+  "spa-spain": [
+   "fregona",
+   "mocho"
+  ],
+  "spa-venezuela": [
+   "coleto",
+   "lampazo",
+   "mopa"
+  ]
+ },
+ "motherfucker": {
+  "spa-centralamerica": [
+   "cerdo"
+  ],
+  "spa-spain": [
+   "cabronazo"
+  ]
+ },
+ "motorcycle": {
+  "spa-caribbean": [
+   "motor",
+   "motora"
+  ]
+ },
+ "mouth": {
+  "spa-centralamerica": [
+   "buchaca"
+  ],
+  "spa-mexico": [
+   "buchaca"
+  ],
+  "spa-rioplatense": [
+   "busa"
+  ]
+ },
+ "mud": {
+  "spa-venezuela": [
+   "charco"
+  ]
+ },
+ "mustard": {
+  "spa-rioplatense": [
+   "savora"
+  ]
+ },
+ "naked": {
+  "spa-andes": [
+   "llucho"
+  ]
+ },
+ "nap": {
+  "spa-rioplatense": [
+   "siestación"
+  ],
+  "spa-spain": [
+   "sogato"
+  ]
+ },
+ "naughty": {
+  "spa-caribbean": [
+   "malevo"
+  ]
+ },
+ "neighborhood": {
+  "spa-andes": [
+   "barrunto",
+   "rioba"
+  ]
+ },
+ "nervous": {
+  "spa-andes": [
+   "fosforito"
+  ]
+ },
+ "nice": {
+  "spa-andes": [
+   "paja"
+  ],
+  "spa-caribbean": [
+   "chulisnais"
+  ]
+ },
+ "nickname": {
+  "spa-andes": [
+   "chapa"
+  ]
+ },
+ "night": {
+  "spa-rioplatense": [
+   "cheno"
+  ]
+ },
+ "nude": {
+  "spa-chile": [
+   "pelado"
+  ]
+ },
+ "objection": {
+  "spa-spain": [
+   "protesto"
+  ]
+ },
+ "observe": {
+  "spa-rioplatense": [
+   "najusar"
+  ]
+ },
+ "orange-q13191": {
+  "spa-caribbean": [
+   "china"
+  ]
+ },
+ "orange-q39338": {
+  "spa-spain": [
+   "naranjado"
+  ]
+ },
+ "orphan": {
+  "spa-andes": [
+   "huaccho"
+  ],
+  "spa-centralamerica": [
+   "moto"
+  ]
+ },
+ "outside": {
+  "spa-rioplatense": [
+   "arafue"
+  ]
+ },
+ "owl": {
+  "spa-andes": [
+   "anteojo",
+   "tucúquere"
+  ],
+  "spa-caribbean": [
+   "cuco",
+   "sijú cotunto"
+  ],
+  "spa-centralamerica": [
+   "tecolote"
+  ],
+  "spa-chile": [
+   "chuncho",
+   "tucúquere"
+  ],
+  "spa-mexico": [
+   "tecolote"
+  ],
+  "spa-rioplatense": [
+   "caburé",
+   "chuncho",
+   "tucúquere"
+  ],
+  "spa-spain": [
+   "mochuelo",
+   "autillo",
+   "cárabo"
+  ]
+ },
+ "package": {
+  "spa-andes": [
+   "kete"
+  ]
+ },
+ "pale": {
+  "spa-centralamerica": [
+   "descuajilotado"
+  ]
+ },
+ "palm": {
+  "spa-chile": [
+   "palmera"
+  ],
+  "spa-rioplatense": [
+   "palmera"
+  ],
+  "spa-spain": [
+   "palmera"
+  ]
+ },
+ "pancake": {
+  "spa-andes": [
+   "panqueque"
+  ],
+  "spa-caribbean": [
+   "pancake"
+  ],
+  "spa-centralamerica": [
+   "pancake"
+  ],
+  "spa-chile": [
+   "panqueque"
+  ],
+  "spa-mexico": [
+   "hot cake",
+   "pancake"
+  ],
+  "spa-rioplatense": [
+   "panqueque"
+  ],
+  "spa-spain": [
+   "tortita"
+  ],
+  "spa-venezuela": [
+   "panqueca"
+  ]
+ },
+ "partner": {
+  "spa-spain": [
+   "partner"
+  ]
+ },
+ "party": {
+  "spa-chile": [
+   "carrete"
+  ]
+ },
+ "path": {
+  "spa-andes": [
+   "pica"
+  ],
+  "spa-venezuela": [
+   "pica"
+  ]
+ },
+ "pay": {
+  "spa-centralamerica": [
+   "cashquear"
+  ],
+  "spa-rioplatense": [
+   "garpar"
+  ]
+ },
+ "pea": {
+  "spa-andes": [
+   "alverja"
+  ],
+  "spa-caribbean": [
+   "chícharo"
+  ],
+  "spa-centralamerica": [
+   "petit pois"
+  ],
+  "spa-colombia": [
+   "alverja"
+  ],
+  "spa-mexico": [
+   "chícharo"
+  ],
+  "spa-spain": [
+   "pésol",
+   "chícharo"
+  ],
+  "spa-venezuela": [
+   "petit pois"
+  ]
+ },
+ "peach": {
+  "spa-andes": [
+   "melocotón"
+  ],
+  "spa-caribbean": [
+   "melocotón"
+  ],
+  "spa-centralamerica": [
+   "melocotón"
+  ],
+  "spa-colombia": [
+   "melocotón"
+  ],
+  "spa-spain": [
+   "melocotón"
+  ],
+  "spa-venezuela": [
+   "melocotón"
+  ]
+ },
+ "peanut": {
+  "spa-centralamerica": [
+   "cacahuate"
+  ],
+  "spa-mexico": [
+   "cacahuate"
+  ],
+  "spa-spain": [
+   "cacahuete"
+  ]
+ },
+ "pee": {
+  "spa-mexico": [
+   "uixar"
+  ],
+  "spa-rioplatense": [
+   "pishar"
+  ]
+ },
+ "pen": {
+  "spa-colombia": [
+   "esfero"
+  ]
+ },
+ "penis": {
+  "spa-andes": [
+   "tranca",
+   "poronga"
+  ],
+  "spa-centralamerica": [
+   "poronga"
+  ],
+  "spa-chile": [
+   "pelado",
+   "guarisnaque",
+   "nepe",
+   "chino tuerto"
+  ],
+  "spa-colombia": [
+   "pija",
+   "poronga"
+  ],
+  "spa-mexico": [
+   "poronga"
+  ],
+  "spa-rioplatense": [
+   "pija",
+   "verga",
+   "garcha",
+   "pindonga",
+   "pinchila",
+   "pitulín",
+   "pishilín",
+   "choclo",
+   "fideo",
+   "matraca",
+   "pelado",
+   "sogán",
+   "poronga",
+   "chunche"
+  ],
+  "spa-spain": [
+   "polla",
+   "cola"
+  ]
+ },
+ "petty": {
+  "spa-centralamerica": [
+   "lépero"
+  ],
+  "spa-chile": [
+   "cagón"
+  ],
+  "spa-colombia": [
+   "chichipato"
+  ]
+ },
+ "pig": {
+  "spa-andes": [
+   "chancho",
+   "cuchi"
+  ],
+  "spa-centralamerica": [
+   "chancho",
+   "coche",
+   "puerco",
+   "tunco"
+  ],
+  "spa-chile": [
+   "chancho"
+  ],
+  "spa-colombia": [
+   "marrano"
+  ],
+  "spa-mexico": [
+   "cochi",
+   "cochino",
+   "puerco",
+   "sancho"
+  ],
+  "spa-rioplatense": [
+   "chancho"
+  ],
+  "spa-spain": [
+   "chon",
+   "cochín",
+   "cochino",
+   "cocho",
+   "gocho",
+   "gorrino",
+   "guarro",
+   "tocino"
+  ],
+  "spa-venezuela": [
+   "marrano"
+  ]
+ },
+ "pinch": {
+  "spa-andes": [
+   "peñiscar",
+   "peñizcar"
+  ],
+  "spa-chile": [
+   "peñizcar"
+  ]
+ },
+ "pink": {
+  "spa-caribbean": [
+   "cariaco"
+  ]
+ },
+ "pipe": {
+  "spa-rioplatense": [
+   "ñoca"
+  ]
+ },
+ "pitchfork": {
+  "spa-chile": [
+   "horqueta"
+  ]
+ },
+ "pizza": {
+  "spa-rioplatense": [
+   "zapi"
+  ]
+ },
+ "please": {
+  "spa-spain": [
+   "porfi"
+  ]
+ },
+ "plug": {
+  "spa-caribbean": [
+   "plug"
+  ]
+ },
+ "plum": {
+  "spa-andes": [
+   "guindón"
+  ]
+ },
+ "pocket": {
+  "spa-centralamerica": [
+   "bolsa"
+  ],
+  "spa-mexico": [
+   "bolsa"
+  ]
+ },
+ "points": {
+  "spa-centralamerica": [
+   "suiche"
+  ]
+ },
+ "police": {
+  "spa-andes": [
+   "tombería"
+  ]
+ },
+ "police-officer": {
+  "spa-rioplatense": [
+   "shafo"
+  ],
+  "spa-spain": [
+   "pitufo",
+   "pitufa",
+   "picoleto"
+  ]
+ },
+ "pond": {
+  "spa-andes": [
+   "cocha"
+  ]
+ },
+ "poor": {
+  "spa-rioplatense": [
+   "mishio"
+  ]
+ },
+ "popcorn": {
+  "spa-andes": [
+   "cancha",
+   "canchita",
+   "canguil",
+   "pipocas",
+   "pororó"
+  ],
+  "spa-caribbean": [
+   "palomitas de maíz",
+   "popcorn",
+   "rosetas maiceras",
+   "rositas de maíz"
+  ],
+  "spa-centralamerica": [
+   "palomitas de maíz",
+   "millos",
+   "popcorn",
+   "poporopos"
+  ],
+  "spa-chile": [
+   "cabritas"
+  ],
+  "spa-colombia": [
+   "crispetas",
+   "maíz pira"
+  ],
+  "spa-mexico": [
+   "palomitas de maíz",
+   "esquites"
+  ],
+  "spa-rioplatense": [
+   "pochoclos",
+   "pop",
+   "pororó",
+   "pururú",
+   "pochocho"
+  ],
+  "spa-spain": [
+   "palomitas de maíz",
+   "rosetas maiceras",
+   "tostón"
+  ],
+  "spa-venezuela": [
+   "cotufas",
+   "gallitos"
+  ]
+ },
+ "pork": {
+  "spa-centralamerica": [
+   "matagón"
+  ]
+ },
+ "potato": {
+  "spa-spain": [
+   "patata"
+  ]
+ },
+ "pound": {
+  "spa-spain": [
+   "almohadilla"
+  ]
+ },
+ "poverty": {
+  "spa-rioplatense": [
+   "mishiadura"
+  ]
+ },
+ "prank": {
+  "spa-mexico": [
+   "cabuleo"
+  ]
+ },
+ "precious": {
+  "spa-caribbean": [
+   "pechocho"
+  ],
+  "spa-centralamerica": [
+   "pechocho"
+  ],
+  "spa-chile": [
+   "pechocho"
+  ],
+  "spa-colombia": [
+   "pechocho"
+  ]
+ },
+ "prepare": {
+  "spa-venezuela": [
+   "acondicionar"
+  ]
+ },
+ "priest": {
+  "spa-rioplatense": [
+   "abad"
+  ]
+ },
+ "prison": {
+  "spa-spain": [
+   "talego"
+  ]
+ },
+ "prisoner": {
+  "spa-rioplatense": [
+   "sopre"
+  ]
+ },
+ "problem": {
+  "spa-mexico": [
+   "bronca"
+  ]
+ },
+ "professional": {
+  "spa-mexico": [
+   "profesionista"
+  ]
+ },
+ "program": {
+  "spa-andes": [
+   "balotario"
+  ]
+ },
+ "protest": {
+  "spa-centralamerica": [
+   "protestadera"
+  ]
+ },
+ "pull": {
+  "spa-centralamerica": [
+   "chejear"
+  ],
+  "spa-chile": [
+   "tractar"
+  ]
+ },
+ "pumpkin": {
+  "spa-centralamerica": [
+   "zapallo"
+  ]
+ },
+ "punch": {
+  "spa-andes": [
+   "cuete"
+  ],
+  "spa-centralamerica": [
+   "cato",
+   "meco"
+  ],
+  "spa-chile": [
+   "mangazo"
+  ],
+  "spa-colombia": [
+   "mangazo"
+  ],
+  "spa-mexico": [
+   "trompada"
+  ],
+  "spa-venezuela": [
+   "trompada"
+  ]
+ },
+ "punishment": {
+  "spa-spain": [
+   "julepe"
+  ]
+ },
+ "puppet": {
+  "spa-centralamerica": [
+   "carpero"
+  ]
+ },
+ "push": {
+  "spa-spain": [
+   "embutiar"
+  ]
+ },
+ "quantum": {
+  "spa-spain": [
+   "quantum",
+   "quántum"
+  ]
+ },
+ "razor": {
+  "spa-caribbean": [
+   "yen"
+  ]
+ },
+ "referee": {
+  "spa-rioplatense": [
+   "réferi"
+  ]
+ },
+ "refrigerator": {
+  "spa-andes": [
+   "refrigeradora"
+  ],
+  "spa-caribbean": [
+   "nevera",
+   "frío"
+  ],
+  "spa-centralamerica": [
+   "refrigeradora"
+  ],
+  "spa-colombia": [
+   "nevera"
+  ],
+  "spa-rioplatense": [
+   "heladera"
+  ],
+  "spa-spain": [
+   "frigorífico"
+  ],
+  "spa-venezuela": [
+   "nevera"
+  ]
+ },
+ "report": {
+  "spa-mexico": [
+   "reportazgo"
+  ]
+ },
+ "research": {
+  "spa-spain": [
+   "enquisa"
+  ]
+ },
+ "reservoir": {
+  "spa-spain": [
+   "pantano"
+  ]
+ },
+ "resist": {
+  "spa-colombia": [
+   "trancar"
+  ]
+ },
+ "ride": {
+  "spa-centralamerica": [
+   "raitear"
+  ]
+ },
+ "rifle": {
+  "spa-centralamerica": [
+   "calibre"
+  ]
+ },
+ "ring": {
+  "spa-venezuela": [
+   "aro"
+  ]
+ },
+ "riot": {
+  "spa-rioplatense": [
+   "canyengue"
+  ]
+ },
+ "robber": {
+  "spa-rioplatense": [
+   "shacador"
+  ]
+ },
+ "robbery": {
+  "spa-rioplatense": [
+   "shacamento"
+  ]
+ },
+ "rod": {
+  "spa-caribbean": [
+   "rolo"
+  ],
+  "spa-colombia": [
+   "rolo"
+  ],
+  "spa-venezuela": [
+   "rolo"
+  ]
+ },
+ "roll": {
+  "spa-centralamerica": [
+   "rolear"
+  ]
+ },
+ "room": {
+  "spa-chile": [
+   "pieza"
+  ],
+  "spa-colombia": [
+   "pieza"
+  ],
+  "spa-rioplatense": [
+   "pieza"
+  ],
+  "spa-venezuela": [
+   "paraqué"
+  ]
+ },
+ "sack": {
+  "spa-andes": [
+   "shigra"
+  ]
+ },
+ "safety": {
+  "spa-caribbean": [
+   "asegureña"
+  ]
+ },
+ "sailor": {
+  "spa-rioplatense": [
+   "maringote"
+  ]
+ },
+ "sandwich": {
+  "spa-andes": [
+   "sánduche",
+   "sánguche"
+  ],
+  "spa-caribbean": [
+   "sánduche",
+   "friquitaqui"
+  ],
+  "spa-colombia": [
+   "sánduche"
+  ],
+  "spa-mexico": [
+   "torta"
+  ],
+  "spa-rioplatense": [
+   "sánguche"
+  ],
+  "spa-spain": [
+   "bocadillo",
+   "bocata"
+  ],
+  "spa-venezuela": [
+   "sánduche",
+   "sánguche"
+  ]
+ },
+ "sausage": {
+  "spa-andes": [
+   "hot dog"
+  ],
+  "spa-caribbean": [
+   "hot dog"
+  ],
+  "spa-centralamerica": [
+   "hot dog"
+  ]
+ },
+ "scandal": {
+  "spa-andes": [
+   "roche"
+  ],
+  "spa-chile": [
+   "cuática"
+  ]
+ },
+ "scare": {
+  "spa-chile": [
+   "meter cuco"
+  ]
+ },
+ "second-person-plural": {
+  "spa-spain": [
+   "ustedes"
+  ]
+ },
+ "secretly": {
+  "spa-andes": [
+   "caleta"
+  ]
+ },
+ "security": {
+  "spa-caribbean": [
+   "asegureña"
+  ]
+ },
+ "separate": {
+  "spa-andes": [
+   "cisionar"
+  ]
+ },
+ "september": {
+  "spa-andes": [
+   "setiembre"
+  ],
+  "spa-centralamerica": [
+   "setiembre"
+  ],
+  "spa-rioplatense": [
+   "setiembre"
+  ]
+ },
+ "sewing-needle": {
+  "spa-andes": [
+   "yawri"
+  ]
+ },
+ "shave": {
+  "spa-centralamerica": [
+   "resurar",
+   "pelonear"
+  ],
+  "spa-colombia": [
+   "calvear"
+  ]
+ },
+ "sheer": {
+  "spa-andes": [
+   "cuico",
+   "tiriciado"
+  ]
+ },
+ "shirt": {
+  "spa-centralamerica": [
+   "chema"
+  ]
+ },
+ "shit": {
+  "spa-chile": [
+   "miéchica"
+  ]
+ },
+ "shoe": {
+  "spa-andes": [
+   "taba"
+  ],
+  "spa-rioplatense": [
+   "timbo"
+  ]
+ },
+ "shoot": {
+  "spa-centralamerica": [
+   "chejear"
+  ]
+ },
+ "shot": {
+  "spa-centralamerica": [
+   "cariotazo"
+  ]
+ },
+ "shotgun": {
+  "spa-chile": [
+   "trabuco"
+  ]
+ },
+ "shrimp": {
+  "spa-centralamerica": [
+   "chacalín"
+  ],
+  "spa-spain": [
+   "esguila",
+   "gamba"
+  ]
+ },
+ "sidewalk": {
+  "spa-centralamerica": [
+   "banqueta"
+  ],
+  "spa-mexico": [
+   "banqueta"
+  ]
+ },
+ "sir": {
+  "spa-andes": [
+   "ñorse"
+  ],
+  "spa-caribbean": [
+   "ñorse"
+  ],
+  "spa-rioplatense": [
+   "ñorse"
+  ]
+ },
+ "skirt": {
+  "spa-caribbean": [
+   "saya"
+  ],
+  "spa-centralamerica": [
+   "enaguas"
+  ],
+  "spa-chile": [
+   "pollera"
+  ],
+  "spa-rioplatense": [
+   "pollera"
+  ]
+ },
+ "slap": {
+  "spa-spain": [
+   "cachete"
+  ]
+ },
+ "slim": {
+  "spa-centralamerica": [
+   "fosforito"
+  ]
+ },
+ "slip": {
+  "spa-spain": [
+   "escullir"
+  ]
+ },
+ "smoke": {
+  "spa-caribbean": [
+   "jumo"
+  ]
+ },
+ "smoked": {
+  "spa-centralamerica": [
+   "ajumado"
+  ]
+ },
+ "smooth": {
+  "spa-andes": [
+   "glaxo"
+  ]
+ },
+ "snack": {
+  "spa-andes": [
+   "entierro"
+  ],
+  "spa-centralamerica": [
+   "refacción"
+  ],
+  "spa-mexico": [
+   "botana"
+  ],
+  "spa-venezuela": [
+   "bala fría"
+  ]
+ },
+ "snake": {
+  "spa-mexico": [
+   "víbora"
+  ]
+ },
+ "sneaker": {
+  "spa-caribbean": [
+   "popi"
+  ]
+ },
+ "sober": {
+  "spa-caribbean": [
+   "seco"
+  ],
+  "spa-venezuela": [
+   "seco"
+  ]
+ },
+ "soccer": {
+  "spa-mexico": [
+   "pambol"
+  ]
+ },
+ "sock": {
+  "spa-caribbean": [
+   "media"
+  ],
+  "spa-centralamerica": [
+   "media"
+  ]
+ },
+ "soda": {
+  "spa-andes": [
+   "refresco",
+   "soda",
+   "cola"
+  ],
+  "spa-caribbean": [
+   "refresco",
+   "soda"
+  ],
+  "spa-centralamerica": [
+   "refresco",
+   "soda"
+  ],
+  "spa-chile": [
+   "soda"
+  ],
+  "spa-mexico": [
+   "refresco",
+   "soda",
+   "chesco"
+  ],
+  "spa-spain": [
+   "refresco",
+   "casera"
+  ],
+  "spa-venezuela": [
+   "refresco",
+   "fresco"
+  ]
+ },
+ "sofa": {
+  "spa-centralamerica": [
+   "sillón"
+  ]
+ },
+ "speaker": {
+  "spa-centralamerica": [
+   "parlante"
+  ],
+  "spa-chile": [
+   "parlante"
+  ],
+  "spa-colombia": [
+   "parlante"
+  ],
+  "spa-mexico": [
+   "magnavoz"
+  ]
+ },
+ "spell": {
+  "spa-chile": [
+   "gualicho"
+  ],
+  "spa-rioplatense": [
+   "gualicho"
+  ]
+ },
+ "spirit": {
+  "spa-caribbean": [
+   "luá"
+  ]
+ },
+ "spoil": {
+  "spa-rioplatense": [
+   "refundir"
+  ]
+ },
+ "spoke": {
+  "spa-caribbean": [
+   "ray"
+  ]
+ },
+ "squad": {
+  "spa-andes": [
+   "iwia"
+  ]
+ },
+ "square": {
+  "spa-colombia": [
+   "zanahorio"
+  ]
+ },
+ "squirrel": {
+  "spa-centralamerica": [
+   "ardita"
+  ],
+  "spa-colombia": [
+   "ardita"
+  ],
+  "spa-venezuela": [
+   "ardita"
+  ]
+ },
+ "stamp": {
+  "spa-centralamerica": [
+   "timbre"
+  ],
+  "spa-mexico": [
+   "timbre"
+  ]
+ },
+ "steak": {
+  "spa-andes": [
+   "bife"
+  ],
+  "spa-chile": [
+   "bife"
+  ],
+  "spa-rioplatense": [
+   "bife"
+  ]
+ },
+ "steal": {
+  "spa-caribbean": [
+   "fachar"
+  ],
+  "spa-rioplatense": [
+   "shacar"
+  ],
+  "spa-spain": [
+   "chorar",
+   "mangar",
+   "chorizar"
+  ]
+ },
+ "stepmother": {
+  "spa-chile": [
+   "ñeñe"
+  ],
+  "spa-spain": [
+   "tía"
+  ]
+ },
+ "stitch": {
+  "spa-andes": [
+   "cimbrón"
+  ]
+ },
+ "storm": {
+  "spa-centralamerica": [
+   "mangazo"
+  ]
+ },
+ "straw": {
+  "spa-mexico": [
+   "popote"
+  ]
+ },
+ "strawberry": {
+  "spa-andes": [
+   "frutilla"
+  ],
+  "spa-chile": [
+   "frutilla"
+  ],
+  "spa-rioplatense": [
+   "frutilla"
+  ]
+ },
+ "student": {
+  "spa-mexico": [
+   "escuelero"
+  ]
+ },
+ "subway": {
+  "spa-rioplatense": [
+   "subte",
+   "subterráneo"
+  ]
+ },
+ "suffer": {
+  "spa-rioplatense": [
+   "morfarse"
+  ]
+ },
+ "sugar": {
+  "spa-andes": [
+   "mishqui"
+  ]
+ },
+ "supper": {
+  "spa-spain": [
+   "resopón"
+  ]
+ },
+ "swamp": {
+  "spa-mexico": [
+   "popal"
+  ]
+ },
+ "sweat": {
+  "spa-andes": [
+   "jumpi"
+  ]
+ },
+ "sweater": {
+  "spa-andes": [
+   "chompa"
+  ],
+  "spa-centralamerica": [
+   "sueta"
+  ],
+  "spa-chile": [
+   "chaleco",
+   "chomba"
+  ],
+  "spa-colombia": [
+   "buzo"
+  ],
+  "spa-rioplatense": [
+   "pulóver"
+  ]
+ },
+ "sweet": {
+  "spa-centralamerica": [
+   "confite"
+  ]
+ },
+ "swimsuit": {
+  "spa-andes": [
+   "ropa de baño"
+  ],
+  "spa-centralamerica": [
+   "calzoneta",
+   "vestido de baño"
+  ],
+  "spa-colombia": [
+   "vestido de baño"
+  ],
+  "spa-mexico": [
+   "calzón de baño"
+  ],
+  "spa-rioplatense": [
+   "malla"
+  ]
+ },
+ "swing": {
+  "spa-caribbean": [
+   "fuin fuan"
+  ],
+  "spa-rioplatense": [
+   "hamaca"
+  ]
+ },
+ "switch": {
+  "spa-caribbean": [
+   "chucho"
+  ]
+ },
+ "t-shirt": {
+  "spa-andes": [
+   "polo",
+   "polera"
+  ],
+  "spa-caribbean": [
+   "franela",
+   "pulóver",
+   "T-shirt"
+  ],
+  "spa-centralamerica": [
+   "chema",
+   "playera",
+   "suéter"
+  ],
+  "spa-chile": [
+   "polera"
+  ],
+  "spa-colombia": [
+   "franela"
+  ],
+  "spa-mexico": [
+   "playera"
+  ],
+  "spa-rioplatense": [
+   "remera"
+  ],
+  "spa-venezuela": [
+   "franela"
+  ]
+ },
+ "table-salt": {
+  "spa-spain": [
+   "salecita"
+  ]
+ },
+ "tank": {
+  "spa-centralamerica": [
+   "yogo"
+  ]
+ },
+ "taxi": {
+  "spa-rioplatense": [
+   "taxímetro"
+  ],
+  "spa-venezuela": [
+   "libre"
+  ]
+ },
+ "teenager": {
+  "spa-mexico": [
+   "puberto"
+  ]
+ },
+ "telescope": {
+  "spa-rioplatense": [
+   "largavista",
+   "largavistas"
+  ],
+  "spa-venezuela": [
+   "largavista",
+   "largavistas"
+  ]
+ },
+ "theft": {
+  "spa-rioplatense": [
+   "shacamento"
+  ]
+ },
+ "thief": {
+  "spa-andes": [
+   "chorifaite"
+  ],
+  "spa-rioplatense": [
+   "shacador"
+  ],
+  "spa-spain": [
+   "chorizo"
+  ]
+ },
+ "thigh": {
+  "spa-chile": [
+   "tuto",
+   "trutro"
+  ]
+ },
+ "thing": {
+  "spa-centralamerica": [
+   "volancheje",
+   "volancheque",
+   "volanchete",
+   "bolado"
+  ]
+ },
+ "thriller": {
+  "spa-chile": [
+   "tríler"
+  ]
+ },
+ "thug": {
+  "spa-venezuela": [
+   "bastonero"
+  ]
+ },
+ "tie": {
+  "spa-andes": [
+   "chipar"
+  ],
+  "spa-centralamerica": [
+   "ratiar"
+  ]
+ },
+ "tiger": {
+  "spa-caribbean": [
+   "tíguere"
+  ]
+ },
+ "tiny": {
+  "spa-colombia": [
+   "chingo"
+  ]
+ },
+ "tip": {
+  "spa-rioplatense": [
+   "yapadura"
+  ]
+ },
+ "tired": {
+  "spa-colombia": [
+   "jarto"
+  ]
+ },
+ "toilet": {
+  "spa-colombia": [
+   "sanitario"
+  ],
+  "spa-mexico": [
+   "excusado",
+   "sanitario",
+   "taza del baño"
+  ],
+  "spa-spain": [
+   "servicio"
+  ],
+  "spa-venezuela": [
+   "poceta"
+  ]
+ },
+ "topic": {
+  "spa-caribbean": [
+   "talla"
+  ]
+ },
+ "torpedo": {
+  "spa-colombia": [
+   "temblador"
+  ],
+  "spa-venezuela": [
+   "temblador"
+  ]
+ },
+ "touch": {
+  "spa-centralamerica": [
+   "tactar"
+  ]
+ },
+ "towel": {
+  "spa-centralamerica": [
+   "paño"
+  ],
+  "spa-venezuela": [
+   "paño"
+  ]
+ },
+ "toy": {
+  "spa-chile": [
+   "chiche"
+  ],
+  "spa-rioplatense": [
+   "chiche"
+  ]
+ },
+ "trailer": {
+  "spa-andes": [
+   "tractomula"
+  ],
+  "spa-colombia": [
+   "tractomula"
+  ],
+  "spa-rioplatense": [
+   "tractomula"
+  ]
+ },
+ "travel": {
+  "spa-centralamerica": [
+   "rolear"
+  ]
+ },
+ "tray": {
+  "spa-andes": [
+   "charola"
+  ],
+  "spa-centralamerica": [
+   "charola"
+  ],
+  "spa-mexico": [
+   "charola"
+  ]
+ },
+ "treason": {
+  "spa-centralamerica": [
+   "malinchismo"
+  ]
+ },
+ "trial": {
+  "spa-chile": [
+   "cotejo"
+  ]
+ },
+ "trip": {
+  "spa-andes": [
+   "saltito"
+  ]
+ },
+ "troll": {
+  "spa-colombia": [
+   "bodeguero"
+  ]
+ },
+ "truck": {
+  "spa-chile": [
+   "mionca"
+  ],
+  "spa-mexico": [
+   "troca"
+  ],
+  "spa-rioplatense": [
+   "mionca"
+  ]
+ },
+ "truth": {
+  "spa-mexico": [
+   "neta"
+  ],
+  "spa-rioplatense": [
+   "posta"
+  ],
+  "spa-spain": [
+   "chipé"
+  ]
+ },
+ "turkey": {
+  "spa-caribbean": [
+   "guanajo"
+  ],
+  "spa-centralamerica": [
+   "chompipe",
+   "chumpe",
+   "guajolote",
+   "chumpipe"
+  ],
+  "spa-colombia": [
+   "pisco"
+  ],
+  "spa-mexico": [
+   "cócono",
+   "pípila",
+   "güíjolo",
+   "guajolote",
+   "mulito"
+  ]
+ },
+ "twin": {
+  "spa-caribbean": [
+   "guares",
+   "jimagua"
+  ],
+  "spa-centralamerica": [
+   "chachagua",
+   "chacho",
+   "cuache",
+   "cuape",
+   "guacho",
+   "guape",
+   "guápil"
+  ],
+  "spa-mexico": [
+   "cuate",
+   "cuata"
+  ],
+  "spa-venezuela": [
+   "morocho"
+  ]
+ },
+ "twist": {
+  "spa-andes": [
+   "enchuecar"
+  ],
+  "spa-chile": [
+   "enchuecar"
+  ],
+  "spa-mexico": [
+   "enchuecar"
+  ]
+ },
+ "tyre": {
+  "spa-rioplatense": [
+   "cubierta"
+  ],
+  "spa-spain": [
+   "rueda"
+  ],
+  "spa-venezuela": [
+   "caucho"
+  ]
+ },
+ "ugly": {
+  "spa-andes": [
+   "federico"
+  ],
+  "spa-caribbean": [
+   "federico",
+   "feodoro"
+  ],
+  "spa-centralamerica": [
+   "federico"
+  ],
+  "spa-chile": [
+   "federico"
+  ],
+  "spa-mexico": [
+   "federico"
+  ]
+ },
+ "uncle": {
+  "spa-spain": [
+   "tito"
+  ]
+ },
+ "understand": {
+  "spa-chile": [
+   "cachar"
+  ]
+ },
+ "underwear": {
+  "spa-centralamerica": [
+   "calzones"
+  ],
+  "spa-mexico": [
+   "calzones",
+   "chones"
+  ]
+ },
+ "unemployed": {
+  "spa-andes": [
+   "cesante"
+  ],
+  "spa-caribbean": [
+   "cesante"
+  ],
+  "spa-centralamerica": [
+   "cesante"
+  ],
+  "spa-chile": [
+   "cesante"
+  ],
+  "spa-spain": [
+   "parado"
+  ]
+ },
+ "unemployment": {
+  "spa-chile": [
+   "cesantía"
+  ],
+  "spa-spain": [
+   "paro"
+  ]
+ },
+ "universal": {
+  "spa-andes": [
+   "pariversal"
+  ]
+ },
+ "urine": {
+  "spa-venezuela": [
+   "orine"
+  ]
+ },
+ "vain": {
+  "spa-centralamerica": [
+   "tufoso"
+  ]
+ },
+ "van": {
+  "spa-chile": [
+   "autobusete"
+  ],
+  "spa-colombia": [
+   "van"
+  ],
+  "spa-rioplatense": [
+   "van"
+  ]
+ },
+ "vegetable": {
+  "spa-centralamerica": [
+   "quelite"
+  ],
+  "spa-mexico": [
+   "quelite"
+  ]
+ },
+ "very": {
+  "spa-chile": [
+   "harto"
+  ]
+ },
+ "vine": {
+  "spa-centralamerica": [
+   "guaco"
+  ],
+  "spa-colombia": [
+   "guaco"
+  ]
+ },
+ "watch": {
+  "spa-centralamerica": [
+   "guasho",
+   "washo"
+  ],
+  "spa-spain": [
+   "peluco"
+  ]
+ },
+ "water": {
+  "spa-centralamerica": [
+   "wata"
+  ]
+ },
+ "watermelon": {
+  "spa-caribbean": [
+   "melón de agua",
+   "melón"
+  ],
+  "spa-spain": [
+   "melón de agua"
+  ],
+  "spa-venezuela": [
+   "patilla"
+  ]
+ },
+ "way": {
+  "spa-andes": [
+   "cañón"
+  ]
+ },
+ "weak": {
+  "spa-centralamerica": [
+   "pilishte",
+   "pilishne",
+   "pishteluco"
+  ]
+ },
+ "wealthy": {
+  "spa-andes": [
+   "ficho"
+  ],
+  "spa-centralamerica": [
+   "fichudo"
+  ]
+ },
+ "weed": {
+  "spa-andes": [
+   "yuyu"
+  ],
+  "spa-mexico": [
+   "monte"
+  ],
+  "spa-rioplatense": [
+   "yuyo"
+  ]
+ },
+ "whip": {
+  "spa-caribbean": [
+   "chucho"
+  ],
+  "spa-centralamerica": [
+   "fuete",
+   "foete"
+  ],
+  "spa-venezuela": [
+   "chucho"
+  ]
+ },
+ "whisper": {
+  "spa-centralamerica": [
+   "shushushar"
+  ]
+ },
+ "whore": {
+  "spa-mexico": [
+   "golfa"
+  ]
+ },
+ "wife": {
+  "spa-andes": [
+   "jerma"
+  ],
+  "spa-chile": [
+   "bruja"
+  ],
+  "spa-rioplatense": [
+   "nami"
+  ]
+ },
+ "wine": {
+  "spa-rioplatense": [
+   "novi"
+  ],
+  "spa-spain": [
+   "pitarra"
+  ]
+ },
+ "wipe": {
+  "spa-centralamerica": [
+   "entrapar"
+  ]
+ },
+ "woman": {
+  "spa-andes": [
+   "jerma"
+  ],
+  "spa-chile": [
+   "misiá"
+  ]
+ },
+ "work": {
+  "spa-centralamerica": [
+   "trabajal"
+  ]
+ },
+ "workplace": {
+  "spa-spain": [
+   "curro",
+   "tajo"
+  ]
+ },
+ "worm": {
+  "spa-rioplatense": [
+   "miñoca"
+  ]
+ },
+ "wow": {
+  "spa-centralamerica": [
+   "órale"
+  ],
+  "spa-mexico": [
+   "órale"
+  ],
+  "spa-rioplatense": [
+   "salute"
+  ]
+ },
+ "wrong": {
+  "spa-andes": [
+   "plancha quemada"
+  ]
+ },
+ "yay": {
+  "spa-spain": [
+   "ole"
+  ]
+ },
+ "young": {
+  "spa-centralamerica": [
+   "bicho",
+   "chavalo"
+  ],
+  "spa-mexico": [
+   "chavalo"
+  ],
+  "spa-venezuela": [
+   "chavalo"
+  ]
+ },
+ "_pages": {
+  "abdomen": {
+   "busa": "https://en.wiktionary.org/wiki/belly",
+   "buseca": "https://en.wiktionary.org/wiki/belly",
+   "tripa": "https://es.wiktionary.org/wiki/tripa"
+  },
+  "accountant": {
+   "contable": "https://en.wiktionary.org/wiki/accountant"
+  },
+  "afterwards": {
+   "al toque": "https://es.wiktionary.org/wiki/al_toque"
+  },
+  "again": {
+   "de nuez": "https://es.wiktionary.org/wiki/de_nuez"
+  },
+  "agenda": {
+   "balotario": "https://en.wiktionary.org/wiki/agenda"
+  },
+  "alcoholic": {
+   "caído al chuico": "https://es.wiktionary.org/wiki/ca%C3%ADdo_al_chuico",
+   "caído al litro": "https://es.wiktionary.org/wiki/ca%C3%ADdo_al_litro",
+   "caído al frasco": "https://es.wiktionary.org/wiki/ca%C3%ADdo_al_frasco"
+  },
+  "allegedly": {
+   "quizque": "https://es.wiktionary.org/wiki/quizque",
+   "quesque": "https://es.wiktionary.org/wiki/quesque"
+  },
+  "ambition": {
+   "angurria": "https://es.wiktionary.org/wiki/angurria"
+  },
+  "anchor": {
+   "jierro": "https://en.wiktionary.org/wiki/anchor"
+  },
+  "anger": {
+   "calentura": "https://es.wiktionary.org/wiki/calentura",
+   "yeyo": "https://es.wiktionary.org/wiki/yeyo"
+  },
+  "angry": {
+   "rayado": "https://es.wiktionary.org/wiki/rayado",
+   "choreado": "https://es.wiktionary.org/wiki/choreado",
+   "jocho": "https://es.wiktionary.org/wiki/jocho"
+  },
+  "annoyed": {
+   "tiriciento": "https://es.wiktionary.org/wiki/tiriciento",
+   "tiricioso": "https://es.wiktionary.org/wiki/tiricioso"
+  },
+  "ant": {
+   "huasho": "https://en.wiktionary.org/wiki/ant",
+   "shishi": "https://en.wiktionary.org/wiki/ant"
+  },
+  "anus": {
+   "sisiflís": "https://en.wiktionary.org/wiki/anus"
+  },
+  "apartment": {
+   "departamento": "https://en.wiktionary.org/wiki/apartment",
+   "piso": "https://en.wiktionary.org/wiki/apartment"
+  },
+  "app": {
+   "apli": "https://en.wiktionary.org/wiki/app"
+  },
+  "apricot": {
+   "chabacano": "https://en.wiktionary.org/wiki/apricot"
+  },
+  "argument": {
+   "bronche": "https://en.wiktionary.org/wiki/argument"
+  },
+  "arrogant": {
+   "comparón": "https://en.wiktionary.org/wiki/arrogant"
+  },
+  "ashamed": {
+   "chiveado": "https://es.wiktionary.org/wiki/chiveado"
+  },
+  "ask": {
+   "preduntar": "https://en.wiktionary.org/wiki/ask"
+  },
+  "attention": {
+   "atenti": "https://es.wiktionary.org/wiki/atenti"
+  },
+  "avocado": {
+   "palta": "https://en.wiktionary.org/wiki/avocado",
+   "shunte": "https://en.wiktionary.org/wiki/avocado"
+  },
+  "bachelor": {
+   "jorro": "https://es.wiktionary.org/wiki/jorro",
+   "cotorro": "https://es.wiktionary.org/wiki/cotorro"
+  },
+  "backpack": {
+   "salveque": "https://en.wiktionary.org/wiki/backpack",
+   "bulto": "https://en.wiktionary.org/wiki/backpack",
+   "bolso": "https://en.wiktionary.org/wiki/backpack",
+   "macuto": "https://es.wiktionary.org/wiki/macuto"
+  },
+  "backward": {
+   "atriqui": "https://es.wiktionary.org/wiki/atriqui"
+  },
+  "bacon": {
+   "beicon": "https://en.wiktionary.org/wiki/bacon",
+   "tocineta": "https://en.wiktionary.org/wiki/bacon",
+   "panceta ahumada": "https://en.wiktionary.org/wiki/bacon",
+   "bacón": "https://es.wiktionary.org/wiki/bac%C3%B3n"
+  },
+  "bacterial": {
+   "bacterial": "https://es.wiktionary.org/wiki/bacterial"
+  },
+  "bag": {
+   "funda": "https://en.wiktionary.org/wiki/bag",
+   "jaba": "https://en.wiktionary.org/wiki/bag",
+   "talego": "https://en.wiktionary.org/wiki/bag",
+   "chuspa": "https://es.wiktionary.org/wiki/chuspa"
+  },
+  "baker": {
+   "amasandero": "https://es.wiktionary.org/wiki/amasandero"
+  },
+  "bakery": {
+   "amasandería": "https://es.wiktionary.org/wiki/amasander%C3%ADa"
+  },
+  "bald": {
+   "dolape": "https://es.wiktionary.org/wiki/dolape",
+   "pelado": "https://es.wiktionary.org/wiki/pelado"
+  },
+  "ball": {
+   "chirola": "https://es.wiktionary.org/wiki/chirola"
+  },
+  "balloon": {
+   "vejiga": "https://en.wiktionary.org/wiki/balloon",
+   "bomba": "https://en.wiktionary.org/wiki/balloon",
+   "chimbomba": "https://en.wiktionary.org/wiki/balloon",
+   "chirola": "https://es.wiktionary.org/wiki/chirola"
+  },
+  "banana": {
+   "banana": "https://en.wiktionary.org/wiki/banana",
+   "banano": "https://en.wiktionary.org/wiki/banana",
+   "cambur": "https://en.wiktionary.org/wiki/banana",
+   "guineo": "https://en.wiktionary.org/wiki/banana",
+   "mínimo": "https://en.wiktionary.org/wiki/banana",
+   "fongo": "https://en.wiktionary.org/wiki/banana"
+  },
+  "bankrupt": {
+   "abollado": "https://es.wiktionary.org/wiki/abollado"
+  },
+  "barber": {
+   "coiffeur": "https://es.wiktionary.org/wiki/coiffeur"
+  },
+  "barely": {
+   "de papayita": "https://en.wiktionary.org/wiki/barely"
+  },
+  "basketball": {
+   "basquetbol": "https://es.wiktionary.org/wiki/basquetbol"
+  },
+  "bastard": {
+   "cabrón": "https://en.wiktionary.org/wiki/bastard"
+  },
+  "beam": {
+   "tendal": "https://es.wiktionary.org/wiki/tendal"
+  },
+  "bean": {
+   "judía": "https://en.wiktionary.org/wiki/bean",
+   "caraota": "https://en.wiktionary.org/wiki/bean",
+   "poroto": "https://es.wiktionary.org/wiki/poroto"
+  },
+  "beard": {
+   "bosque": "https://es.wiktionary.org/wiki/bosque"
+  },
+  "beat": {
+   "causear": "https://en.wiktionary.org/wiki/beat"
+  },
+  "beating": {
+   "riata": "https://es.wiktionary.org/wiki/riata",
+   "biaba": "https://es.wiktionary.org/wiki/biaba",
+   "frisca": "https://es.wiktionary.org/wiki/frisca"
+  },
+  "bedroom": {
+   "habitación": "https://en.wiktionary.org/wiki/bedroom",
+   "pieza": "https://en.wiktionary.org/wiki/bedroom",
+   "recámara": "https://en.wiktionary.org/wiki/bedroom"
+  },
+  "beef": {
+   "rotí": "https://en.wiktionary.org/wiki/beef",
+   "matagón": "https://en.wiktionary.org/wiki/beef"
+  },
+  "beer": {
+   "servantina": "https://en.wiktionary.org/wiki/beer",
+   "birra": "https://es.wiktionary.org/wiki/birra",
+   "lagarto": "https://es.wiktionary.org/wiki/lagarto",
+   "bicha": "https://es.wiktionary.org/wiki/bicha",
+   "pola": "https://es.wiktionary.org/wiki/pola",
+   "birria": "https://es.wiktionary.org/wiki/birria",
+   "bica": "https://es.wiktionary.org/wiki/bica",
+   "cheve": "https://es.wiktionary.org/wiki/cheve",
+   "garimba": "https://es.wiktionary.org/wiki/garimba"
+  },
+  "begin": {
+   "decir": "https://es.wiktionary.org/wiki/decir"
+  },
+  "bell-pepper": {
+   "chile": "https://en.wiktionary.org/wiki/pepper",
+   "ají": "https://en.wiktionary.org/wiki/pepper",
+   "chile dulce": "https://en.wiktionary.org/wiki/bell_pepper",
+   "chile morrón": "https://en.wiktionary.org/wiki/bell_pepper",
+   "chile pimiento": "https://en.wiktionary.org/wiki/bell_pepper",
+   "chiltoma": "https://en.wiktionary.org/wiki/bell_pepper",
+   "pimentón": "https://en.wiktionary.org/wiki/bell_pepper",
+   "pimiento morrón": "https://en.wiktionary.org/wiki/bell_pepper",
+   "ají dulce": "https://en.wiktionary.org/wiki/bell_pepper"
+  },
+  "belt": {
+   "cincho": "https://en.wiktionary.org/wiki/belt",
+   "cinto": "https://en.wiktionary.org/wiki/belt",
+   "correa": "https://en.wiktionary.org/wiki/belt",
+   "faja": "https://en.wiktionary.org/wiki/belt"
+  },
+  "besides": {
+   "de ajuste": "https://en.wiktionary.org/wiki/besides",
+   "de chemís": "https://en.wiktionary.org/wiki/besides"
+  },
+  "bicycle": {
+   "chiva": "https://es.wiktionary.org/wiki/chiva",
+   "bicla": "https://es.wiktionary.org/wiki/bicla"
+  },
+  "billboard": {
+   "espectacular": "https://en.wiktionary.org/wiki/billboard"
+  },
+  "black": {
+   "charol": "https://en.wiktionary.org/wiki/black"
+  },
+  "blade": {
+   "quisca": "https://es.wiktionary.org/wiki/quisca"
+  },
+  "blanket": {
+   "cobija": "https://en.wiktionary.org/wiki/blanket",
+   "colcha": "https://en.wiktionary.org/wiki/blanket",
+   "frazada": "https://en.wiktionary.org/wiki/blanket",
+   "frisa": "https://en.wiktionary.org/wiki/blanket"
+  },
+  "block": {
+   "bloc": "https://es.wiktionary.org/wiki/bloc"
+  },
+  "blond": {
+   "macho": "https://en.wiktionary.org/wiki/blond",
+   "canche": "https://en.wiktionary.org/wiki/blond",
+   "catire": "https://en.wiktionary.org/wiki/blond",
+   "chele": "https://en.wiktionary.org/wiki/blond",
+   "choco": "https://en.wiktionary.org/wiki/blond",
+   "fulo": "https://en.wiktionary.org/wiki/blond",
+   "gringo": "https://en.wiktionary.org/wiki/blond",
+   "güero": "https://en.wiktionary.org/wiki/blond",
+   "mono": "https://en.wiktionary.org/wiki/blond",
+   "rucio": "https://en.wiktionary.org/wiki/blond",
+   "suco": "https://en.wiktionary.org/wiki/blond"
+  },
+  "boil": {
+   "herver": "https://en.wiktionary.org/wiki/boil",
+   "jerver": "https://en.wiktionary.org/wiki/boil",
+   "jerber": "https://en.wiktionary.org/wiki/boil",
+   "jervir": "https://en.wiktionary.org/wiki/boil",
+   "aburar": "https://es.wiktionary.org/wiki/aburar"
+  },
+  "boiler": {
+   "bóiler": "https://en.wiktionary.org/wiki/boiler",
+   "calefón": "https://en.wiktionary.org/wiki/boiler",
+   "terma": "https://en.wiktionary.org/wiki/boiler",
+   "termotanque": "https://en.wiktionary.org/wiki/boiler"
+  },
+  "booze": {
+   "chupe": "https://en.wiktionary.org/wiki/booze",
+   "copete": "https://en.wiktionary.org/wiki/booze",
+   "bebercio": "https://en.wiktionary.org/wiki/booze",
+   "taco": "https://es.wiktionary.org/wiki/taco",
+   "tucún": "https://es.wiktionary.org/wiki/tuc%C3%BAn"
+  },
+  "bore": {
+   "ruñir": "https://es.wiktionary.org/wiki/ru%C3%B1ir"
+  },
+  "boring": {
+   "turro": "https://es.wiktionary.org/wiki/turro"
+  },
+  "bother": {
+   "tallar": "https://es.wiktionary.org/wiki/tallar",
+   "cabrear": "https://es.wiktionary.org/wiki/cabrear",
+   "fregar la pita": "https://es.wiktionary.org/wiki/fregar_la_pita",
+   "fregar la cachimba": "https://es.wiktionary.org/wiki/fregar_la_cachimba",
+   "ahuizotar": "https://es.wiktionary.org/wiki/ahuizotar",
+   "chipiar": "https://es.wiktionary.org/wiki/chipiar",
+   "cohetear": "https://es.wiktionary.org/wiki/cohetear"
+  },
+  "bottle": {
+   "bótil": "https://en.wiktionary.org/wiki/bottle"
+  },
+  "bowling": {
+   "cheboli": "https://es.wiktionary.org/wiki/cheboli"
+  },
+  "boxing": {
+   "box": "https://es.wiktionary.org/wiki/box"
+  },
+  "boycott": {
+   "boicotín": "https://en.wiktionary.org/wiki/boycott"
+  },
+  "boyfriend": {
+   "pololo": "https://en.wiktionary.org/wiki/boyfriend",
+   "chongo": "https://en.wiktionary.org/wiki/boyfriend",
+   "gebo": "https://en.wiktionary.org/wiki/boyfriend",
+   "bicho": "https://es.wiktionary.org/wiki/bicho",
+   "tapón": "https://es.wiktionary.org/wiki/tap%C3%B3n"
+  },
+  "bra": {
+   "brasier": "https://en.wiktionary.org/wiki/bra",
+   "corpiño": "https://en.wiktionary.org/wiki/bra",
+   "sostén": "https://en.wiktionary.org/wiki/bra",
+   "soutien": "https://en.wiktionary.org/wiki/bra",
+   "sujetador": "https://en.wiktionary.org/wiki/bra",
+   "ñocorpi": "https://es.wiktionary.org/wiki/%C3%B1ocorpi"
+  },
+  "bracelet": {
+   "manilla": "https://es.wiktionary.org/wiki/manilla"
+  },
+  "break": {
+   "esñocar": "https://en.wiktionary.org/wiki/break"
+  },
+  "breakfast": {
+   "amanezco": "https://es.wiktionary.org/wiki/amanezco"
+  },
+  "breast": {
+   "lirumba": "https://en.wiktionary.org/wiki/breast",
+   "chichi": "https://en.wiktionary.org/wiki/boob",
+   "mamela": "https://es.wiktionary.org/wiki/mamela"
+  },
+  "bridge": {
+   "bóveda": "https://en.wiktionary.org/wiki/bridge"
+  },
+  "broke": {
+   "estril": "https://en.wiktionary.org/wiki/broke"
+  },
+  "broom": {
+   "escobillón": "https://en.wiktionary.org/wiki/broom",
+   "pichanga": "https://es.wiktionary.org/wiki/pichanga"
+  },
+  "brother": {
+   "ñaño": "https://es.wiktionary.org/wiki/%C3%B1a%C3%B1o"
+  },
+  "brown": {
+   "café": "https://en.wiktionary.org/wiki/brown",
+   "carmelita": "https://en.wiktionary.org/wiki/brown",
+   "carmelito": "https://en.wiktionary.org/wiki/brown",
+   "moreno": "https://en.wiktionary.org/wiki/brown"
+  },
+  "bucket": {
+   "balde": "https://en.wiktionary.org/wiki/bucket",
+   "cubeta": "https://en.wiktionary.org/wiki/bucket",
+   "tobo": "https://en.wiktionary.org/wiki/bucket"
+  },
+  "buckle": {
+   "chapa": "https://es.wiktionary.org/wiki/chapa"
+  },
+  "bullet": {
+   "cuete": "https://es.wiktionary.org/wiki/cuete"
+  },
+  "bullshit": {
+   "leseras": "https://en.wiktionary.org/wiki/bullshit",
+   "pego": "https://es.wiktionary.org/wiki/pego"
+  },
+  "bully": {
+   "bullado": "https://es.wiktionary.org/wiki/bullado"
+  },
+  "bullying": {
+   "lorneo": "https://en.wiktionary.org/wiki/bullying"
+  },
+  "bumper": {
+   "bómper": "https://en.wiktionary.org/wiki/bumper",
+   "búmper": "https://en.wiktionary.org/wiki/bumper",
+   "defensa": "https://en.wiktionary.org/wiki/bumper",
+   "paragolpes": "https://en.wiktionary.org/wiki/bumper"
+  },
+  "bunch": {
+   "cerro": "https://en.wiktionary.org/wiki/bunch"
+  },
+  "burgundy": {
+   "burdeo": "https://es.wiktionary.org/wiki/burdeo"
+  },
+  "burn": {
+   "quemada": "https://es.wiktionary.org/wiki/quemada"
+  },
+  "bus": {
+   "camión": "https://en.wiktionary.org/wiki/bus",
+   "chiva": "https://en.wiktionary.org/wiki/bus",
+   "colectivo": "https://en.wiktionary.org/wiki/bus",
+   "micro": "https://en.wiktionary.org/wiki/bus",
+   "ómnibus": "https://en.wiktionary.org/wiki/bus",
+   "bondi": "https://en.wiktionary.org/wiki/bus",
+   "rufa": "https://en.wiktionary.org/wiki/bus"
+  },
+  "butcher": {
+   "carniza": "https://es.wiktionary.org/wiki/carniza"
+  },
+  "butt": {
+   "nai": "https://en.wiktionary.org/wiki/butt",
+   "pandulce": "https://es.wiktionary.org/wiki/pandulce",
+   "tambache": "https://es.wiktionary.org/wiki/tambache",
+   "bullate": "https://es.wiktionary.org/wiki/bullate"
+  },
+  "butter": {
+   "manteca": "https://en.wiktionary.org/wiki/butter"
+  },
+  "butterfly": {
+   "chapola": "https://es.wiktionary.org/wiki/chapola"
+  },
+  "cake": {
+   "bizcocho": "https://en.wiktionary.org/wiki/cake",
+   "cake": "https://en.wiktionary.org/wiki/cake",
+   "ponqué": "https://en.wiktionary.org/wiki/cake",
+   "queque": "https://en.wiktionary.org/wiki/cake",
+   "torta": "https://en.wiktionary.org/wiki/cake",
+   "queik": "https://en.wiktionary.org/wiki/cake"
+  },
+  "calm": {
+   "glaxo": "https://en.wiktionary.org/wiki/calm"
+  },
+  "camera": {
+   "kódak": "https://en.wiktionary.org/wiki/camera",
+   "lente": "https://en.wiktionary.org/wiki/camera"
+  },
+  "candy": {
+   "chuche": "https://en.wiktionary.org/wiki/candy",
+   "lamín": "https://en.wiktionary.org/wiki/candy",
+   "golmajería": "https://en.wiktionary.org/wiki/candy",
+   "chuchería": "https://es.wiktionary.org/wiki/chucher%C3%ADa"
+  },
+  "cannabis": {
+   "puro": "https://es.wiktionary.org/wiki/puro"
+  },
+  "canvas": {
+   "canvas": "https://es.wiktionary.org/wiki/canvas"
+  },
+  "car": {
+   "coche": "https://en.wiktionary.org/wiki/car",
+   "auto": "https://en.wiktionary.org/wiki/car",
+   "carro": "https://en.wiktionary.org/wiki/car",
+   "máquina": "https://en.wiktionary.org/wiki/car",
+   "mueble": "https://en.wiktionary.org/wiki/car",
+   "chuncho": "https://es.wiktionary.org/wiki/chuncho"
+  },
+  "carnival": {
+   "umisha": "https://en.wiktionary.org/wiki/carnival",
+   "yunsa": "https://en.wiktionary.org/wiki/carnival",
+   "yunce": "https://en.wiktionary.org/wiki/carnival"
+  },
+  "carpet": {
+   "tapete": "https://es.wiktionary.org/wiki/tapete"
+  },
+  "cash": {
+   "güita": "https://en.wiktionary.org/wiki/cash"
+  },
+  "cat": {
+   "bollo": "https://en.wiktionary.org/wiki/pussy",
+   "chucha": "https://en.wiktionary.org/wiki/pussy",
+   "cocho": "https://en.wiktionary.org/wiki/pussy",
+   "concha": "https://en.wiktionary.org/wiki/pussy",
+   "coño": "https://en.wiktionary.org/wiki/pussy",
+   "cuca": "https://en.wiktionary.org/wiki/pussy",
+   "panocha": "https://en.wiktionary.org/wiki/pussy",
+   "cucho": "https://es.wiktionary.org/wiki/cucho"
+  },
+  "catch": {
+   "emparar": "https://en.wiktionary.org/wiki/catch"
+  },
+  "cell": {
+   "bartolina": "https://en.wiktionary.org/wiki/cell"
+  },
+  "champagne": {
+   "champú": "https://es.wiktionary.org/wiki/champ%C3%BA"
+  },
+  "chaos": {
+   "loquerío": "https://es.wiktionary.org/wiki/loquer%C3%ADo"
+  },
+  "chase": {
+   "corretear": "https://es.wiktionary.org/wiki/corretear"
+  },
+  "cheater": {
+   "truquero": "https://es.wiktionary.org/wiki/truquero"
+  },
+  "cheesecake": {
+   "tarta de queso": "https://en.wiktionary.org/wiki/cheesecake",
+   "pay de queso": "https://en.wiktionary.org/wiki/cheesecake",
+   "torta de queso": "https://en.wiktionary.org/wiki/cheesecake",
+   "cheesecake": "https://en.wiktionary.org/wiki/cheesecake"
+  },
+  "child-q7569": {
+   "chiwchi": "https://en.wiktionary.org/wiki/child",
+   "coltro": "https://es.wiktionary.org/wiki/coltro"
+  },
+  "choice": {
+   "escogitación": "https://en.wiktionary.org/wiki/choice"
+  },
+  "cigarette": {
+   "tabaco": "https://es.wiktionary.org/wiki/tabaco",
+   "cilindro": "https://es.wiktionary.org/wiki/cilindro"
+  },
+  "clam": {
+   "amayuela": "https://en.wiktionary.org/wiki/clam"
+  },
+  "classroom": {
+   "sala de clases": "https://en.wiktionary.org/wiki/classroom",
+   "salón de clases": "https://en.wiktionary.org/wiki/classroom"
+  },
+  "close": {
+   "taparear": "https://es.wiktionary.org/wiki/taparear"
+  },
+  "clown": {
+   "catimbado": "https://es.wiktionary.org/wiki/catimbado",
+   "catimbao": "https://es.wiktionary.org/wiki/catimbao"
+  },
+  "clutch": {
+   "cloche": "https://en.wiktionary.org/wiki/clutch",
+   "clutch": "https://en.wiktionary.org/wiki/clutch",
+   "croche": "https://en.wiktionary.org/wiki/clutch",
+   "embrague": "https://en.wiktionary.org/wiki/clutch"
+  },
+  "cocaine": {
+   "esnov": "https://en.wiktionary.org/wiki/cocaine",
+   "marmaja": "https://es.wiktionary.org/wiki/marmaja",
+   "cocucha": "https://es.wiktionary.org/wiki/cocucha",
+   "fafafa": "https://es.wiktionary.org/wiki/fafafa",
+   "yeyo": "https://es.wiktionary.org/wiki/yeyo"
+  },
+  "coffin": {
+   "urna": "https://en.wiktionary.org/wiki/coffin",
+   "cajón": "https://es.wiktionary.org/wiki/caj%C3%B3n"
+  },
+  "cold": {
+   "biruji": "https://en.wiktionary.org/wiki/cold"
+  },
+  "comfort": {
+   "acotejo": "https://es.wiktionary.org/wiki/acotejo"
+  },
+  "comic": {
+   "comiquita": "https://es.wiktionary.org/wiki/comiquita"
+  },
+  "common": {
+   "guashquero": "https://en.wiktionary.org/wiki/common"
+  },
+  "companion": {
+   "cousín": "https://en.wiktionary.org/wiki/companion"
+  },
+  "comparison": {
+   "comparanza": "https://en.wiktionary.org/wiki/comparison"
+  },
+  "composer": {
+   "componedor": "https://es.wiktionary.org/wiki/componedor"
+  },
+  "computer": {
+   "ordenador": "https://en.wiktionary.org/wiki/computer"
+  },
+  "concrete": {
+   "masacote": "https://en.wiktionary.org/wiki/concrete"
+  },
+  "condom": {
+   "globito": "https://es.wiktionary.org/wiki/globito"
+  },
+  "controller": {
+   "mando": "https://en.wiktionary.org/wiki/controller"
+  },
+  "cook": {
+   "ranchar": "https://es.wiktionary.org/wiki/ranchar"
+  },
+  "core": {
+   "pita": "https://es.wiktionary.org/wiki/pita"
+  },
+  "costume": {
+   "fachas": "https://en.wiktionary.org/wiki/costume"
+  },
+  "countdown": {
+   "cuenta atrás": "https://en.wiktionary.org/wiki/countdown"
+  },
+  "country": {
+   "ispa": "https://es.wiktionary.org/wiki/ispa"
+  },
+  "courage": {
+   "babilla": "https://es.wiktionary.org/wiki/babilla"
+  },
+  "courgette": {
+   "calabacita": "https://en.wiktionary.org/wiki/courgette",
+   "zapallito": "https://en.wiktionary.org/wiki/courgette",
+   "zapallo italiano": "https://en.wiktionary.org/wiki/courgette",
+   "zapallito italiano": "https://en.wiktionary.org/wiki/courgette",
+   "zucchini": "https://en.wiktionary.org/wiki/courgette"
+  },
+  "coward": {
+   "jaiba": "https://es.wiktionary.org/wiki/jaiba"
+  },
+  "crane": {
+   "wincha": "https://en.wiktionary.org/wiki/crane",
+   "wincher": "https://en.wiktionary.org/wiki/crane"
+  },
+  "crazy": {
+   "zumbado": "https://en.wiktionary.org/wiki/crazy"
+  },
+  "crime": {
+   "josear": "https://es.wiktionary.org/wiki/josear"
+  },
+  "crossing": {
+   "crucero": "https://en.wiktionary.org/wiki/crossing"
+  },
+  "crowd": {
+   "piña": "https://es.wiktionary.org/wiki/pi%C3%B1a",
+   "burujón": "https://es.wiktionary.org/wiki/buruj%C3%B3n"
+  },
+  "cry": {
+   "mocosear": "https://es.wiktionary.org/wiki/mocosear"
+  },
+  "cum": {
+   "corrida": "https://en.wiktionary.org/wiki/cum",
+   "lefa": "https://en.wiktionary.org/wiki/cum",
+   "mecos": "https://en.wiktionary.org/wiki/cum",
+   "chilate": "https://es.wiktionary.org/wiki/chilate"
+  },
+  "curb": {
+   "cordón": "https://es.wiktionary.org/wiki/cord%C3%B3n",
+   "contén": "https://es.wiktionary.org/wiki/cont%C3%A9n"
+  },
+  "deaf": {
+   "choreco": "https://es.wiktionary.org/wiki/choreco"
+  },
+  "deal": {
+   "arreglín": "https://en.wiktionary.org/wiki/deal"
+  },
+  "debris": {
+   "escombra": "https://en.wiktionary.org/wiki/debris"
+  },
+  "debt": {
+   "dita": "https://es.wiktionary.org/wiki/dita"
+  },
+  "delicious": {
+   "deli": "https://es.wiktionary.org/wiki/deli"
+  },
+  "dentist": {
+   "dientero": "https://es.wiktionary.org/wiki/dientero"
+  },
+  "depth": {
+   "calo": "https://en.wiktionary.org/wiki/depth"
+  },
+  "desk": {
+   "carpeta": "https://en.wiktionary.org/wiki/desk",
+   "mesabanco": "https://en.wiktionary.org/wiki/desk"
+  },
+  "destroy": {
+   "escocherar": "https://en.wiktionary.org/wiki/destroy"
+  },
+  "destruction": {
+   "escante": "https://en.wiktionary.org/wiki/destruction"
+  },
+  "devil": {
+   "shapshico": "https://en.wiktionary.org/wiki/devil"
+  },
+  "diabetes": {
+   "diábetis": "https://en.wiktionary.org/wiki/diabetes",
+   "diabetis": "https://en.wiktionary.org/wiki/diabetes"
+  },
+  "diarrhea": {
+   "churria": "https://en.wiktionary.org/wiki/diarrhea",
+   "churretera": "https://en.wiktionary.org/wiki/diarrhea",
+   "pitanga": "https://es.wiktionary.org/wiki/pitanga"
+  },
+  "dick": {
+   "bicho": "https://en.wiktionary.org/wiki/dick",
+   "cipote": "https://en.wiktionary.org/wiki/dick",
+   "huevo": "https://en.wiktionary.org/wiki/dick",
+   "chile ñafle": "https://en.wiktionary.org/wiki/dick",
+   "paloma": "https://en.wiktionary.org/wiki/dick",
+   "picha": "https://en.wiktionary.org/wiki/dick",
+   "pichi": "https://en.wiktionary.org/wiki/dick",
+   "pichula": "https://en.wiktionary.org/wiki/dick",
+   "pico": "https://en.wiktionary.org/wiki/dick",
+   "pija": "https://en.wiktionary.org/wiki/dick",
+   "pinga": "https://en.wiktionary.org/wiki/dick",
+   "pito": "https://en.wiktionary.org/wiki/dick",
+   "tranca": "https://en.wiktionary.org/wiki/dick",
+   "turca": "https://en.wiktionary.org/wiki/dick",
+   "verga f carajo": "https://en.wiktionary.org/wiki/dick",
+   "chulapi": "https://en.wiktionary.org/wiki/dick",
+   "tula": "https://en.wiktionary.org/wiki/dick"
+  },
+  "die": {
+   "palmar": "https://es.wiktionary.org/wiki/palmar",
+   "rosquear": "https://es.wiktionary.org/wiki/rosquear",
+   "piantarse": "https://es.wiktionary.org/wiki/piantarse",
+   "cantar pal carnero": "https://es.wiktionary.org/wiki/cantar_pal_carnero"
+  },
+  "dirty": {
+   "coche": "https://es.wiktionary.org/wiki/coche"
+  },
+  "disappointment": {
+   "ahueve": "https://en.wiktionary.org/wiki/disappointment"
+  },
+  "dismiss": {
+   "desbarrancar": "https://es.wiktionary.org/wiki/desbarrancar"
+  },
+  "disorder": {
+   "julepe": "https://es.wiktionary.org/wiki/julepe",
+   "entrevero": "https://es.wiktionary.org/wiki/entrevero"
+  },
+  "disturbing": {
+   "da yuyu": "https://en.wiktionary.org/wiki/disturbing"
+  },
+  "divide": {
+   "cisionar": "https://en.wiktionary.org/wiki/divide"
+  },
+  "dog": {
+   "rope": "https://es.wiktionary.org/wiki/rope"
+  },
+  "doll": {
+   "llufa": "https://en.wiktionary.org/wiki/doll",
+   "comuñe": "https://es.wiktionary.org/wiki/comu%C3%B1e"
+  },
+  "dove": {
+   "tortolito": "https://en.wiktionary.org/wiki/dove",
+   "totaqui": "https://en.wiktionary.org/wiki/dove",
+   "urpila": "https://en.wiktionary.org/wiki/dove",
+   "jonga": "https://es.wiktionary.org/wiki/jonga"
+  },
+  "down": {
+   "ajoba": "https://es.wiktionary.org/wiki/ajoba"
+  },
+  "drawer": {
+   "gaveta": "https://en.wiktionary.org/wiki/drawer",
+   "jonca": "https://es.wiktionary.org/wiki/jonca"
+  },
+  "drink": {
+   "plosh": "https://en.wiktionary.org/wiki/drink",
+   "tictacazo": "https://en.wiktionary.org/wiki/drink",
+   "bajapanti": "https://en.wiktionary.org/wiki/drink"
+  },
+  "drinking-straw": {
+   "absorbente": "https://en.wiktionary.org/wiki/drinking_straw",
+   "popote": "https://en.wiktionary.org/wiki/drinking_straw",
+   "pajilla": "https://es.wiktionary.org/wiki/pajilla"
+  },
+  "driver": {
+   "fercho": "https://es.wiktionary.org/wiki/fercho"
+  },
+  "drought": {
+   "seca": "https://es.wiktionary.org/wiki/seca"
+  },
+  "drug": {
+   "menesunda": "https://es.wiktionary.org/wiki/menesunda"
+  },
+  "drum": {
+   "piña": "https://es.wiktionary.org/wiki/pi%C3%B1a"
+  },
+  "drunk": {
+   "huasca": "https://en.wiktionary.org/wiki/drunk",
+   "wasca": "https://en.wiktionary.org/wiki/drunk",
+   "machashca": "https://en.wiktionary.org/wiki/drunk",
+   "choborra": "https://es.wiktionary.org/wiki/choborra",
+   "bolo": "https://es.wiktionary.org/wiki/bolo",
+   "curadito": "https://es.wiktionary.org/wiki/curadito",
+   "cocido": "https://es.wiktionary.org/wiki/cocido",
+   "rocho": "https://es.wiktionary.org/wiki/rocho",
+   "copeteado": "https://es.wiktionary.org/wiki/copeteado",
+   "zumbero": "https://es.wiktionary.org/wiki/zumbero",
+   "teco": "https://es.wiktionary.org/wiki/teco",
+   "chicho": "https://es.wiktionary.org/wiki/chicho"
+  },
+  "duck": {
+   "curro": "https://es.wiktionary.org/wiki/curro"
+  },
+  "easy": {
+   "quedón": "https://en.wiktionary.org/wiki/easy"
+  },
+  "email": {
+   "mail": "https://es.wiktionary.org/wiki/mail"
+  },
+  "embarrassment": {
+   "corte": "https://en.wiktionary.org/wiki/embarrassment",
+   "plancha": "https://en.wiktionary.org/wiki/embarrassment",
+   "pudor": "https://en.wiktionary.org/wiki/embarrassment",
+   "roche": "https://en.wiktionary.org/wiki/embarrassment",
+   "palta": "https://en.wiktionary.org/wiki/embarrassment",
+   "ahueve": "https://en.wiktionary.org/wiki/embarrassment",
+   "lacha": "https://es.wiktionary.org/wiki/lacha"
+  },
+  "envy": {
+   "pelusa": "https://en.wiktionary.org/wiki/envy"
+  },
+  "exaggerated": {
+   "cuático": "https://es.wiktionary.org/wiki/cu%C3%A1tico"
+  },
+  "excellent": {
+   "paja": "https://en.wiktionary.org/wiki/excellent",
+   "mostro": "https://en.wiktionary.org/wiki/excellent",
+   "lit": "https://es.wiktionary.org/wiki/lit",
+   "joya": "https://es.wiktionary.org/wiki/joya"
+  },
+  "excessive": {
+   "deco": "https://es.wiktionary.org/wiki/deco"
+  },
+  "excited": {
+   "manija": "https://es.wiktionary.org/wiki/manija"
+  },
+  "expensive": {
+   "cariola": "https://en.wiktionary.org/wiki/expensive"
+  },
+  "extraordinary": {
+   "mansalino": "https://es.wiktionary.org/wiki/mansalino",
+   "maca": "https://es.wiktionary.org/wiki/maca"
+  },
+  "eye": {
+   "farol": "https://es.wiktionary.org/wiki/farol"
+  },
+  "fag": {
+   "pargo": "https://en.wiktionary.org/wiki/fag"
+  },
+  "fail": {
+   "sonar": "https://es.wiktionary.org/wiki/sonar"
+  },
+  "failure": {
+   "mancada": "https://es.wiktionary.org/wiki/mancada"
+  },
+  "fake": {
+   "sacha": "https://en.wiktionary.org/wiki/fake"
+  },
+  "fall": {
+   "zapotazo": "https://es.wiktionary.org/wiki/zapotazo"
+  },
+  "false": {
+   "sacha": "https://en.wiktionary.org/wiki/false"
+  },
+  "family": {
+   "flía": "https://es.wiktionary.org/wiki/fl%C3%ADa"
+  },
+  "fantasy": {
+   "lirismo": "https://en.wiktionary.org/wiki/fantasy"
+  },
+  "fat": {
+   "guataca": "https://es.wiktionary.org/wiki/guataca"
+  },
+  "favor": {
+   "gauchada": "https://es.wiktionary.org/wiki/gauchada"
+  },
+  "favourite": {
+   "ganchito": "https://en.wiktionary.org/wiki/favourite"
+  },
+  "fear": {
+   "chucho": "https://es.wiktionary.org/wiki/chucho"
+  },
+  "feast": {
+   "mastique": "https://es.wiktionary.org/wiki/mastique"
+  },
+  "fence": {
+   "barda": "https://en.wiktionary.org/wiki/fence"
+  },
+  "fierce": {
+   "quitahipos": "https://es.wiktionary.org/wiki/quitahipos"
+  },
+  "fight": {
+   "agarrar": "https://es.wiktionary.org/wiki/agarrar"
+  },
+  "fire": {
+   "candela": "https://es.wiktionary.org/wiki/candela",
+   "gofel": "https://es.wiktionary.org/wiki/gofel"
+  },
+  "firefly": {
+   "candelilla": "https://es.wiktionary.org/wiki/candelilla"
+  },
+  "fist": {
+   "cato": "https://es.wiktionary.org/wiki/cato"
+  },
+  "flee": {
+   "jullirse": "https://en.wiktionary.org/wiki/flee",
+   "chaquetear": "https://es.wiktionary.org/wiki/chaquetear",
+   "desmanchar": "https://es.wiktionary.org/wiki/desmanchar",
+   "refundirse": "https://es.wiktionary.org/wiki/refundirse"
+  },
+  "floor": {
+   "suelo": "https://en.wiktionary.org/wiki/floor",
+   "sopi": "https://es.wiktionary.org/wiki/sopi"
+  },
+  "flour": {
+   "chuno": "https://en.wiktionary.org/wiki/flour",
+   "pito": "https://es.wiktionary.org/wiki/pito"
+  },
+  "flu": {
+   "gripola": "https://en.wiktionary.org/wiki/flu"
+  },
+  "food": {
+   "gueish": "https://en.wiktionary.org/wiki/food",
+   "manyé": "https://en.wiktionary.org/wiki/food"
+  },
+  "foot": {
+   "taba": "https://en.wiktionary.org/wiki/foot",
+   "pinrel": "https://es.wiktionary.org/wiki/pinrel"
+  },
+  "friend": {
+   "chochera": "https://en.wiktionary.org/wiki/friend",
+   "cousín": "https://en.wiktionary.org/wiki/buddy",
+   "asere": "https://en.wiktionary.org/wiki/buddy"
+  },
+  "fry": {
+   "fritar": "https://es.wiktionary.org/wiki/fritar"
+  },
+  "fucking": {
+   "pinche": "https://en.wiktionary.org/wiki/fucking",
+   "puto": "https://en.wiktionary.org/wiki/fucking"
+  },
+  "fuel": {
+   "sogato": "https://es.wiktionary.org/wiki/sogato"
+  },
+  "gang": {
+   "gatada": "https://en.wiktionary.org/wiki/gang"
+  },
+  "gasoline": {
+   "bencina": "https://en.wiktionary.org/wiki/gasoline",
+   "nafta": "https://en.wiktionary.org/wiki/gasoline"
+  },
+  "ginger": {
+   "kion": "https://es.wiktionary.org/wiki/kion"
+  },
+  "girl": {
+   "cabra": "https://en.wiktionary.org/wiki/girl",
+   "chamaca": "https://en.wiktionary.org/wiki/girl",
+   "lola": "https://en.wiktionary.org/wiki/girl",
+   "nena": "https://en.wiktionary.org/wiki/girl",
+   "chiquilla": "https://en.wiktionary.org/wiki/girl",
+   "guaina": "https://es.wiktionary.org/wiki/guaina",
+   "chibola": "https://es.wiktionary.org/wiki/chibola",
+   "morrita": "https://es.wiktionary.org/wiki/morrita"
+  },
+  "girlfriend": {
+   "jerma": "https://en.wiktionary.org/wiki/girlfriend",
+   "geba": "https://en.wiktionary.org/wiki/girlfriend",
+   "pai": "https://en.wiktionary.org/wiki/girlfriend",
+   "polola": "https://es.wiktionary.org/wiki/polola"
+  },
+  "glass": {
+   "cristal": "https://en.wiktionary.org/wiki/glass"
+  },
+  "glue": {
+   "pegante": "https://es.wiktionary.org/wiki/pegante",
+   "cascola": "https://es.wiktionary.org/wiki/cascola"
+  },
+  "goalkeeper": {
+   "golero": "https://en.wiktionary.org/wiki/goalkeeper",
+   "portero": "https://en.wiktionary.org/wiki/goalkeeper"
+  },
+  "goat": {
+   "chiva": "https://es.wiktionary.org/wiki/chiva"
+  },
+  "goddamn": {
+   "joroba": "https://es.wiktionary.org/wiki/joroba",
+   "jolín": "https://es.wiktionary.org/wiki/jol%C3%ADn"
+  },
+  "goodbye": {
+   "gudbay": "https://en.wiktionary.org/wiki/goodbye",
+   "agur": "https://es.wiktionary.org/wiki/agur"
+  },
+  "gossip": {
+   "bochinche": "https://en.wiktionary.org/wiki/gossip",
+   "brete": "https://en.wiktionary.org/wiki/gossip",
+   "cahuín": "https://en.wiktionary.org/wiki/gossip",
+   "chambre": "https://en.wiktionary.org/wiki/gossip",
+   "chimento": "https://en.wiktionary.org/wiki/gossip",
+   "chirmol": "https://en.wiktionary.org/wiki/gossip",
+   "cocoa": "https://en.wiktionary.org/wiki/gossip",
+   "copucha": "https://en.wiktionary.org/wiki/gossip",
+   "cotilleo": "https://en.wiktionary.org/wiki/gossip",
+   "cuecho": "https://en.wiktionary.org/wiki/gossip",
+   "argüende": "https://en.wiktionary.org/wiki/gossip",
+   "vinazo": "https://en.wiktionary.org/wiki/gossip",
+   "marujeo": "https://en.wiktionary.org/wiki/gossip",
+   "salseo": "https://en.wiktionary.org/wiki/gossip",
+   "chismorreo": "https://en.wiktionary.org/wiki/gossip"
+  },
+  "gradually": {
+   "de a poco": "https://es.wiktionary.org/wiki/de_a_poco"
+  },
+  "grain": {
+   "yule": "https://en.wiktionary.org/wiki/grain"
+  },
+  "gravel": {
+   "ripio": "https://es.wiktionary.org/wiki/ripio"
+  },
+  "greedy": {
+   "chingo": "https://es.wiktionary.org/wiki/chingo"
+  },
+  "green": {
+   "verdolaga": "https://es.wiktionary.org/wiki/verdolaga"
+  },
+  "guardian": {
+   "calpián": "https://es.wiktionary.org/wiki/calpi%C3%A1n"
+  },
+  "guitar": {
+   "viola": "https://es.wiktionary.org/wiki/viola"
+  },
+  "hall": {
+   "jol": "https://en.wiktionary.org/wiki/hall"
+  },
+  "handsome": {
+   "buenmozo": "https://en.wiktionary.org/wiki/handsome",
+   "encachado": "https://es.wiktionary.org/wiki/encachado"
+  },
+  "hang": {
+   "tildarse": "https://es.wiktionary.org/wiki/tildarse"
+  },
+  "hangover": {
+   "caña": "https://en.wiktionary.org/wiki/hangover",
+   "chaqui": "https://en.wiktionary.org/wiki/hangover",
+   "chuchaqui": "https://en.wiktionary.org/wiki/hangover",
+   "cruda": "https://en.wiktionary.org/wiki/hangover",
+   "goma": "https://en.wiktionary.org/wiki/hangover",
+   "guayabo": "https://en.wiktionary.org/wiki/hangover",
+   "hachazo": "https://en.wiktionary.org/wiki/hangover",
+   "hangover": "https://en.wiktionary.org/wiki/hangover",
+   "perseguidora": "https://en.wiktionary.org/wiki/hangover",
+   "ratón": "https://en.wiktionary.org/wiki/hangover",
+   "goya": "https://en.wiktionary.org/wiki/hangover",
+   "tistapi": "https://en.wiktionary.org/wiki/hangover"
+  },
+  "head": {
+   "shola": "https://en.wiktionary.org/wiki/head",
+   "capocha": "https://es.wiktionary.org/wiki/capocha",
+   "capocheta": "https://es.wiktionary.org/wiki/capocheta",
+   "melón": "https://es.wiktionary.org/wiki/mel%C3%B3n",
+   "bocho": "https://es.wiktionary.org/wiki/bocho",
+   "mitra": "https://es.wiktionary.org/wiki/mitra",
+   "zabiola": "https://es.wiktionary.org/wiki/zabiola",
+   "balero": "https://es.wiktionary.org/wiki/balero",
+   "zabeca": "https://es.wiktionary.org/wiki/zabeca",
+   "chorla": "https://es.wiktionary.org/wiki/chorla",
+   "chirimoya": "https://es.wiktionary.org/wiki/chirimoya",
+   "sabiola": "https://es.wiktionary.org/wiki/sabiola"
+  },
+  "heat": {
+   "calina": "https://es.wiktionary.org/wiki/calina",
+   "lorca": "https://es.wiktionary.org/wiki/lorca"
+  },
+  "herring": {
+   "carabinero": "https://es.wiktionary.org/wiki/carabinero"
+  },
+  "hey": {
+   "hopa": "https://en.wiktionary.org/wiki/hey"
+  },
+  "highway": {
+   "multitrocha": "https://en.wiktionary.org/wiki/highway"
+  },
+  "hit": {
+   "cinchonear": "https://en.wiktionary.org/wiki/hit",
+   "jitear": "https://en.wiktionary.org/wiki/hit",
+   "ñacar": "https://es.wiktionary.org/wiki/%C3%B1acar"
+  },
+  "holiday": {
+   "día festivo": "https://en.wiktionary.org/wiki/holiday",
+   "feriado": "https://en.wiktionary.org/wiki/holiday",
+   "día feriado": "https://en.wiktionary.org/wiki/holiday",
+   "día de fiesta": "https://en.wiktionary.org/wiki/holiday"
+  },
+  "homework": {
+   "deberes": "https://en.wiktionary.org/wiki/homework"
+  },
+  "homosexual": {
+   "colisa": "https://es.wiktionary.org/wiki/colisa",
+   "chimbombo": "https://es.wiktionary.org/wiki/chimbombo",
+   "patuleco": "https://es.wiktionary.org/wiki/patuleco",
+   "brisco": "https://es.wiktionary.org/wiki/brisco",
+   "trolo": "https://es.wiktionary.org/wiki/trolo",
+   "huequito": "https://es.wiktionary.org/wiki/huequito",
+   "tapón": "https://es.wiktionary.org/wiki/tap%C3%B3n",
+   "del otro lado": "https://es.wiktionary.org/wiki/del_otro_lado"
+  },
+  "honestly": {
+   "al chile": "https://es.wiktionary.org/wiki/al_chile",
+   "la neta": "https://es.wiktionary.org/wiki/la_neta"
+  },
+  "horn": {
+   "cacho": "https://en.wiktionary.org/wiki/horn"
+  },
+  "horse": {
+   "tungo": "https://es.wiktionary.org/wiki/tungo"
+  },
+  "hot": {
+   "albando": "https://es.wiktionary.org/wiki/albando"
+  },
+  "house": {
+   "keli": "https://es.wiktionary.org/wiki/keli"
+  },
+  "hunger": {
+   "gusa": "https://en.wiktionary.org/wiki/hunger",
+   "fiaca": "https://en.wiktionary.org/wiki/hunger",
+   "hambrosio": "https://en.wiktionary.org/wiki/hunger",
+   "ragú": "https://es.wiktionary.org/wiki/rag%C3%BA"
+  },
+  "hungry": {
+   "hambroso": "https://en.wiktionary.org/wiki/hungry",
+   "lambuso": "https://es.wiktionary.org/wiki/lambuso",
+   "picar el bagre": "https://es.wiktionary.org/wiki/picar_el_bagre"
+  },
+  "hurry": {
+   "carrerear": "https://es.wiktionary.org/wiki/carrerear",
+   "ponerse los patines": "https://es.wiktionary.org/wiki/ponerse_los_patines"
+  },
+  "identify": {
+   "funar": "https://en.wiktionary.org/wiki/identify"
+  },
+  "ignorant": {
+   "negado": "https://es.wiktionary.org/wiki/negado"
+  },
+  "ignore": {
+   "pichear": "https://es.wiktionary.org/wiki/pichear"
+  },
+  "imagine": {
+   "flashear": "https://en.wiktionary.org/wiki/imagine"
+  },
+  "immediately": {
+   "dealtiro": "https://en.wiktionary.org/wiki/immediately",
+   "ahoritita": "https://es.wiktionary.org/wiki/ahoritita"
+  },
+  "impulse": {
+   "cimbrón": "https://es.wiktionary.org/wiki/cimbr%C3%B3n"
+  },
+  "indicator": {
+   "intermitente": "https://en.wiktionary.org/wiki/indicator",
+   "luz intermitente": "https://en.wiktionary.org/wiki/indicator",
+   "luz de giro": "https://en.wiktionary.org/wiki/indicator",
+   "guiñador": "https://en.wiktionary.org/wiki/indicator",
+   "guiño": "https://en.wiktionary.org/wiki/indicator",
+   "guiñe": "https://en.wiktionary.org/wiki/indicator",
+   "luz direccional": "https://en.wiktionary.org/wiki/indicator"
+  },
+  "indifferent": {
+   "kaigüé": "https://es.wiktionary.org/wiki/kaig%C3%BC%C3%A9",
+   "tiriciento": "https://es.wiktionary.org/wiki/tiriciento"
+  },
+  "infant": {
+   "guagua": "https://en.wiktionary.org/wiki/baby"
+  },
+  "intelligence": {
+   "coca": "https://es.wiktionary.org/wiki/coca",
+   "bocho": "https://es.wiktionary.org/wiki/bocho",
+   "zabiola": "https://es.wiktionary.org/wiki/zabiola",
+   "balero": "https://es.wiktionary.org/wiki/balero",
+   "zabeca": "https://es.wiktionary.org/wiki/zabeca"
+  },
+  "investigate": {
+   "ratonear": "https://es.wiktionary.org/wiki/ratonear"
+  },
+  "investor": {
+   "inversor": "https://en.wiktionary.org/wiki/investor"
+  },
+  "jack": {
+   "crique": "https://es.wiktionary.org/wiki/crique"
+  },
+  "jacket": {
+   "campera": "https://en.wiktionary.org/wiki/jacket",
+   "casaca": "https://en.wiktionary.org/wiki/jacket",
+   "cazadora": "https://en.wiktionary.org/wiki/jacket",
+   "chamarra": "https://en.wiktionary.org/wiki/jacket",
+   "chompa": "https://en.wiktionary.org/wiki/jacket",
+   "chumpa": "https://en.wiktionary.org/wiki/jacket",
+   "jacket": "https://en.wiktionary.org/wiki/jacket",
+   "paltó": "https://en.wiktionary.org/wiki/jacket",
+   "americana": "https://en.wiktionary.org/wiki/jacket",
+   "gabán": "https://en.wiktionary.org/wiki/jacket"
+  },
+  "jealousy": {
+   "achares": "https://en.wiktionary.org/wiki/jealousy"
+  },
+  "jeans": {
+   "mahones": "https://en.wiktionary.org/wiki/jeans",
+   "pantalones de mezclilla": "https://en.wiktionary.org/wiki/jeans",
+   "pitusa": "https://en.wiktionary.org/wiki/jeans",
+   "tejanos": "https://en.wiktionary.org/wiki/jeans"
+  },
+  "jellyfish": {
+   "aguamala": "https://en.wiktionary.org/wiki/jellyfish",
+   "aguaviva": "https://en.wiktionary.org/wiki/jellyfish",
+   "malagua": "https://en.wiktionary.org/wiki/jellyfish"
+  },
+  "job": {
+   "brete": "https://en.wiktionary.org/wiki/job",
+   "camello": "https://en.wiktionary.org/wiki/job",
+   "chamba": "https://en.wiktionary.org/wiki/job",
+   "curro": "https://en.wiktionary.org/wiki/job",
+   "laburo": "https://en.wiktionary.org/wiki/job",
+   "pega": "https://en.wiktionary.org/wiki/job",
+   "talacha": "https://en.wiktionary.org/wiki/job",
+   "cheje": "https://en.wiktionary.org/wiki/job",
+   "jale": "https://en.wiktionary.org/wiki/job"
+  },
+  "juice": {
+   "zumo": "https://en.wiktionary.org/wiki/juice"
+  },
+  "kill": {
+   "piliar": "https://en.wiktionary.org/wiki/kill",
+   "hacer boleta": "https://es.wiktionary.org/wiki/hacer_boleta",
+   "apear": "https://es.wiktionary.org/wiki/apear",
+   "alivianar": "https://es.wiktionary.org/wiki/alivianar",
+   "palmar": "https://es.wiktionary.org/wiki/palmar"
+  },
+  "kind": {
+   "querido": "https://es.wiktionary.org/wiki/querido"
+  },
+  "kindergarten": {
+   "kínder": "https://es.wiktionary.org/wiki/k%C3%ADnder"
+  },
+  "knife": {
+   "naife": "https://es.wiktionary.org/wiki/naife"
+  },
+  "lame": {
+   "zanco": "https://es.wiktionary.org/wiki/zanco"
+  },
+  "laptop": {
+   "lap": "https://en.wiktionary.org/wiki/laptop",
+   "notebook": "https://es.wiktionary.org/wiki/notebook"
+  },
+  "lawn": {
+   "grama": "https://en.wiktionary.org/wiki/lawn",
+   "pasto": "https://en.wiktionary.org/wiki/lawn",
+   "zacate": "https://en.wiktionary.org/wiki/lawn",
+   "gramilla": "https://es.wiktionary.org/wiki/gramilla"
+  },
+  "lawsuit": {
+   "julepe": "https://es.wiktionary.org/wiki/julepe"
+  },
+  "lazy": {
+   "fiacún": "https://en.wiktionary.org/wiki/lazy",
+   "mangazón": "https://en.wiktionary.org/wiki/lazy",
+   "manganzón": "https://es.wiktionary.org/wiki/manganz%C3%B3n",
+   "pajoso": "https://es.wiktionary.org/wiki/pajoso",
+   "kaigüé": "https://es.wiktionary.org/wiki/kaig%C3%BC%C3%A9"
+  },
+  "leg": {
+   "cacha": "https://es.wiktionary.org/wiki/cacha"
+  },
+  "lesbian": {
+   "arepera": "https://es.wiktionary.org/wiki/arepera"
+  },
+  "liar": {
+   "sacamuelas": "https://es.wiktionary.org/wiki/sacamuelas"
+  },
+  "lie": {
+   "cáshpira": "https://en.wiktionary.org/wiki/lie",
+   "ñanga": "https://en.wiktionary.org/wiki/lie",
+   "chaira": "https://en.wiktionary.org/wiki/lie",
+   "guashca": "https://en.wiktionary.org/wiki/lie",
+   "guáshpira": "https://en.wiktionary.org/wiki/lie",
+   "copucha": "https://es.wiktionary.org/wiki/copucha",
+   "chana": "https://es.wiktionary.org/wiki/chana"
+  },
+  "lift": {
+   "elevador": "https://en.wiktionary.org/wiki/lift"
+  },
+  "lighter": {
+   "briquet": "https://en.wiktionary.org/wiki/lighter",
+   "fosforera": "https://en.wiktionary.org/wiki/lighter",
+   "lighter": "https://en.wiktionary.org/wiki/lighter",
+   "mechero": "https://en.wiktionary.org/wiki/lighter",
+   "yesquero": "https://en.wiktionary.org/wiki/lighter"
+  },
+  "likewise": {
+   "con las mismas": "https://en.wiktionary.org/wiki/likewise"
+  },
+  "lime": {
+   "limón": "https://en.wiktionary.org/wiki/lime"
+  },
+  "lipstick": {
+   "bilé": "https://en.wiktionary.org/wiki/lipstick",
+   "bilet": "https://en.wiktionary.org/wiki/lipstick"
+  },
+  "lobster": {
+   "pigua": "https://en.wiktionary.org/wiki/lobster",
+   "llocántaro": "https://en.wiktionary.org/wiki/lobster"
+  },
+  "lock": {
+   "llavín": "https://es.wiktionary.org/wiki/llav%C3%ADn"
+  },
+  "loft": {
+   "tapanco": "https://en.wiktionary.org/wiki/loft"
+  },
+  "lose": {
+   "palmar": "https://es.wiktionary.org/wiki/palmar"
+  },
+  "loud": {
+   "duro": "https://en.wiktionary.org/wiki/loud"
+  },
+  "lover": {
+   "tinieblo": "https://es.wiktionary.org/wiki/tinieblo"
+  },
+  "lunch": {
+   "comida": "https://en.wiktionary.org/wiki/lunch"
+  },
+  "maid": {
+   "asesora del hogar": "https://en.wiktionary.org/wiki/maid",
+   "asistenta": "https://en.wiktionary.org/wiki/maid",
+   "mucama": "https://en.wiktionary.org/wiki/maid",
+   "nana": "https://en.wiktionary.org/wiki/maid",
+   "señora de servicio": "https://en.wiktionary.org/wiki/maid",
+   "cachifa": "https://en.wiktionary.org/wiki/maid",
+   "chacha": "https://en.wiktionary.org/wiki/maid",
+   "cholera": "https://en.wiktionary.org/wiki/maid",
+   "chopa": "https://en.wiktionary.org/wiki/maid",
+   "fregona": "https://en.wiktionary.org/wiki/maid",
+   "gata": "https://en.wiktionary.org/wiki/maid",
+   "muca": "https://en.wiktionary.org/wiki/maid",
+   "nacha": "https://en.wiktionary.org/wiki/maid"
+  },
+  "maize": {
+   "elote": "https://en.wiktionary.org/wiki/maize",
+   "choclo": "https://en.wiktionary.org/wiki/maize",
+   "jojoto": "https://en.wiktionary.org/wiki/maize",
+   "pishinga": "https://en.wiktionary.org/wiki/maize",
+   "gransa": "https://en.wiktionary.org/wiki/maize"
+  },
+  "mall": {
+   "shopping": "https://en.wiktionary.org/wiki/mall"
+  },
+  "manage": {
+   "gerentear": "https://en.wiktionary.org/wiki/manage"
+  },
+  "management": {
+   "gerenteo": "https://en.wiktionary.org/wiki/management"
+  },
+  "maple": {
+   "maple": "https://en.wiktionary.org/wiki/maple"
+  },
+  "marijuana": {
+   "bayer": "https://en.wiktionary.org/wiki/marijuana",
+   "monte": "https://es.wiktionary.org/wiki/monte",
+   "mota": "https://es.wiktionary.org/wiki/mota",
+   "moña": "https://es.wiktionary.org/wiki/mo%C3%B1a"
+  },
+  "marketing": {
+   "marketineo": "https://en.wiktionary.org/wiki/marketing"
+  },
+  "marry": {
+   "desbarrancarse": "https://es.wiktionary.org/wiki/desbarrancarse"
+  },
+  "mask": {
+   "barbijo": "https://es.wiktionary.org/wiki/barbijo",
+   "tapaboca": "https://es.wiktionary.org/wiki/tapaboca"
+  },
+  "mason": {
+   "albañel": "https://es.wiktionary.org/wiki/alba%C3%B1el"
+  },
+  "master": {
+   "magíster": "https://es.wiktionary.org/wiki/mag%C3%ADster"
+  },
+  "masturbate": {
+   "chaquetearse": "https://es.wiktionary.org/wiki/chaquetearse"
+  },
+  "masturbation": {
+   "pajazo": "https://es.wiktionary.org/wiki/pajazo"
+  },
+  "match": {
+   "velilla": "https://en.wiktionary.org/wiki/match"
+  },
+  "mayor": {
+   "intendente": "https://en.wiktionary.org/wiki/mayor",
+   "presidente municipal": "https://en.wiktionary.org/wiki/mayor",
+   "síndico": "https://en.wiktionary.org/wiki/mayor",
+   "síndica": "https://en.wiktionary.org/wiki/mayor"
+  },
+  "mess": {
+   "samplegorio": "https://en.wiktionary.org/wiki/mess"
+  },
+  "milestone": {
+   "pirca": "https://es.wiktionary.org/wiki/pirca"
+  },
+  "milk": {
+   "milk": "https://en.wiktionary.org/wiki/milk"
+  },
+  "misery": {
+   "chiquitaje": "https://es.wiktionary.org/wiki/chiquitaje"
+  },
+  "mix": {
+   "mesturar": "https://es.wiktionary.org/wiki/mesturar"
+  },
+  "mobile-phone": {
+   "móvil": "https://en.wiktionary.org/wiki/mobile_phone"
+  },
+  "money": {
+   "cobres": "https://en.wiktionary.org/wiki/money",
+   "lana": "https://en.wiktionary.org/wiki/money",
+   "pasta": "https://en.wiktionary.org/wiki/money",
+   "pisto": "https://en.wiktionary.org/wiki/money",
+   "real": "https://en.wiktionary.org/wiki/money",
+   "menega": "https://es.wiktionary.org/wiki/menega",
+   "feria": "https://es.wiktionary.org/wiki/feria",
+   "chapa": "https://es.wiktionary.org/wiki/chapa",
+   "pela": "https://es.wiktionary.org/wiki/pela",
+   "tarasca": "https://es.wiktionary.org/wiki/tarasca",
+   "marmaja": "https://es.wiktionary.org/wiki/marmaja",
+   "rolas": "https://es.wiktionary.org/wiki/rolas",
+   "teca": "https://es.wiktionary.org/wiki/teca",
+   "tuco": "https://es.wiktionary.org/wiki/tuco",
+   "maracandacas": "https://es.wiktionary.org/wiki/maracandacas"
+  },
+  "monkey": {
+   "chango": "https://en.wiktionary.org/wiki/monkey",
+   "mico": "https://en.wiktionary.org/wiki/monkey"
+  },
+  "mop": {
+   "coleto": "https://en.wiktionary.org/wiki/mop",
+   "fregona": "https://en.wiktionary.org/wiki/mop",
+   "lampazo": "https://en.wiktionary.org/wiki/mop",
+   "mapo": "https://en.wiktionary.org/wiki/mop",
+   "mechudo": "https://en.wiktionary.org/wiki/mop",
+   "mocho": "https://en.wiktionary.org/wiki/mop",
+   "mopa": "https://en.wiktionary.org/wiki/mop",
+   "palo de trapear": "https://en.wiktionary.org/wiki/mop",
+   "suape": "https://en.wiktionary.org/wiki/mop",
+   "trapeador": "https://en.wiktionary.org/wiki/mop",
+   "trapero": "https://en.wiktionary.org/wiki/mop",
+   "palopiso": "https://en.wiktionary.org/wiki/mop",
+   "bruja": "https://es.wiktionary.org/wiki/bruja"
+  },
+  "motherfucker": {
+   "cerdo": "https://en.wiktionary.org/wiki/motherfucker",
+   "cabronazo": "https://en.wiktionary.org/wiki/motherfucker"
+  },
+  "motorcycle": {
+   "motor": "https://en.wiktionary.org/wiki/motorcycle",
+   "motora": "https://en.wiktionary.org/wiki/motorcycle"
+  },
+  "mouth": {
+   "busa": "https://en.wiktionary.org/wiki/mouth",
+   "buchaca": "https://es.wiktionary.org/wiki/buchaca"
+  },
+  "mud": {
+   "charco": "https://es.wiktionary.org/wiki/charco"
+  },
+  "mustard": {
+   "savora": "https://es.wiktionary.org/wiki/savora"
+  },
+  "naked": {
+   "llucho": "https://en.wiktionary.org/wiki/naked"
+  },
+  "nap": {
+   "siestación": "https://es.wiktionary.org/wiki/siestaci%C3%B3n",
+   "sogato": "https://es.wiktionary.org/wiki/sogato"
+  },
+  "naughty": {
+   "malevo": "https://es.wiktionary.org/wiki/malevo"
+  },
+  "neighborhood": {
+   "barrunto": "https://es.wiktionary.org/wiki/barrunto",
+   "rioba": "https://es.wiktionary.org/wiki/rioba"
+  },
+  "nervous": {
+   "fosforito": "https://es.wiktionary.org/wiki/fosforito"
+  },
+  "nice": {
+   "paja": "https://en.wiktionary.org/wiki/nice",
+   "chulisnais": "https://en.wiktionary.org/wiki/nice"
+  },
+  "nickname": {
+   "chapa": "https://en.wiktionary.org/wiki/nickname"
+  },
+  "night": {
+   "cheno": "https://en.wiktionary.org/wiki/night"
+  },
+  "nude": {
+   "pelado": "https://es.wiktionary.org/wiki/pelado"
+  },
+  "objection": {
+   "protesto": "https://en.wiktionary.org/wiki/objection"
+  },
+  "observe": {
+   "najusar": "https://es.wiktionary.org/wiki/najusar"
+  },
+  "orange-q13191": {
+   "china": "https://en.wiktionary.org/wiki/orange"
+  },
+  "orange-q39338": {
+   "naranjado": "https://en.wiktionary.org/wiki/orange"
+  },
+  "orphan": {
+   "huaccho": "https://en.wiktionary.org/wiki/orphan",
+   "moto": "https://es.wiktionary.org/wiki/moto"
+  },
+  "outside": {
+   "arafue": "https://es.wiktionary.org/wiki/arafue"
+  },
+  "owl": {
+   "tecolote": "https://en.wiktionary.org/wiki/owl",
+   "mochuelo": "https://en.wiktionary.org/wiki/owl",
+   "autillo": "https://en.wiktionary.org/wiki/owl",
+   "cárabo": "https://en.wiktionary.org/wiki/owl",
+   "cuco": "https://en.wiktionary.org/wiki/owl",
+   "sijú cotunto": "https://en.wiktionary.org/wiki/owl",
+   "caburé": "https://en.wiktionary.org/wiki/owl",
+   "chuncho": "https://en.wiktionary.org/wiki/owl",
+   "anteojo": "https://en.wiktionary.org/wiki/owl",
+   "tucúquere": "https://en.wiktionary.org/wiki/owl"
+  },
+  "package": {
+   "kete": "https://en.wiktionary.org/wiki/package"
+  },
+  "pale": {
+   "descuajilotado": "https://es.wiktionary.org/wiki/descuajilotado"
+  },
+  "palm": {
+   "palmera": "https://es.wiktionary.org/wiki/palmera"
+  },
+  "pancake": {
+   "hot cake": "https://en.wiktionary.org/wiki/pancake",
+   "pancake": "https://en.wiktionary.org/wiki/pancake",
+   "panqueca": "https://en.wiktionary.org/wiki/pancake",
+   "panqueque": "https://en.wiktionary.org/wiki/pancake",
+   "tortita": "https://en.wiktionary.org/wiki/pancake"
+  },
+  "partner": {
+   "partner": "https://en.wiktionary.org/wiki/partner"
+  },
+  "party": {
+   "carrete": "https://es.wiktionary.org/wiki/carrete"
+  },
+  "path": {
+   "pica": "https://es.wiktionary.org/wiki/pica"
+  },
+  "pay": {
+   "cashquear": "https://en.wiktionary.org/wiki/pay",
+   "garpar": "https://es.wiktionary.org/wiki/garpar"
+  },
+  "pea": {
+   "alverja": "https://en.wiktionary.org/wiki/pea",
+   "chícharo": "https://en.wiktionary.org/wiki/pea",
+   "pésol": "https://en.wiktionary.org/wiki/pea",
+   "petit pois": "https://en.wiktionary.org/wiki/pea"
+  },
+  "peach": {
+   "melocotón": "https://en.wiktionary.org/wiki/peach"
+  },
+  "peanut": {
+   "cacahuate": "https://en.wiktionary.org/wiki/peanut",
+   "cacahuete": "https://en.wiktionary.org/wiki/peanut"
+  },
+  "pee": {
+   "uixar": "https://en.wiktionary.org/wiki/pee",
+   "pishar": "https://en.wiktionary.org/wiki/pee"
+  },
+  "pen": {
+   "esfero": "https://es.wiktionary.org/wiki/esfero"
+  },
+  "penis": {
+   "polla": "https://en.wiktionary.org/wiki/penis",
+   "pija": "https://en.wiktionary.org/wiki/penis",
+   "tranca": "https://en.wiktionary.org/wiki/penis",
+   "verga": "https://en.wiktionary.org/wiki/penis",
+   "garcha": "https://en.wiktionary.org/wiki/penis",
+   "pindonga": "https://en.wiktionary.org/wiki/penis",
+   "pinchila": "https://en.wiktionary.org/wiki/penis",
+   "pitulín": "https://en.wiktionary.org/wiki/penis",
+   "pishilín": "https://en.wiktionary.org/wiki/penis",
+   "choclo": "https://es.wiktionary.org/wiki/choclo",
+   "cola": "https://es.wiktionary.org/wiki/cola",
+   "fideo": "https://es.wiktionary.org/wiki/fideo",
+   "matraca": "https://es.wiktionary.org/wiki/matraca",
+   "pelado": "https://es.wiktionary.org/wiki/pelado",
+   "sogán": "https://es.wiktionary.org/wiki/sog%C3%A1n",
+   "poronga": "https://es.wiktionary.org/wiki/poronga",
+   "chunche": "https://es.wiktionary.org/wiki/chunche",
+   "guarisnaque": "https://es.wiktionary.org/wiki/guarisnaque",
+   "nepe": "https://es.wiktionary.org/wiki/nepe",
+   "chino tuerto": "https://es.wiktionary.org/wiki/chino_tuerto"
+  },
+  "petty": {
+   "cagón": "https://es.wiktionary.org/wiki/cag%C3%B3n",
+   "lépero": "https://es.wiktionary.org/wiki/l%C3%A9pero",
+   "chichipato": "https://es.wiktionary.org/wiki/chichipato"
+  },
+  "pig": {
+   "chancho": "https://en.wiktionary.org/wiki/pig",
+   "chon": "https://en.wiktionary.org/wiki/pig",
+   "coche": "https://en.wiktionary.org/wiki/pig",
+   "cochi": "https://en.wiktionary.org/wiki/pig",
+   "cochín": "https://en.wiktionary.org/wiki/pig",
+   "cochino": "https://en.wiktionary.org/wiki/pig",
+   "cocho": "https://en.wiktionary.org/wiki/pig",
+   "gocho": "https://en.wiktionary.org/wiki/pig",
+   "gorrino": "https://en.wiktionary.org/wiki/pig",
+   "guarro": "https://en.wiktionary.org/wiki/pig",
+   "marrano": "https://en.wiktionary.org/wiki/pig",
+   "puerco": "https://en.wiktionary.org/wiki/pig",
+   "tocino": "https://en.wiktionary.org/wiki/pig",
+   "tunco": "https://en.wiktionary.org/wiki/pig",
+   "cuchi": "https://es.wiktionary.org/wiki/cuchi",
+   "sancho": "https://es.wiktionary.org/wiki/sancho"
+  },
+  "pinch": {
+   "peñiscar": "https://en.wiktionary.org/wiki/pinch",
+   "peñizcar": "https://es.wiktionary.org/wiki/pe%C3%B1izcar"
+  },
+  "pink": {
+   "cariaco": "https://en.wiktionary.org/wiki/pink"
+  },
+  "pipe": {
+   "ñoca": "https://es.wiktionary.org/wiki/%C3%B1oca"
+  },
+  "pitchfork": {
+   "horqueta": "https://es.wiktionary.org/wiki/horqueta"
+  },
+  "pizza": {
+   "zapi": "https://es.wiktionary.org/wiki/zapi"
+  },
+  "please": {
+   "porfi": "https://en.wiktionary.org/wiki/please"
+  },
+  "plug": {
+   "plug": "https://en.wiktionary.org/wiki/plug"
+  },
+  "plum": {
+   "guindón": "https://en.wiktionary.org/wiki/plum"
+  },
+  "pocket": {
+   "bolsa": "https://en.wiktionary.org/wiki/pocket"
+  },
+  "points": {
+   "suiche": "https://en.wiktionary.org/wiki/points"
+  },
+  "police": {
+   "tombería": "https://en.wiktionary.org/wiki/police"
+  },
+  "police-officer": {
+   "pitufo": "https://en.wiktionary.org/wiki/cop",
+   "pitufa": "https://en.wiktionary.org/wiki/cop",
+   "picoleto": "https://en.wiktionary.org/wiki/cop",
+   "shafo": "https://en.wiktionary.org/wiki/cop"
+  },
+  "pond": {
+   "cocha": "https://es.wiktionary.org/wiki/cocha"
+  },
+  "poor": {
+   "mishio": "https://en.wiktionary.org/wiki/poor"
+  },
+  "popcorn": {
+   "palomitas de maíz": "https://en.wiktionary.org/wiki/popcorn",
+   "cabritas": "https://en.wiktionary.org/wiki/popcorn",
+   "cancha": "https://en.wiktionary.org/wiki/popcorn",
+   "canchita": "https://en.wiktionary.org/wiki/popcorn",
+   "canguil": "https://en.wiktionary.org/wiki/popcorn",
+   "cotufas": "https://en.wiktionary.org/wiki/popcorn",
+   "crispetas": "https://en.wiktionary.org/wiki/popcorn",
+   "esquites": "https://en.wiktionary.org/wiki/popcorn",
+   "gallitos": "https://en.wiktionary.org/wiki/popcorn",
+   "maíz pira": "https://en.wiktionary.org/wiki/popcorn",
+   "millos": "https://en.wiktionary.org/wiki/popcorn",
+   "pipocas": "https://en.wiktionary.org/wiki/popcorn",
+   "pochoclos": "https://en.wiktionary.org/wiki/popcorn",
+   "pop": "https://en.wiktionary.org/wiki/popcorn",
+   "popcorn": "https://en.wiktionary.org/wiki/popcorn",
+   "poporopos": "https://en.wiktionary.org/wiki/popcorn",
+   "pororó": "https://en.wiktionary.org/wiki/popcorn",
+   "pururú": "https://en.wiktionary.org/wiki/popcorn",
+   "rosetas maiceras": "https://en.wiktionary.org/wiki/popcorn",
+   "rositas de maíz": "https://en.wiktionary.org/wiki/popcorn",
+   "tostón": "https://en.wiktionary.org/wiki/popcorn",
+   "pochocho": "https://es.wiktionary.org/wiki/pochocho"
+  },
+  "pork": {
+   "matagón": "https://en.wiktionary.org/wiki/pork"
+  },
+  "potato": {
+   "patata": "https://en.wiktionary.org/wiki/potato"
+  },
+  "pound": {
+   "almohadilla": "https://es.wiktionary.org/wiki/almohadilla"
+  },
+  "poverty": {
+   "mishiadura": "https://en.wiktionary.org/wiki/poverty"
+  },
+  "prank": {
+   "cabuleo": "https://en.wiktionary.org/wiki/prank"
+  },
+  "precious": {
+   "pechocho": "https://es.wiktionary.org/wiki/pechocho"
+  },
+  "prepare": {
+   "acondicionar": "https://es.wiktionary.org/wiki/acondicionar"
+  },
+  "priest": {
+   "abad": "https://es.wiktionary.org/wiki/abad"
+  },
+  "prison": {
+   "talego": "https://en.wiktionary.org/wiki/prison"
+  },
+  "prisoner": {
+   "sopre": "https://es.wiktionary.org/wiki/sopre"
+  },
+  "problem": {
+   "bronca": "https://en.wiktionary.org/wiki/problem"
+  },
+  "professional": {
+   "profesionista": "https://en.wiktionary.org/wiki/professional"
+  },
+  "program": {
+   "balotario": "https://en.wiktionary.org/wiki/program"
+  },
+  "protest": {
+   "protestadera": "https://en.wiktionary.org/wiki/protest"
+  },
+  "pull": {
+   "chejear": "https://en.wiktionary.org/wiki/pull",
+   "tractar": "https://en.wiktionary.org/wiki/pull"
+  },
+  "pumpkin": {
+   "zapallo": "https://es.wiktionary.org/wiki/zapallo"
+  },
+  "punch": {
+   "trompada": "https://es.wiktionary.org/wiki/trompada",
+   "cuete": "https://es.wiktionary.org/wiki/cuete",
+   "cato": "https://es.wiktionary.org/wiki/cato",
+   "meco": "https://es.wiktionary.org/wiki/meco",
+   "mangazo": "https://es.wiktionary.org/wiki/mangazo"
+  },
+  "punishment": {
+   "julepe": "https://es.wiktionary.org/wiki/julepe"
+  },
+  "puppet": {
+   "carpero": "https://es.wiktionary.org/wiki/carpero"
+  },
+  "push": {
+   "embutiar": "https://en.wiktionary.org/wiki/push"
+  },
+  "quantum": {
+   "quantum": "https://en.wiktionary.org/wiki/quantum",
+   "quántum": "https://en.wiktionary.org/wiki/quantum"
+  },
+  "razor": {
+   "yen": "https://en.wiktionary.org/wiki/razor"
+  },
+  "referee": {
+   "réferi": "https://es.wiktionary.org/wiki/r%C3%A9feri"
+  },
+  "refrigerator": {
+   "frigorífico": "https://en.wiktionary.org/wiki/refrigerator",
+   "heladera": "https://en.wiktionary.org/wiki/refrigerator",
+   "nevera": "https://en.wiktionary.org/wiki/refrigerator",
+   "refrigeradora": "https://en.wiktionary.org/wiki/refrigerator",
+   "frío": "https://en.wiktionary.org/wiki/refrigerator"
+  },
+  "report": {
+   "reportazgo": "https://en.wiktionary.org/wiki/report"
+  },
+  "research": {
+   "enquisa": "https://en.wiktionary.org/wiki/research"
+  },
+  "reservoir": {
+   "pantano": "https://en.wiktionary.org/wiki/reservoir"
+  },
+  "resist": {
+   "trancar": "https://es.wiktionary.org/wiki/trancar"
+  },
+  "ride": {
+   "raitear": "https://en.wiktionary.org/wiki/ride"
+  },
+  "rifle": {
+   "calibre": "https://es.wiktionary.org/wiki/calibre"
+  },
+  "ring": {
+   "aro": "https://es.wiktionary.org/wiki/aro"
+  },
+  "riot": {
+   "canyengue": "https://es.wiktionary.org/wiki/canyengue"
+  },
+  "robber": {
+   "shacador": "https://en.wiktionary.org/wiki/robber"
+  },
+  "robbery": {
+   "shacamento": "https://en.wiktionary.org/wiki/robbery"
+  },
+  "rod": {
+   "rolo": "https://es.wiktionary.org/wiki/rolo"
+  },
+  "roll": {
+   "rolear": "https://en.wiktionary.org/wiki/roll"
+  },
+  "room": {
+   "paraqué": "https://en.wiktionary.org/wiki/room",
+   "pieza": "https://es.wiktionary.org/wiki/pieza"
+  },
+  "sack": {
+   "shigra": "https://en.wiktionary.org/wiki/sack"
+  },
+  "safety": {
+   "asegureña": "https://en.wiktionary.org/wiki/safety"
+  },
+  "sailor": {
+   "maringote": "https://es.wiktionary.org/wiki/maringote"
+  },
+  "sandwich": {
+   "sánduche": "https://en.wiktionary.org/wiki/sandwich",
+   "sánguche": "https://en.wiktionary.org/wiki/sandwich",
+   "torta": "https://en.wiktionary.org/wiki/sandwich",
+   "bocadillo": "https://en.wiktionary.org/wiki/sandwich",
+   "bocata": "https://en.wiktionary.org/wiki/sandwich",
+   "friquitaqui": "https://en.wiktionary.org/wiki/sandwich"
+  },
+  "sausage": {
+   "hot dog": "https://es.wiktionary.org/wiki/hot_dog"
+  },
+  "scandal": {
+   "cuática": "https://es.wiktionary.org/wiki/cu%C3%A1tica",
+   "roche": "https://es.wiktionary.org/wiki/roche"
+  },
+  "scare": {
+   "meter cuco": "https://es.wiktionary.org/wiki/meter_cuco"
+  },
+  "second-person-plural": {
+   "ustedes": "https://en.wiktionary.org/wiki/you"
+  },
+  "secretly": {
+   "caleta": "https://en.wiktionary.org/wiki/secretly"
+  },
+  "security": {
+   "asegureña": "https://en.wiktionary.org/wiki/security"
+  },
+  "separate": {
+   "cisionar": "https://en.wiktionary.org/wiki/separate"
+  },
+  "september": {
+   "setiembre": "https://en.wiktionary.org/wiki/September"
+  },
+  "sewing-needle": {
+   "yawri": "https://en.wiktionary.org/wiki/needle"
+  },
+  "shave": {
+   "resurar": "https://en.wiktionary.org/wiki/shave",
+   "pelonear": "https://es.wiktionary.org/wiki/pelonear",
+   "calvear": "https://es.wiktionary.org/wiki/calvear"
+  },
+  "sheer": {
+   "cuico": "https://es.wiktionary.org/wiki/cuico",
+   "tiriciado": "https://es.wiktionary.org/wiki/tiriciado"
+  },
+  "shirt": {
+   "chema": "https://en.wiktionary.org/wiki/shirt"
+  },
+  "shit": {
+   "miéchica": "https://es.wiktionary.org/wiki/mi%C3%A9chica"
+  },
+  "shoe": {
+   "taba": "https://en.wiktionary.org/wiki/shoe",
+   "timbo": "https://es.wiktionary.org/wiki/timbo"
+  },
+  "shoot": {
+   "chejear": "https://en.wiktionary.org/wiki/shoot"
+  },
+  "shot": {
+   "cariotazo": "https://en.wiktionary.org/wiki/shot"
+  },
+  "shotgun": {
+   "trabuco": "https://es.wiktionary.org/wiki/trabuco"
+  },
+  "shrimp": {
+   "chacalín": "https://en.wiktionary.org/wiki/shrimp",
+   "esguila": "https://en.wiktionary.org/wiki/shrimp",
+   "gamba": "https://es.wiktionary.org/wiki/gamba"
+  },
+  "sidewalk": {
+   "banqueta": "https://es.wiktionary.org/wiki/banqueta"
+  },
+  "sir": {
+   "ñorse": "https://es.wiktionary.org/wiki/%C3%B1orse"
+  },
+  "skirt": {
+   "enaguas": "https://en.wiktionary.org/wiki/skirt",
+   "pollera": "https://en.wiktionary.org/wiki/skirt",
+   "saya": "https://en.wiktionary.org/wiki/skirt"
+  },
+  "slap": {
+   "cachete": "https://es.wiktionary.org/wiki/cachete"
+  },
+  "slim": {
+   "fosforito": "https://es.wiktionary.org/wiki/fosforito"
+  },
+  "slip": {
+   "escullir": "https://es.wiktionary.org/wiki/escullir"
+  },
+  "smoke": {
+   "jumo": "https://en.wiktionary.org/wiki/smoke"
+  },
+  "smoked": {
+   "ajumado": "https://en.wiktionary.org/wiki/smoked"
+  },
+  "smooth": {
+   "glaxo": "https://en.wiktionary.org/wiki/smooth"
+  },
+  "snack": {
+   "botana": "https://en.wiktionary.org/wiki/snack",
+   "refacción": "https://en.wiktionary.org/wiki/snack",
+   "bala fría": "https://en.wiktionary.org/wiki/snack",
+   "entierro": "https://es.wiktionary.org/wiki/entierro"
+  },
+  "snake": {
+   "víbora": "https://en.wiktionary.org/wiki/snake"
+  },
+  "sneaker": {
+   "popi": "https://en.wiktionary.org/wiki/sneaker"
+  },
+  "sober": {
+   "seco": "https://es.wiktionary.org/wiki/seco"
+  },
+  "soccer": {
+   "pambol": "https://en.wiktionary.org/wiki/soccer"
+  },
+  "sock": {
+   "media": "https://en.wiktionary.org/wiki/sock"
+  },
+  "soda": {
+   "soda": "https://en.wiktionary.org/wiki/soda",
+   "refresco": "https://en.wiktionary.org/wiki/soda",
+   "casera": "https://en.wiktionary.org/wiki/soda",
+   "chesco": "https://en.wiktionary.org/wiki/soda",
+   "cola": "https://en.wiktionary.org/wiki/soda",
+   "fresco": "https://en.wiktionary.org/wiki/soda"
+  },
+  "sofa": {
+   "sillón": "https://en.wiktionary.org/wiki/sofa"
+  },
+  "speaker": {
+   "magnavoz": "https://en.wiktionary.org/wiki/speaker",
+   "parlante": "https://es.wiktionary.org/wiki/parlante"
+  },
+  "spell": {
+   "gualicho": "https://es.wiktionary.org/wiki/gualicho"
+  },
+  "spirit": {
+   "luá": "https://en.wiktionary.org/wiki/spirit"
+  },
+  "spoil": {
+   "refundir": "https://es.wiktionary.org/wiki/refundir"
+  },
+  "spoke": {
+   "ray": "https://en.wiktionary.org/wiki/spoke"
+  },
+  "squad": {
+   "iwia": "https://en.wiktionary.org/wiki/squad"
+  },
+  "square": {
+   "zanahorio": "https://en.wiktionary.org/wiki/square"
+  },
+  "squirrel": {
+   "ardita": "https://es.wiktionary.org/wiki/ardita"
+  },
+  "stamp": {
+   "timbre": "https://es.wiktionary.org/wiki/timbre"
+  },
+  "steak": {
+   "bife": "https://es.wiktionary.org/wiki/bife"
+  },
+  "steal": {
+   "shacar": "https://en.wiktionary.org/wiki/steal",
+   "fachar": "https://en.wiktionary.org/wiki/steal",
+   "chorar": "https://es.wiktionary.org/wiki/chorar",
+   "mangar": "https://es.wiktionary.org/wiki/mangar",
+   "chorizar": "https://es.wiktionary.org/wiki/chorizar"
+  },
+  "stepmother": {
+   "tía": "https://es.wiktionary.org/wiki/t%C3%ADa",
+   "ñeñe": "https://es.wiktionary.org/wiki/%C3%B1e%C3%B1e"
+  },
+  "stitch": {
+   "cimbrón": "https://es.wiktionary.org/wiki/cimbr%C3%B3n"
+  },
+  "storm": {
+   "mangazo": "https://es.wiktionary.org/wiki/mangazo"
+  },
+  "straw": {
+   "popote": "https://es.wiktionary.org/wiki/popote"
+  },
+  "strawberry": {
+   "frutilla": "https://en.wiktionary.org/wiki/strawberry"
+  },
+  "student": {
+   "escuelero": "https://es.wiktionary.org/wiki/escuelero"
+  },
+  "subway": {
+   "subte": "https://en.wiktionary.org/wiki/subway",
+   "subterráneo": "https://es.wiktionary.org/wiki/subterr%C3%A1neo"
+  },
+  "suffer": {
+   "morfarse": "https://es.wiktionary.org/wiki/morfarse"
+  },
+  "sugar": {
+   "mishqui": "https://en.wiktionary.org/wiki/sugar"
+  },
+  "supper": {
+   "resopón": "https://en.wiktionary.org/wiki/supper"
+  },
+  "swamp": {
+   "popal": "https://en.wiktionary.org/wiki/swamp"
+  },
+  "sweat": {
+   "jumpi": "https://en.wiktionary.org/wiki/sweat"
+  },
+  "sweater": {
+   "chaleco": "https://en.wiktionary.org/wiki/sweater",
+   "buzo": "https://en.wiktionary.org/wiki/sweater",
+   "chomba": "https://en.wiktionary.org/wiki/sweater",
+   "chompa": "https://en.wiktionary.org/wiki/sweater",
+   "pulóver": "https://en.wiktionary.org/wiki/sweater",
+   "sueta": "https://en.wiktionary.org/wiki/sweater"
+  },
+  "sweet": {
+   "confite": "https://en.wiktionary.org/wiki/sweet"
+  },
+  "swimsuit": {
+   "ropa de baño": "https://en.wiktionary.org/wiki/swimsuit",
+   "calzoneta": "https://en.wiktionary.org/wiki/swimsuit",
+   "calzón de baño": "https://en.wiktionary.org/wiki/swimsuit",
+   "malla": "https://en.wiktionary.org/wiki/swimsuit",
+   "vestido de baño": "https://en.wiktionary.org/wiki/swimsuit"
+  },
+  "swing": {
+   "fuin fuan": "https://en.wiktionary.org/wiki/swing",
+   "hamaca": "https://es.wiktionary.org/wiki/hamaca"
+  },
+  "switch": {
+   "chucho": "https://es.wiktionary.org/wiki/chucho"
+  },
+  "t-shirt": {
+   "chema": "https://en.wiktionary.org/wiki/T-shirt",
+   "franela": "https://en.wiktionary.org/wiki/T-shirt",
+   "playera": "https://en.wiktionary.org/wiki/T-shirt",
+   "polo": "https://en.wiktionary.org/wiki/T-shirt",
+   "polera": "https://en.wiktionary.org/wiki/T-shirt",
+   "pulóver": "https://en.wiktionary.org/wiki/T-shirt",
+   "remera": "https://en.wiktionary.org/wiki/T-shirt",
+   "suéter": "https://en.wiktionary.org/wiki/T-shirt",
+   "T-shirt": "https://en.wiktionary.org/wiki/T-shirt"
+  },
+  "table-salt": {
+   "salecita": "https://en.wiktionary.org/wiki/salt"
+  },
+  "tank": {
+   "yogo": "https://en.wiktionary.org/wiki/tank"
+  },
+  "taxi": {
+   "taxímetro": "https://en.wiktionary.org/wiki/taxi",
+   "libre": "https://en.wiktionary.org/wiki/taxi"
+  },
+  "teenager": {
+   "puberto": "https://en.wiktionary.org/wiki/teenager"
+  },
+  "telescope": {
+   "largavista": "https://es.wiktionary.org/wiki/largavista",
+   "largavistas": "https://es.wiktionary.org/wiki/largavistas"
+  },
+  "theft": {
+   "shacamento": "https://en.wiktionary.org/wiki/theft"
+  },
+  "thief": {
+   "shacador": "https://en.wiktionary.org/wiki/thief",
+   "chorifaite": "https://en.wiktionary.org/wiki/thief",
+   "chorizo": "https://es.wiktionary.org/wiki/chorizo"
+  },
+  "thigh": {
+   "tuto": "https://en.wiktionary.org/wiki/thigh",
+   "trutro": "https://es.wiktionary.org/wiki/trutro"
+  },
+  "thing": {
+   "volancheje": "https://en.wiktionary.org/wiki/thing",
+   "volancheque": "https://en.wiktionary.org/wiki/thing",
+   "volanchete": "https://en.wiktionary.org/wiki/thing",
+   "bolado": "https://es.wiktionary.org/wiki/bolado"
+  },
+  "thriller": {
+   "tríler": "https://en.wiktionary.org/wiki/thriller"
+  },
+  "thug": {
+   "bastonero": "https://es.wiktionary.org/wiki/bastonero"
+  },
+  "tie": {
+   "ratiar": "https://en.wiktionary.org/wiki/tie",
+   "chipar": "https://es.wiktionary.org/wiki/chipar"
+  },
+  "tiger": {
+   "tíguere": "https://es.wiktionary.org/wiki/t%C3%ADguere"
+  },
+  "tiny": {
+   "chingo": "https://es.wiktionary.org/wiki/chingo"
+  },
+  "tip": {
+   "yapadura": "https://en.wiktionary.org/wiki/tip"
+  },
+  "tired": {
+   "jarto": "https://es.wiktionary.org/wiki/jarto"
+  },
+  "toilet": {
+   "servicio": "https://en.wiktionary.org/wiki/toilet",
+   "excusado": "https://en.wiktionary.org/wiki/toilet",
+   "sanitario": "https://en.wiktionary.org/wiki/toilet",
+   "poceta": "https://en.wiktionary.org/wiki/toilet",
+   "taza del baño": "https://en.wiktionary.org/wiki/toilet"
+  },
+  "topic": {
+   "talla": "https://es.wiktionary.org/wiki/talla"
+  },
+  "torpedo": {
+   "temblador": "https://es.wiktionary.org/wiki/temblador"
+  },
+  "touch": {
+   "tactar": "https://en.wiktionary.org/wiki/touch"
+  },
+  "towel": {
+   "paño": "https://es.wiktionary.org/wiki/pa%C3%B1o"
+  },
+  "toy": {
+   "chiche": "https://es.wiktionary.org/wiki/chiche"
+  },
+  "trailer": {
+   "tractomula": "https://es.wiktionary.org/wiki/tractomula"
+  },
+  "travel": {
+   "rolear": "https://en.wiktionary.org/wiki/travel"
+  },
+  "tray": {
+   "charola": "https://en.wiktionary.org/wiki/tray"
+  },
+  "treason": {
+   "malinchismo": "https://es.wiktionary.org/wiki/malinchismo"
+  },
+  "trial": {
+   "cotejo": "https://en.wiktionary.org/wiki/trial"
+  },
+  "trip": {
+   "saltito": "https://en.wiktionary.org/wiki/trip"
+  },
+  "troll": {
+   "bodeguero": "https://en.wiktionary.org/wiki/troll"
+  },
+  "truck": {
+   "troca": "https://es.wiktionary.org/wiki/troca",
+   "mionca": "https://es.wiktionary.org/wiki/mionca"
+  },
+  "truth": {
+   "posta": "https://es.wiktionary.org/wiki/posta",
+   "neta": "https://es.wiktionary.org/wiki/neta",
+   "chipé": "https://es.wiktionary.org/wiki/chip%C3%A9"
+  },
+  "turkey": {
+   "chompipe": "https://en.wiktionary.org/wiki/turkey",
+   "chumpe": "https://en.wiktionary.org/wiki/turkey",
+   "cócono": "https://en.wiktionary.org/wiki/turkey",
+   "guanajo": "https://en.wiktionary.org/wiki/turkey",
+   "pisco": "https://en.wiktionary.org/wiki/turkey",
+   "pípila": "https://en.wiktionary.org/wiki/turkey",
+   "güíjolo": "https://en.wiktionary.org/wiki/turkey",
+   "guajolote": "https://es.wiktionary.org/wiki/guajolote",
+   "chumpipe": "https://es.wiktionary.org/wiki/chumpipe",
+   "mulito": "https://es.wiktionary.org/wiki/mulito"
+  },
+  "twin": {
+   "chachagua": "https://en.wiktionary.org/wiki/twin",
+   "chacho": "https://en.wiktionary.org/wiki/twin",
+   "cuache": "https://en.wiktionary.org/wiki/twin",
+   "cuape": "https://en.wiktionary.org/wiki/twin",
+   "cuate": "https://en.wiktionary.org/wiki/twin",
+   "cuata": "https://en.wiktionary.org/wiki/twin",
+   "guacho": "https://en.wiktionary.org/wiki/twin",
+   "guape": "https://en.wiktionary.org/wiki/twin",
+   "guápil": "https://en.wiktionary.org/wiki/twin",
+   "guares": "https://en.wiktionary.org/wiki/twin",
+   "jimagua": "https://en.wiktionary.org/wiki/twin",
+   "morocho": "https://en.wiktionary.org/wiki/twin"
+  },
+  "twist": {
+   "enchuecar": "https://es.wiktionary.org/wiki/enchuecar"
+  },
+  "tyre": {
+   "caucho": "https://en.wiktionary.org/wiki/tyre",
+   "cubierta": "https://en.wiktionary.org/wiki/tyre",
+   "rueda": "https://en.wiktionary.org/wiki/tyre"
+  },
+  "ugly": {
+   "federico": "https://es.wiktionary.org/wiki/federico",
+   "feodoro": "https://es.wiktionary.org/wiki/feodoro"
+  },
+  "uncle": {
+   "tito": "https://es.wiktionary.org/wiki/tito"
+  },
+  "understand": {
+   "cachar": "https://es.wiktionary.org/wiki/cachar"
+  },
+  "underwear": {
+   "calzones": "https://en.wiktionary.org/wiki/underwear",
+   "chones": "https://en.wiktionary.org/wiki/underwear"
+  },
+  "unemployed": {
+   "parado": "https://en.wiktionary.org/wiki/unemployed",
+   "cesante": "https://es.wiktionary.org/wiki/cesante"
+  },
+  "unemployment": {
+   "paro": "https://en.wiktionary.org/wiki/unemployment",
+   "cesantía": "https://es.wiktionary.org/wiki/cesant%C3%ADa"
+  },
+  "universal": {
+   "pariversal": "https://es.wiktionary.org/wiki/pariversal"
+  },
+  "urine": {
+   "orine": "https://es.wiktionary.org/wiki/orine"
+  },
+  "vain": {
+   "tufoso": "https://es.wiktionary.org/wiki/tufoso"
+  },
+  "van": {
+   "autobusete": "https://en.wiktionary.org/wiki/van",
+   "van": "https://es.wiktionary.org/wiki/van"
+  },
+  "vegetable": {
+   "quelite": "https://es.wiktionary.org/wiki/quelite"
+  },
+  "very": {
+   "harto": "https://es.wiktionary.org/wiki/harto"
+  },
+  "vine": {
+   "guaco": "https://es.wiktionary.org/wiki/guaco"
+  },
+  "watch": {
+   "peluco": "https://en.wiktionary.org/wiki/watch",
+   "guasho": "https://en.wiktionary.org/wiki/watch",
+   "washo": "https://en.wiktionary.org/wiki/watch"
+  },
+  "water": {
+   "wata": "https://en.wiktionary.org/wiki/water"
+  },
+  "watermelon": {
+   "melón de agua": "https://en.wiktionary.org/wiki/watermelon",
+   "patilla": "https://en.wiktionary.org/wiki/watermelon",
+   "melón": "https://en.wiktionary.org/wiki/watermelon"
+  },
+  "way": {
+   "cañón": "https://es.wiktionary.org/wiki/ca%C3%B1%C3%B3n"
+  },
+  "weak": {
+   "pilishte": "https://en.wiktionary.org/wiki/weak",
+   "pilishne": "https://en.wiktionary.org/wiki/weak",
+   "pishteluco": "https://en.wiktionary.org/wiki/weak"
+  },
+  "wealthy": {
+   "ficho": "https://en.wiktionary.org/wiki/wealthy",
+   "fichudo": "https://en.wiktionary.org/wiki/wealthy"
+  },
+  "weed": {
+   "yuyo": "https://en.wiktionary.org/wiki/weed",
+   "monte": "https://en.wiktionary.org/wiki/weed",
+   "yuyu": "https://en.wiktionary.org/wiki/weed"
+  },
+  "whip": {
+   "chucho": "https://es.wiktionary.org/wiki/chucho",
+   "fuete": "https://es.wiktionary.org/wiki/fuete",
+   "foete": "https://es.wiktionary.org/wiki/foete"
+  },
+  "whisper": {
+   "shushushar": "https://en.wiktionary.org/wiki/whisper"
+  },
+  "whore": {
+   "golfa": "https://en.wiktionary.org/wiki/whore"
+  },
+  "wife": {
+   "jerma": "https://en.wiktionary.org/wiki/wife",
+   "bruja": "https://es.wiktionary.org/wiki/bruja",
+   "nami": "https://es.wiktionary.org/wiki/nami"
+  },
+  "wine": {
+   "pitarra": "https://en.wiktionary.org/wiki/wine",
+   "novi": "https://es.wiktionary.org/wiki/novi"
+  },
+  "wipe": {
+   "entrapar": "https://en.wiktionary.org/wiki/wipe"
+  },
+  "woman": {
+   "jerma": "https://en.wiktionary.org/wiki/woman",
+   "misiá": "https://es.wiktionary.org/wiki/misi%C3%A1"
+  },
+  "work": {
+   "trabajal": "https://en.wiktionary.org/wiki/work"
+  },
+  "workplace": {
+   "curro": "https://en.wiktionary.org/wiki/workplace",
+   "tajo": "https://en.wiktionary.org/wiki/workplace"
+  },
+  "worm": {
+   "miñoca": "https://es.wiktionary.org/wiki/mi%C3%B1oca"
+  },
+  "wow": {
+   "salute": "https://en.wiktionary.org/wiki/wow",
+   "órale": "https://es.wiktionary.org/wiki/%C3%B3rale"
+  },
+  "wrong": {
+   "plancha quemada": "https://en.wiktionary.org/wiki/wrong"
+  },
+  "yay": {
+   "ole": "https://en.wiktionary.org/wiki/yay"
+  },
+  "young": {
+   "bicho": "https://es.wiktionary.org/wiki/bicho",
+   "chavalo": "https://es.wiktionary.org/wiki/chavalo"
+  }
+ }
+}

@@ -15,6 +15,7 @@ Run after `dialects` (which creates the areas):
 
 import json
 import sys
+from pathlib import Path
 
 from sqlalchemy import delete, select
 from sqlalchemy.orm import Session
@@ -27,15 +28,28 @@ from app.models import PENDING, Concept, Form, Source, Variety
 
 
 def load(language: str) -> None:
-    words: dict[str, dict[str, str | list[str]]] = json.loads(
-        (DATA_DIR / f"regional_words_{language}.json").read_text(encoding="utf-8")
+    load_file(
+        DATA_DIR / f"regional_words_{language}.json",
+        language,
+        (SUGGESTION_SOURCE_NAME, EDITOR_SOURCE_URL, EDITOR_SOURCE_LICENSE),
     )
+
+
+# Drafts found automatically in Wiktionary: hand-written regional words come first
+WIKTIONARY_REGIONAL_SOURCE = "Wiktionary regional usage (draft)"
+
+
+def load_file(path: Path, language: str, source_info: tuple[str, str, str]) -> None:
+    """Load {concept slug: {area: word(s)}} as drafts of the given source (name, url,
+    license); the source's earlier drafts that are no longer in the file are deleted."""
+    words: dict[str, dict[str, str | list[str]]] = json.loads(path.read_text(encoding="utf-8"))
     words.pop("_comment", None)
     main_words: dict[str, str] = words.pop("_main", {})  # type: ignore[assignment]
+    # {slug: {word: the page the word was found on}}, kept in the word's note
+    pages: dict[str, dict[str, str]] = words.pop("_pages", {})  # type: ignore[assignment]
+    strong = source_info[0] != WIKTIONARY_REGIONAL_SOURCE
     with SessionLocal() as session:
-        source = upsert_source(
-            session, SUGGESTION_SOURCE_NAME, EDITOR_SOURCE_URL, EDITOR_SOURCE_LICENSE
-        )
+        source = upsert_source(session, *source_info)
         areas = {
             v.code: v
             for v in session.scalars(select(Variety).where(Variety.code.like(f"{language}-%")))
@@ -54,17 +68,31 @@ def load(language: str) -> None:
         concepts = {
             c.slug: c for c in session.scalars(select(Concept).where(Concept.slug.in_(list(words))))
         }
-        # Areas that already have a (checked) word for a concept keep it as their main word
         draft_ids = [f.id for f in drafts.values()]
-        has_word = {
-            (concept_id, variety_id)
-            for concept_id, variety_id in session.execute(
-                select(Form.concept_id, Form.variety_id).where(
+        others = list(
+            session.scalars(
+                select(Form)
+                .join(Source, Source.id == Form.source_id)
+                .where(
                     Form.variety_id.in_([v.id for v in areas.values()]),
                     Form.id.not_in(draft_ids),
                 )
             )
-        }
+        )
+        # Wiktionary drafts give way to hand-written words: a same word becomes ours (with
+        # its votes), and they don't keep an area from getting our main word
+        weak = [
+            f
+            for f in others
+            if strong and f.status == PENDING and f.source.name == WIKTIONARY_REGIONAL_SOURCE
+        ]
+        for form in weak:
+            drafts.setdefault((form.concept_id, form.variety_id, form.spelling), form)
+        others = [f for f in others if f not in weak]
+        # Areas that already have a (checked) word for a concept keep it as their main word
+        has_word = {(f.concept_id, f.variety_id) for f in others}
+        # A word the area already has from another source is not added twice
+        existing = {(f.concept_id, f.variety_id, f.spelling.lower()) for f in others}
         added = 0
         for slug, by_area in words.items():
             concept = concepts.get(slug)
@@ -80,9 +108,18 @@ def load(language: str) -> None:
                 spellings = [value] if isinstance(value, str) else value
                 for index, word in enumerate(spellings):
                     primary = index == 0 and (concept.id, variety.id) not in has_word
+                    if primary:
+                        for form in weak:
+                            if (form.concept_id, form.variety_id) == (concept.id, variety.id):
+                                form.is_primary = False
+                    if (concept.id, variety.id, word.strip().lower()) in existing:
+                        continue
+                    page = pages.get(slug, {}).get(word)
                     kept = drafts.pop((concept.id, variety.id, word.strip()), None)
                     if kept is not None:
                         kept.is_primary = primary
+                        kept.source = source
+                        kept.note = page
                         continue
                     session.add(
                         Form(
@@ -92,16 +129,20 @@ def load(language: str) -> None:
                             is_primary=primary,
                             status=PENDING,
                             source=source,
+                            note=page,
                         )
                     )
                     added += 1
+        # Only this source's own earlier drafts are deleted
+        for form in weak:
+            drafts.pop((form.concept_id, form.variety_id, form.spelling), None)
         if drafts:
             session.execute(delete(Form).where(Form.id.in_([f.id for f in drafts.values()])))
         session.flush()
         fixed = set_main_words(session, language, main_words, source)
         session.commit()
     print(
-        f"{language}: added {added} regional draft words for {len(concepts)} concepts, "
+        f"{path.name}: added {added} regional draft words for {len(concepts)} concepts, "
         f"{fixed} main words set."
     )
 

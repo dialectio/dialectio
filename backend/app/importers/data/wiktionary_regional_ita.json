@@ -1,0 +1,389 @@
+{
+ "_comment": "Regional words found by app.importers.wiktionary_regional from Wiktionary usage labels (CC BY-SA 4.0), tied to concepts automatically: drafts to be checked by speakers. Regenerate with `wiktionary_regional build`.",
+ "alcohol": {
+  "ita-tuscany": [
+   "guazzo"
+  ]
+ },
+ "bacon": {
+  "ita-tuscany": [
+   "rigatino"
+  ]
+ },
+ "boyfriend": {
+  "ita-emilia": [
+   "moroso"
+  ],
+  "ita-lombardy": [
+   "moroso"
+  ],
+  "ita-northeast": [
+   "moroso"
+  ],
+  "ita-northwest": [
+   "moroso"
+  ],
+  "ita-sicily": [
+   "zito"
+  ],
+  "ita-south": [
+   "zito"
+  ],
+  "ita-tuscany": [
+   "citto"
+  ]
+ },
+ "broom": {
+  "ita-tuscany": [
+   "granata"
+  ]
+ },
+ "butterfly": {
+  "ita-emilia": [
+   "parpaglia"
+  ],
+  "ita-lombardy": [
+   "parpaglia"
+  ],
+  "ita-northeast": [
+   "parpaglia"
+  ],
+  "ita-northwest": [
+   "parpaglia"
+  ]
+ },
+ "chair": {
+  "ita-tuscany": [
+   "seggiola"
+  ]
+ },
+ "cheek": {
+  "ita-tuscany": [
+   "gota"
+  ]
+ },
+ "closed": {
+  "ita-tuscany": [
+   "accosto"
+  ]
+ },
+ "commander": {
+  "ita-lombardy": [
+   "cumenda"
+  ]
+ },
+ "diamond": {
+  "ita-tuscany": [
+   "mattone"
+  ]
+ },
+ "distract": {
+  "ita-tuscany": [
+   "svagolare"
+  ]
+ },
+ "ditch": {
+  "ita-tuscany": [
+   "botro"
+  ]
+ },
+ "dry": {
+  "ita-tuscany": [
+   "secchereccio"
+  ]
+ },
+ "expensive": {
+  "ita-tuscany": [
+   "votaborse"
+  ]
+ },
+ "fast": {
+  "ita-tuscany": [
+   "sodo"
+  ]
+ },
+ "full": {
+  "ita-tuscany": [
+   "pinzo"
+  ]
+ },
+ "genuine": {
+  "ita-south": [
+   "verace"
+  ]
+ },
+ "have": {
+  "ita-sicily": [
+   "tenere"
+  ],
+  "ita-south": [
+   "tenere"
+  ]
+ },
+ "head": {
+  "ita-emilia": [
+   "gnucca"
+  ],
+  "ita-lombardy": [
+   "gnucca"
+  ],
+  "ita-northeast": [
+   "gnucca"
+  ],
+  "ita-northwest": [
+   "gnucca"
+  ],
+  "ita-tuscany": [
+   "chiorba"
+  ]
+ },
+ "heavy": {
+  "ita-tuscany": [
+   "peso"
+  ]
+ },
+ "hill": {
+  "ita-sicily": [
+   "tempone"
+  ],
+  "ita-south": [
+   "tempone"
+  ]
+ },
+ "joke": {
+  "ita-tuscany": [
+   "griccio"
+  ]
+ },
+ "lunch": {
+  "ita-tuscany": [
+   "desinare"
+  ]
+ },
+ "maize": {
+  "ita-emilia": [
+   "meliga"
+  ],
+  "ita-lombardy": [
+   "meliga"
+  ],
+  "ita-northeast": [
+   "meliga"
+  ],
+  "ita-northwest": [
+   "meliga"
+  ]
+ },
+ "miller": {
+  "ita-sicily": [
+   "mulinaro"
+  ],
+  "ita-south": [
+   "mulinaro"
+  ]
+ },
+ "mud": {
+  "ita-emilia": [
+   "pacciugo"
+  ],
+  "ita-lombardy": [
+   "pacciugo"
+  ],
+  "ita-northeast": [
+   "pacciugo"
+  ],
+  "ita-northwest": [
+   "pacciugo"
+  ]
+ },
+ "nurse": {
+  "ita-tuscany": [
+   "pappina"
+  ]
+ },
+ "path": {
+  "ita-tuscany": [
+   "violo"
+  ]
+ },
+ "rotten": {
+  "ita-tuscany": [
+   "bogliolo"
+  ]
+ },
+ "shelf": {
+  "ita-tuscany": [
+   "scaffa"
+  ]
+ },
+ "slave": {
+  "ita-tuscany": [
+   "stiavo"
+  ]
+ },
+ "splinter": {
+  "ita-tuscany": [
+   "sverza"
+  ]
+ },
+ "stupid": {
+  "ita-tuscany": [
+   "babbano"
+  ]
+ },
+ "tomato-q20638126": {
+  "ita-south": [
+   "pummarola",
+   "pommarola"
+  ]
+ },
+ "turkey": {
+  "ita-tuscany": [
+   "lucio"
+  ]
+ },
+ "uncle": {
+  "ita-emilia": [
+   "barba"
+  ],
+  "ita-lombardy": [
+   "barba"
+  ],
+  "ita-northeast": [
+   "barba"
+  ],
+  "ita-northwest": [
+   "barba"
+  ]
+ },
+ "violet": {
+  "ita-tuscany": [
+   "violo"
+  ]
+ },
+ "wrap": {
+  "ita-tuscany": [
+   "abballinare"
+  ]
+ },
+ "_pages": {
+  "alcohol": {
+   "guazzo": "https://en.wiktionary.org/wiki/guazzo#Italian"
+  },
+  "bacon": {
+   "rigatino": "https://en.wiktionary.org/wiki/rigatino#Italian"
+  },
+  "boyfriend": {
+   "moroso": "https://en.wiktionary.org/wiki/moroso#Italian",
+   "zito": "https://en.wiktionary.org/wiki/zito#Italian",
+   "citto": "https://en.wiktionary.org/wiki/citto#Italian"
+  },
+  "broom": {
+   "granata": "https://en.wiktionary.org/wiki/broom"
+  },
+  "butterfly": {
+   "parpaglia": "https://en.wiktionary.org/wiki/parpaglia#Italian"
+  },
+  "chair": {
+   "seggiola": "https://en.wiktionary.org/wiki/seggiola#Italian"
+  },
+  "cheek": {
+   "gota": "https://en.wiktionary.org/wiki/gota#Italian"
+  },
+  "closed": {
+   "accosto": "https://en.wiktionary.org/wiki/accosto#Italian"
+  },
+  "commander": {
+   "cumenda": "https://en.wiktionary.org/wiki/cumenda#Italian"
+  },
+  "diamond": {
+   "mattone": "https://en.wiktionary.org/wiki/mattone#Italian"
+  },
+  "distract": {
+   "svagolare": "https://en.wiktionary.org/wiki/svagolare#Italian"
+  },
+  "ditch": {
+   "botro": "https://en.wiktionary.org/wiki/botro#Italian"
+  },
+  "dry": {
+   "secchereccio": "https://en.wiktionary.org/wiki/secchereccio#Italian"
+  },
+  "expensive": {
+   "votaborse": "https://en.wiktionary.org/wiki/votaborse#Italian"
+  },
+  "fast": {
+   "sodo": "https://en.wiktionary.org/wiki/sodo#Italian"
+  },
+  "full": {
+   "pinzo": "https://en.wiktionary.org/wiki/pinzo#Italian"
+  },
+  "genuine": {
+   "verace": "https://en.wiktionary.org/wiki/verace#Italian"
+  },
+  "have": {
+   "tenere": "https://en.wiktionary.org/wiki/tenere#Italian"
+  },
+  "head": {
+   "gnucca": "https://en.wiktionary.org/wiki/gnucca#Italian",
+   "chiorba": "https://en.wiktionary.org/wiki/chiorba#Italian"
+  },
+  "heavy": {
+   "peso": "https://en.wiktionary.org/wiki/peso#Italian"
+  },
+  "hill": {
+   "tempone": "https://en.wiktionary.org/wiki/tempone#Italian"
+  },
+  "joke": {
+   "griccio": "https://en.wiktionary.org/wiki/griccio#Italian"
+  },
+  "lunch": {
+   "desinare": "https://en.wiktionary.org/wiki/desinare#Italian"
+  },
+  "maize": {
+   "meliga": "https://en.wiktionary.org/wiki/meliga#Italian"
+  },
+  "miller": {
+   "mulinaro": "https://en.wiktionary.org/wiki/mulinaro#Italian"
+  },
+  "mud": {
+   "pacciugo": "https://en.wiktionary.org/wiki/pacciugo#Italian"
+  },
+  "nurse": {
+   "pappina": "https://en.wiktionary.org/wiki/pappina#Italian"
+  },
+  "path": {
+   "violo": "https://en.wiktionary.org/wiki/violo#Italian"
+  },
+  "rotten": {
+   "bogliolo": "https://en.wiktionary.org/wiki/bogliolo#Italian"
+  },
+  "shelf": {
+   "scaffa": "https://en.wiktionary.org/wiki/scaffa#Italian"
+  },
+  "slave": {
+   "stiavo": "https://en.wiktionary.org/wiki/stiavo#Italian"
+  },
+  "splinter": {
+   "sverza": "https://en.wiktionary.org/wiki/sverza#Italian"
+  },
+  "stupid": {
+   "babbano": "https://en.wiktionary.org/wiki/babbano#Italian"
+  },
+  "tomato-q20638126": {
+   "pummarola": "https://en.wiktionary.org/wiki/tomato",
+   "pommarola": "https://en.wiktionary.org/wiki/tomato"
+  },
+  "turkey": {
+   "lucio": "https://en.wiktionary.org/wiki/lucio#Italian"
+  },
+  "uncle": {
+   "barba": "https://en.wiktionary.org/wiki/barba#Italian"
+  },
+  "violet": {
+   "violo": "https://en.wiktionary.org/wiki/violo#Italian"
+  },
+  "wrap": {
+   "abballinare": "https://en.wiktionary.org/wiki/abballinare#Italian"
+  }
+ }
+}

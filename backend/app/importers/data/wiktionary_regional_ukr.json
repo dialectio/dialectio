@@ -1,0 +1,93 @@
+{
+ "_comment": "Regional words found by app.importers.wiktionary_regional from Wiktionary usage labels (CC BY-SA 4.0), tied to concepts automatically: drafts to be checked by speakers. Regenerate with `wiktionary_regional build`.",
+ "always": {
+  "ukr-southwest": [
+   "завше"
+  ]
+ },
+ "basketball": {
+  "ukr-southwest": [
+   "кошиківка"
+  ]
+ },
+ "bicycle": {
+  "ukr-southwest": [
+   "ровер"
+  ]
+ },
+ "chair": {
+  "ukr-southwest": [
+   "крісло"
+  ]
+ },
+ "forever": {
+  "ukr-southwest": [
+   "назавше"
+  ]
+ },
+ "lemon": {
+  "ukr-southwest": [
+   "цитрина"
+  ]
+ },
+ "mustard": {
+  "ukr-southwest": [
+   "муштарда"
+  ]
+ },
+ "photograph": {
+  "ukr-southwest": [
+   "світлина"
+  ]
+ },
+ "picture": {
+  "ukr-southwest": [
+   "світлина"
+  ]
+ },
+ "tea": {
+  "ukr-southwest": [
+   "гербата"
+  ]
+ },
+ "woman": {
+  "ukr-southwest": [
+   "кобіта"
+  ]
+ },
+ "_pages": {
+  "always": {
+   "завше": "https://en.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B2%D1%88%D0%B5#Ukrainian"
+  },
+  "basketball": {
+   "кошиківка": "https://en.wiktionary.org/wiki/%D0%BA%D0%BE%D1%88%D0%B8%D0%BA%D1%96%D0%B2%D0%BA%D0%B0#Ukrainian"
+  },
+  "bicycle": {
+   "ровер": "https://en.wiktionary.org/wiki/%D1%80%D0%BE%D0%B2%D0%B5%D1%80#Ukrainian"
+  },
+  "chair": {
+   "крісло": "https://en.wiktionary.org/wiki/%D0%BA%D1%80%D1%96%D1%81%D0%BB%D0%BE#Ukrainian"
+  },
+  "forever": {
+   "назавше": "https://en.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B7%D0%B0%D0%B2%D1%88%D0%B5#Ukrainian"
+  },
+  "lemon": {
+   "цитрина": "https://en.wiktionary.org/wiki/%D1%86%D0%B8%D1%82%D1%80%D0%B8%D0%BD%D0%B0#Ukrainian"
+  },
+  "mustard": {
+   "муштарда": "https://en.wiktionary.org/wiki/%D0%BC%D1%83%D1%88%D1%82%D0%B0%D1%80%D0%B4%D0%B0#Ukrainian"
+  },
+  "photograph": {
+   "світлина": "https://en.wiktionary.org/wiki/%D1%81%D0%B2%D1%96%D1%82%D0%BB%D0%B8%D0%BD%D0%B0#Ukrainian"
+  },
+  "picture": {
+   "світлина": "https://en.wiktionary.org/wiki/%D1%81%D0%B2%D1%96%D1%82%D0%BB%D0%B8%D0%BD%D0%B0#Ukrainian"
+  },
+  "tea": {
+   "гербата": "https://en.wiktionary.org/wiki/%D0%B3%D0%B5%D1%80%D0%B1%D0%B0%D1%82%D0%B0#Ukrainian"
+  },
+  "woman": {
+   "кобіта": "https://en.wiktionary.org/wiki/%D0%BA%D0%BE%D0%B1%D1%96%D1%82%D0%B0#Ukrainian"
+  }
+ }
+}
