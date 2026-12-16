@@ -1,0 +1,2850 @@
+{
+ "_comment": "Regional words found by app.importers.wiktionary_regional from Wiktionary usage labels (CC BY-SA 4.0), tied to concepts automatically: drafts to be checked by speakers. Regenerate with `wiktionary_regional build`.",
+ "abandon": {
+  "fra-quebec": [
+   "laisser faire"
+  ]
+ },
+ "abdomen": {
+  "fra-belgium": [
+   "boudine",
+   "didine"
+  ]
+ },
+ "acceptable": {
+  "fra-quebec": [
+   "admettable"
+  ]
+ },
+ "accommodation": {
+  "fra-quebec": [
+   "accommodation"
+  ]
+ },
+ "ace": {
+  "fra-quebec": [
+   "trou d’un coup"
+  ]
+ },
+ "alcohol": {
+  "fra-quebec": [
+   "robine"
+  ]
+ },
+ "angry": {
+  "fra-quebec": [
+   "en maudit"
+  ]
+ },
+ "apartment": {
+  "fra-quebec": [
+   "app."
+  ]
+ },
+ "apprentice": {
+  "fra-switzerland": [
+   "pommeau"
+  ]
+ },
+ "arrange": {
+  "fra-switzerland": [
+   "décotter"
+  ]
+ },
+ "aunt": {
+  "fra-quebec": [
+   "matante"
+  ]
+ },
+ "avenue": {
+  "fra-quebec": [
+   "allée"
+  ]
+ },
+ "bacon": {
+  "fra-switzerland": [
+   "chpekr"
+  ]
+ },
+ "ball": {
+  "fra-quebec": [
+   "pelote"
+  ]
+ },
+ "barber": {
+  "fra-quebec": [
+   "barbier",
+   "kéffeur",
+   "kéffeuse"
+  ]
+ },
+ "bass": {
+  "fra-quebec": [
+   "achigan"
+  ]
+ },
+ "bean": {
+  "fra-southwest": [
+   "mongette"
+  ]
+ },
+ "bearing": {
+  "fra-quebec": [
+   "bearings de roue"
+  ],
+  "fra-switzerland": [
+   "tournus"
+  ]
+ },
+ "beer": {
+  "fra-quebec": [
+   "broue"
+  ]
+ },
+ "begin": {
+  "fra-quebec": [
+   "starter"
+  ]
+ },
+ "believe": {
+  "fra-quebec": [
+   "accroire"
+  ]
+ },
+ "bicycle": {
+  "fra-belgium": [
+   "bexon"
+  ],
+  "fra-quebec": [
+   "bécyque",
+   "bicycle à pédale"
+  ]
+ },
+ "bird": {
+  "fra-quebec": [
+   "pit"
+  ]
+ },
+ "birthday": {
+  "fra-quebec": [
+   "fête"
+  ]
+ },
+ "bite": {
+  "fra-southwest": [
+   "gnaquer",
+   "gniaquer"
+  ]
+ },
+ "blanket": {
+  "fra-quebec": [
+   "couenne"
+  ]
+ },
+ "blogger": {
+  "fra-quebec": [
+   "carnettiste"
+  ]
+ },
+ "bolt": {
+  "fra-quebec": [
+   "bolt"
+  ]
+ },
+ "boring": {
+  "fra-quebec": [
+   "dull"
+  ]
+ },
+ "bother": {
+  "fra-quebec": [
+   "bâdrer"
+  ]
+ },
+ "bowling": {
+  "fra-quebec": [
+   "quilles",
+   "salon de quille"
+  ]
+ },
+ "boyfriend": {
+  "fra-quebec": [
+   "chum"
+  ]
+ },
+ "brake": {
+  "fra-quebec": [
+   "brake"
+  ]
+ },
+ "brandy": {
+  "fra-quebec": [
+   "fort"
+  ]
+ },
+ "brass": {
+  "fra-quebec": [
+   "brass"
+  ]
+ },
+ "break": {
+  "fra-switzerland": [
+   "chieusser",
+   "épécler"
+  ]
+ },
+ "breakfast": {
+  "fra-belgium": [
+   "déjeuner"
+  ],
+  "fra-switzerland": [
+   "déjeuner"
+  ]
+ },
+ "bring": {
+  "fra-quebec": [
+   "amener"
+  ]
+ },
+ "bubble": {
+  "fra-quebec": [
+   "balloune"
+  ]
+ },
+ "bucket": {
+  "fra-quebec": [
+   "chaudière"
+  ]
+ },
+ "bullshit": {
+  "fra-quebec": [
+   "bullshit"
+  ]
+ },
+ "bumper": {
+  "fra-quebec": [
+   "bumper"
+  ]
+ },
+ "butt": {
+  "fra-quebec": [
+   "péteux"
+  ]
+ },
+ "cancel": {
+  "fra-quebec": [
+   "canceller"
+  ]
+ },
+ "cane": {
+  "fra-quebec": [
+   "bâton"
+  ]
+ },
+ "car": {
+  "fra-belgium": [
+   "bagnole"
+  ],
+  "fra-quebec": [
+   "char",
+   "tacot"
+  ],
+  "fra-switzerland": [
+   "bagnole"
+  ]
+ },
+ "carpet": {
+  "fra-belgium": [
+   "tapis-plain"
+  ]
+ },
+ "cat": {
+  "fra-belgium": [
+   "minou"
+  ],
+  "fra-quebec": [
+   "noune",
+   "chaton",
+   "minou"
+  ]
+ },
+ "catch": {
+  "fra-quebec": [
+   "catcher"
+  ]
+ },
+ "cent": {
+  "fra-quebec": [
+   "sou",
+   "cenne noire",
+   "sou noir",
+   "cenne"
+  ]
+ },
+ "cheat": {
+  "fra-switzerland": [
+   "chinder",
+   "schinder"
+  ]
+ },
+ "cheesecake": {
+  "fra-quebec": [
+   "gâteau au fromage"
+  ]
+ },
+ "chewing-gum": {
+  "fra-belgium": [
+   "chique",
+   "chiclet",
+   "chiquelette"
+  ],
+  "fra-quebec": [
+   "gomme à mâcher",
+   "gomme",
+   "chiquelette"
+  ],
+  "fra-switzerland": [
+   "chiclet",
+   "chiquelette"
+  ]
+ },
+ "child-q7569": {
+  "fra-quebec": [
+   "flo"
+  ]
+ },
+ "chip": {
+  "fra-quebec": [
+   "croustille"
+  ]
+ },
+ "chocolate": {
+  "fra-belgium": [
+   "praline"
+  ]
+ },
+ "choke": {
+  "fra-southwest": [
+   "escaner"
+  ]
+ },
+ "cigarette": {
+  "fra-quebec": [
+   "smoke",
+   "cigouille"
+  ]
+ },
+ "clutch": {
+  "fra-quebec": [
+   "clutch"
+  ]
+ },
+ "coat": {
+  "fra-quebec": [
+   "coat"
+  ]
+ },
+ "cold": {
+  "fra-quebec": [
+   "frette"
+  ]
+ },
+ "come": {
+  "fra-quebec": [
+   "viendre"
+  ]
+ },
+ "condom": {
+  "fra-quebec": [
+   "condom"
+  ]
+ },
+ "cone": {
+  "fra-switzerland": [
+   "pive"
+  ]
+ },
+ "confirm": {
+  "fra-belgium": [
+   "redire"
+  ],
+  "fra-switzerland": [
+   "redire"
+  ]
+ },
+ "context": {
+  "fra-quebec": [
+   "background"
+  ]
+ },
+ "cook": {
+  "fra-quebec": [
+   "cooker"
+  ]
+ },
+ "cope": {
+  "fra-belgium": [
+   "tirer son plan"
+  ]
+ },
+ "count": {
+  "fra-quebec": [
+   "calculer"
+  ]
+ },
+ "courgette": {
+  "fra-quebec": [
+   "zucchini"
+  ]
+ },
+ "cow": {
+  "fra-switzerland": [
+   "cab",
+   "grolle"
+  ]
+ },
+ "crack": {
+  "fra-quebec": [
+   "craquelure"
+  ]
+ },
+ "crowded": {
+  "fra-quebec": [
+   "full"
+  ]
+ },
+ "crush": {
+  "fra-belgium": [
+   "spotcher"
+  ],
+  "fra-quebec": [
+   "écrapoutir",
+   "effoirer"
+  ]
+ },
+ "cry": {
+  "fra-southwest": [
+   "bramer"
+  ]
+ },
+ "cute": {
+  "fra-quebec": [
+   "quioute"
+  ]
+ },
+ "dale": {
+  "fra-quebec": [
+   "coulée"
+  ]
+ },
+ "dam": {
+  "fra-quebec": [
+   "dam"
+  ]
+ },
+ "darkness": {
+  "fra-quebec": [
+   "noirceur"
+  ]
+ },
+ "destroyer": {
+  "fra-quebec": [
+   "contre-torpilleur"
+  ]
+ },
+ "diarrhea": {
+  "fra-quebec": [
+   "flu"
+  ]
+ },
+ "dinner": {
+  "fra-belgium": [
+   "souper"
+  ]
+ },
+ "disorder": {
+  "fra-switzerland": [
+   "cheni"
+  ]
+ },
+ "dog": {
+  "fra-quebec": [
+   "pitou"
+  ]
+ },
+ "dollar": {
+  "fra-quebec": [
+   "piastre",
+   "piasse"
+  ]
+ },
+ "doughnut": {
+  "fra-belgium": [
+   "smoutebolle"
+  ]
+ },
+ "downtown": {
+  "fra-quebec": [
+   "downtown"
+  ]
+ },
+ "drill": {
+  "fra-quebec": [
+   "moine"
+  ]
+ },
+ "drive": {
+  "fra-quebec": [
+   "driver"
+  ]
+ },
+ "drunk": {
+  "fra-belgium": [
+   "bitu"
+  ],
+  "fra-quebec": [
+   "paqueté",
+   "soûlon",
+   "soûlonne",
+   "chaud"
+  ],
+  "fra-southwest": [
+   "tibé"
+  ],
+  "fra-switzerland": [
+   "soûlon",
+   "soûlonne"
+  ]
+ },
+ "eager": {
+  "fra-quebec": [
+   "malpatient"
+  ]
+ },
+ "edge": {
+  "fra-quebec": [
+   "tranche"
+  ]
+ },
+ "equipment": {
+  "fra-quebec": [
+   "réguine"
+  ]
+ },
+ "extreme": {
+  "fra-quebec": [
+   "au cube"
+  ]
+ },
+ "eye": {
+  "fra-quebec": [
+   "queneuille"
+  ]
+ },
+ "fail": {
+  "fra-quebec": [
+   "pocher"
+  ]
+ },
+ "fear": {
+  "fra-belgium": [
+   "poeppers"
+  ],
+  "fra-quebec": [
+   "chienne",
+   "crainte"
+  ],
+  "fra-switzerland": [
+   "crainte"
+  ]
+ },
+ "feel": {
+  "fra-switzerland": [
+   "nifler"
+  ]
+ },
+ "fell": {
+  "fra-switzerland": [
+   "cupesser"
+  ]
+ },
+ "fence": {
+  "fra-quebec": [
+   "bouchure"
+  ]
+ },
+ "fine": {
+  "fra-belgium": [
+   "surtaxe"
+  ],
+  "fra-switzerland": [
+   "bûche"
+  ]
+ },
+ "fire": {
+  "fra-quebec": [
+   "foyer"
+  ]
+ },
+ "firefly": {
+  "fra-quebec": [
+   "mouche à feu"
+  ]
+ },
+ "firmware": {
+  "fra-quebec": [
+   "micrologiciel"
+  ]
+ },
+ "fix": {
+  "fra-quebec": [
+   "patenter"
+  ]
+ },
+ "flat": {
+  "fra-quebec": [
+   "plate",
+   "planche"
+  ]
+ },
+ "fog": {
+  "fra-switzerland": [
+   "peuf"
+  ]
+ },
+ "fool": {
+  "fra-quebec": [
+   "twit"
+  ]
+ },
+ "football": {
+  "fra-quebec": [
+   "soccer"
+  ]
+ },
+ "foreign": {
+  "fra-quebec": [
+   "aubain"
+  ],
+  "fra-southwest": [
+   "estranger"
+  ]
+ },
+ "forestry": {
+  "fra-quebec": [
+   "foresterie"
+  ]
+ },
+ "fray": {
+  "fra-quebec": [
+   "échiffer"
+  ]
+ },
+ "fuck": {
+  "fra-belgium": [
+   "baise"
+  ]
+ },
+ "fucking": {
+  "fra-quebec": [
+   "ostie de",
+   "câlisse de"
+  ]
+ },
+ "gang": {
+  "fra-quebec": [
+   "gang"
+  ]
+ },
+ "garbage": {
+  "fra-belgium": [
+   "bac"
+  ]
+ },
+ "generous": {
+  "fra-quebec": [
+   "bon"
+  ]
+ },
+ "girlfriend": {
+  "fra-quebec": [
+   "blonde"
+  ]
+ },
+ "goodbye": {
+  "fra-quebec": [
+   "babaille",
+   "tourlou"
+  ],
+  "fra-switzerland": [
+   "à la revoyance"
+  ]
+ },
+ "gossip": {
+  "fra-quebec": [
+   "mémérage"
+  ]
+ },
+ "grapefruit": {
+  "fra-quebec": [
+   "pamplemousse"
+  ],
+  "fra-switzerland": [
+   "pamplemousse"
+  ]
+ },
+ "guess": {
+  "fra-quebec": [
+   "guesser"
+  ]
+ },
+ "gymnasium": {
+  "fra-belgium": [
+   "collège"
+  ],
+  "fra-quebec": [
+   "collège"
+  ],
+  "fra-switzerland": [
+   "collège"
+  ]
+ },
+ "half": {
+  "fra-switzerland": [
+   "demi"
+  ]
+ },
+ "hardware": {
+  "fra-quebec": [
+   "gear"
+  ]
+ },
+ "head": {
+  "fra-quebec": [
+   "cabochon"
+  ],
+  "fra-southwest": [
+   "teston"
+  ]
+ },
+ "hello": {
+  "fra-quebec": [
+   "kwei"
+  ]
+ },
+ "here": {
+  "fra-quebec": [
+   "icitte"
+  ]
+ },
+ "highway": {
+  "fra-belgium": [
+   "chaussée"
+  ]
+ },
+ "hole": {
+  "fra-quebec": [
+   "trou"
+  ]
+ },
+ "homeless": {
+  "fra-quebec": [
+   "itinérant"
+  ]
+ },
+ "horror": {
+  "fra-quebec": [
+   "zire"
+  ]
+ },
+ "hose": {
+  "fra-quebec": [
+   "hose"
+  ]
+ },
+ "house": {
+  "fra-southwest": [
+   "oustau",
+   "oustaou"
+  ]
+ },
+ "how": {
+  "fra-quebec": [
+   "comment c’est que"
+  ]
+ },
+ "hut": {
+  "fra-quebec": [
+   "cabane"
+  ]
+ },
+ "indicator": {
+  "fra-switzerland": [
+   "signofile"
+  ]
+ },
+ "interesting": {
+  "fra-quebec": [
+   "hot"
+  ]
+ },
+ "interfere": {
+  "fra-belgium": [
+   "vinculer"
+  ]
+ },
+ "interview": {
+  "fra-quebec": [
+   "entrevue"
+  ]
+ },
+ "jack": {
+  "fra-quebec": [
+   "jack"
+  ]
+ },
+ "judge": {
+  "fra-quebec": [
+   "magistrat",
+   "magistrate"
+  ]
+ },
+ "kick": {
+  "fra-quebec": [
+   "kicker"
+  ]
+ },
+ "kindergarten": {
+  "fra-quebec": [
+   "école maternelle"
+  ]
+ },
+ "king": {
+  "fra-quebec": [
+   "roé"
+  ]
+ },
+ "laundry": {
+  "fra-quebec": [
+   "buanderie"
+  ]
+ },
+ "leader": {
+  "fra-quebec": [
+   "leader"
+  ]
+ },
+ "library": {
+  "fra-quebec": [
+   "biothèque"
+  ]
+ },
+ "lid": {
+  "fra-quebec": [
+   "couvert"
+  ]
+ },
+ "light": {
+  "fra-quebec": [
+   "spot"
+  ]
+ },
+ "lighter": {
+  "fra-quebec": [
+   "bic"
+  ]
+ },
+ "like": {
+  "fra-belgium": [
+   "tomber dans l’œil"
+  ],
+  "fra-quebec": [
+   "tomber dans l’œil"
+  ]
+ },
+ "limestone": {
+  "fra-belgium": [
+   "calcareux"
+  ]
+ },
+ "lip": {
+  "fra-switzerland": [
+   "pote",
+   "potte"
+  ]
+ },
+ "loft": {
+  "fra-switzerland": [
+   "galetas"
+  ]
+ },
+ "look": {
+  "fra-quebec": [
+   "argarder",
+   "ar’garder",
+   "r’gorder"
+  ]
+ },
+ "lucky": {
+  "fra-quebec": [
+   "mardeux",
+   "chieux"
+  ]
+ },
+ "lunch": {
+  "fra-belgium": [
+   "dîner"
+  ]
+ },
+ "maiden": {
+  "fra-quebec": [
+   "minoune"
+  ]
+ },
+ "maize": {
+  "fra-quebec": [
+   "blé d'Inde",
+   "blé d’Inde"
+  ]
+ },
+ "major": {
+  "fra-quebec": [
+   "major"
+  ]
+ },
+ "mall": {
+  "fra-quebec": [
+   "mail"
+  ]
+ },
+ "maple": {
+  "fra-switzerland": [
+   "isérable"
+  ]
+ },
+ "masturbate": {
+  "fra-southwest": [
+   "séguer"
+  ]
+ },
+ "match": {
+  "fra-switzerland": [
+   "chloupette"
+  ]
+ },
+ "mayor": {
+  "fra-belgium": [
+   "bourgmestre",
+   "mayeur"
+  ],
+  "fra-quebec": [
+   "mairesse"
+  ],
+  "fra-switzerland": [
+   "syndic",
+   "mairesse"
+  ]
+ },
+ "medicine": {
+  "fra-southwest": [
+   "poutingue"
+  ]
+ },
+ "mess": {
+  "fra-switzerland": [
+   "chenis",
+   "cheni"
+  ]
+ },
+ "milkshake": {
+  "fra-quebec": [
+   "lait frappé"
+  ]
+ },
+ "minutes": {
+  "fra-switzerland": [
+   "protocole"
+  ]
+ },
+ "mirror": {
+  "fra-quebec": [
+   "glace"
+  ]
+ },
+ "mix": {
+  "fra-quebec": [
+   "mêler",
+   "mélangeailler"
+  ]
+ },
+ "mobile-phone": {
+  "fra-belgium": [
+   "GSM",
+   "mobilophone"
+  ],
+  "fra-quebec": [
+   "téléphone cellulaire"
+  ],
+  "fra-switzerland": [
+   "natel"
+  ]
+ },
+ "money": {
+  "fra-quebec": [
+   "foin"
+  ]
+ },
+ "monster": {
+  "fra-quebec": [
+   "bibitte"
+  ]
+ },
+ "mop": {
+  "fra-belgium": [
+   "torchon"
+  ],
+  "fra-quebec": [
+   "vadrouille",
+   "moppe",
+   "mop",
+   "torchon"
+  ],
+  "fra-switzerland": [
+   "panosse"
+  ]
+ },
+ "morning": {
+  "fra-quebec": [
+   "avant-midi"
+  ]
+ },
+ "mother": {
+  "fra-quebec": [
+   "môman"
+  ]
+ },
+ "motorcycle": {
+  "fra-quebec": [
+   "bécyque",
+   "bicycle à gaz",
+   "bécike à gaz"
+  ]
+ },
+ "mouth": {
+  "fra-quebec": [
+   "mâche-patate"
+  ]
+ },
+ "move": {
+  "fra-quebec": [
+   "voguer"
+  ]
+ },
+ "much": {
+  "fra-quebec": [
+   "en mautadit",
+   "en torpinouche",
+   "une beurrée",
+   "en sale"
+  ],
+  "fra-southwest": [
+   "bravement"
+  ]
+ },
+ "music": {
+  "fra-quebec": [
+   "beat"
+  ]
+ },
+ "naive": {
+  "fra-quebec": [
+   "gnochon"
+  ]
+ },
+ "naughty": {
+  "fra-quebec": [
+   "chétit"
+  ]
+ },
+ "neglected": {
+  "fra-quebec": [
+   "garroché"
+  ]
+ },
+ "nevertheless": {
+  "fra-quebec": [
+   "quand même"
+  ]
+ },
+ "newspaper": {
+  "fra-belgium": [
+   "canard"
+  ],
+  "fra-quebec": [
+   "canard"
+  ]
+ },
+ "ninety": {
+  "fra-belgium": [
+   "nonante"
+  ],
+  "fra-quebec": [
+   "nonante"
+  ],
+  "fra-switzerland": [
+   "nonante"
+  ]
+ },
+ "noise": {
+  "fra-switzerland": [
+   "tamponne"
+  ]
+ },
+ "nonsense": {
+  "fra-quebec": [
+   "nounounerie"
+  ]
+ },
+ "nose": {
+  "fra-switzerland": [
+   "niflet"
+  ]
+ },
+ "notebook": {
+  "fra-belgium": [
+   "carnet"
+  ],
+  "fra-switzerland": [
+   "carnet"
+  ]
+ },
+ "nowadays": {
+  "fra-quebec": [
+   "présentement"
+  ]
+ },
+ "obviously": {
+  "fra-quebec": [
+   "comme de raison"
+  ]
+ },
+ "overtime": {
+  "fra-quebec": [
+   "overtime",
+   "surtemps"
+  ]
+ },
+ "parking": {
+  "fra-quebec": [
+   "stationnement"
+  ]
+ },
+ "party": {
+  "fra-quebec": [
+   "party"
+  ]
+ },
+ "peanut": {
+  "fra-quebec": [
+   "pinotte",
+   "peanut",
+   "pinote"
+  ]
+ },
+ "penis": {
+  "fra-belgium": [
+   "quette"
+  ],
+  "fra-quebec": [
+   "pissette",
+   "bout de bat"
+  ],
+  "fra-southwest": [
+   "chichourle",
+   "chichoune"
+  ],
+  "fra-switzerland": [
+   "bisole"
+  ]
+ },
+ "photograph": {
+  "fra-quebec": [
+   "portrait"
+  ]
+ },
+ "pie": {
+  "fra-switzerland": [
+   "gâteau"
+  ]
+ },
+ "pillow": {
+  "fra-belgium": [
+   "coussin"
+  ],
+  "fra-quebec": [
+   "coussin"
+  ],
+  "fra-switzerland": [
+   "coussin"
+  ]
+ },
+ "pinch": {
+  "fra-quebec": [
+   "piger"
+  ]
+ },
+ "plum": {
+  "fra-belgium": [
+   "biloque"
+  ]
+ },
+ "podcast": {
+  "fra-quebec": [
+   "balado"
+  ]
+ },
+ "police-officer": {
+  "fra-quebec": [
+   "police"
+  ]
+ },
+ "pride": {
+  "fra-quebec": [
+   "fierté"
+  ]
+ },
+ "procedure": {
+  "fra-belgium": [
+   "pomérance"
+  ]
+ },
+ "properly": {
+  "fra-quebec": [
+   "comme du monde"
+  ]
+ },
+ "prosecutor": {
+  "fra-belgium": [
+   "prélocuteur"
+  ]
+ },
+ "pump": {
+  "fra-quebec": [
+   "push-up"
+  ]
+ },
+ "purse": {
+  "fra-quebec": [
+   "sacoche"
+  ]
+ },
+ "push": {
+  "fra-belgium": [
+   "stoumper"
+  ]
+ },
+ "put": {
+  "fra-quebec": [
+   "ploguer"
+  ]
+ },
+ "quantity": {
+  "fra-quebec": [
+   "quéquette"
+  ]
+ },
+ "reduce": {
+  "fra-belgium": [
+   "abaisser"
+  ]
+ },
+ "referendum": {
+  "fra-switzerland": [
+   "votation"
+  ]
+ },
+ "render": {
+  "fra-belgium": [
+   "remettre"
+  ]
+ },
+ "representative": {
+  "fra-quebec": [
+   "député"
+  ]
+ },
+ "resident": {
+  "fra-quebec": [
+   "habitant"
+  ]
+ },
+ "return": {
+  "fra-quebec": [
+   "revirer"
+  ],
+  "fra-switzerland": [
+   "se rentourner",
+   "rentourner",
+   "renvenir"
+  ]
+ },
+ "rhythm": {
+  "fra-quebec": [
+   "beat"
+  ]
+ },
+ "ribbon": {
+  "fra-quebec": [
+   "tavelle"
+  ]
+ },
+ "ride": {
+  "fra-switzerland": [
+   "grebatter"
+  ]
+ },
+ "rooster": {
+  "fra-southwest": [
+   "jau",
+   "djao"
+  ]
+ },
+ "rotation": {
+  "fra-switzerland": [
+   "tournus"
+  ]
+ },
+ "round": {
+  "fra-belgium": [
+   "cercle"
+  ],
+  "fra-quebec": [
+   "cercle"
+  ]
+ },
+ "rubber": {
+  "fra-quebec": [
+   "condom",
+   "rubber",
+   "robeur"
+  ]
+ },
+ "scare": {
+  "fra-switzerland": [
+   "épouairer"
+  ]
+ },
+ "scared": {
+  "fra-quebec": [
+   "avoir la chienne"
+  ]
+ },
+ "scrap": {
+  "fra-quebec": [
+   "scrap"
+  ]
+ },
+ "search": {
+  "fra-switzerland": [
+   "fougner"
+  ]
+ },
+ "section": {
+  "fra-quebec": [
+   "article"
+  ]
+ },
+ "see": {
+  "fra-quebec": [
+   "woir"
+  ]
+ },
+ "semester": {
+  "fra-quebec": [
+   "session"
+  ]
+ },
+ "separation": {
+  "fra-quebec": [
+   "slittage"
+  ]
+ },
+ "service": {
+  "fra-belgium": [
+   "prestation"
+  ]
+ },
+ "seventy": {
+  "fra-belgium": [
+   "septante"
+  ],
+  "fra-switzerland": [
+   "septante"
+  ]
+ },
+ "severe": {
+  "fra-quebec": [
+   "méchant"
+  ]
+ },
+ "shake": {
+  "fra-switzerland": [
+   "taguenasser"
+  ]
+ },
+ "shape": {
+  "fra-quebec": [
+   "shape"
+  ]
+ },
+ "shelf": {
+  "fra-switzerland": [
+   "tablard",
+   "tablar"
+  ]
+ },
+ "shock": {
+  "fra-quebec": [
+   "secousse"
+  ]
+ },
+ "shoe": {
+  "fra-quebec": [
+   "soulier"
+  ]
+ },
+ "shopping": {
+  "fra-quebec": [
+   "magasinage"
+  ]
+ },
+ "shy": {
+  "fra-quebec": [
+   "gêné"
+  ]
+ },
+ "sink": {
+  "fra-quebec": [
+   "sink",
+   "signe",
+   "cuve",
+   "cygne"
+  ]
+ },
+ "slide": {
+  "fra-quebec": [
+   "glissoire",
+   "glissade"
+  ]
+ },
+ "smoke": {
+  "fra-quebec": [
+   "boucane"
+  ]
+ },
+ "snack": {
+  "fra-switzerland": [
+   "agoûter"
+  ]
+ },
+ "sneaker": {
+  "fra-quebec": [
+   "espadrille"
+  ]
+ },
+ "soccer": {
+  "fra-quebec": [
+   "soccer"
+  ]
+ },
+ "sock": {
+  "fra-quebec": [
+   "bas"
+  ]
+ },
+ "soda": {
+  "fra-quebec": [
+   "liqueur"
+  ]
+ },
+ "soft": {
+  "fra-quebec": [
+   "slaque"
+  ]
+ },
+ "solve": {
+  "fra-quebec": [
+   "solver"
+  ]
+ },
+ "song": {
+  "fra-quebec": [
+   "toune"
+  ]
+ },
+ "soon": {
+  "fra-quebec": [
+   "betôt"
+  ]
+ },
+ "sperm": {
+  "fra-quebec": [
+   "dèche"
+  ]
+ },
+ "spider": {
+  "fra-southwest": [
+   "tataragne"
+  ]
+ },
+ "splash": {
+  "fra-belgium": [
+   "spitter"
+  ],
+  "fra-quebec": [
+   "splasher"
+  ],
+  "fra-southwest": [
+   "resquiter"
+  ],
+  "fra-switzerland": [
+   "esfritcher"
+  ]
+ },
+ "spoil": {
+  "fra-quebec": [
+   "morpionner"
+  ]
+ },
+ "sponsor": {
+  "fra-quebec": [
+   "commanditaire"
+  ]
+ },
+ "spouse": {
+  "fra-quebec": [
+   "conjoint"
+  ]
+ },
+ "squash": {
+  "fra-southwest": [
+   "coucourde"
+  ]
+ },
+ "squirrel": {
+  "fra-quebec": [
+   "écureau"
+  ]
+ },
+ "stable": {
+  "fra-switzerland": [
+   "écurie"
+  ]
+ },
+ "statue": {
+  "fra-belgium": [
+   "posture"
+  ]
+ },
+ "stick": {
+  "fra-belgium": [
+   "baguette"
+  ],
+  "fra-quebec": [
+   "crosse"
+  ],
+  "fra-switzerland": [
+   "chtekr"
+  ]
+ },
+ "stone": {
+  "fra-quebec": [
+   "roche"
+  ]
+ },
+ "straight": {
+  "fra-quebec": [
+   "drette"
+  ]
+ },
+ "stroke": {
+  "fra-quebec": [
+   "minoucher"
+  ],
+  "fra-switzerland": [
+   "niâcer"
+  ]
+ },
+ "stubborn": {
+  "fra-quebec": [
+   "bucké"
+  ]
+ },
+ "stunned": {
+  "fra-quebec": [
+   "ébaroui"
+  ]
+ },
+ "surround": {
+  "fra-switzerland": [
+   "encerner"
+  ]
+ },
+ "sweep": {
+  "fra-switzerland": [
+   "éterdre"
+  ]
+ },
+ "swing": {
+  "fra-quebec": [
+   "balancine"
+  ]
+ },
+ "t-shirt": {
+  "fra-quebec": [
+   "chandail"
+  ]
+ },
+ "talk": {
+  "fra-belgium": [
+   "babeler"
+  ],
+  "fra-quebec": [
+   "placoter",
+   "badgeuler"
+  ]
+ },
+ "tank": {
+  "fra-quebec": [
+   "tank"
+  ]
+ },
+ "target": {
+  "fra-quebec": [
+   "target"
+  ]
+ },
+ "television": {
+  "fra-belgium": [
+   "TV"
+  ],
+  "fra-quebec": [
+   "TV"
+  ]
+ },
+ "throw": {
+  "fra-belgium": [
+   "baquer"
+  ]
+ },
+ "tip": {
+  "fra-belgium": [
+   "dringuelle"
+  ],
+  "fra-quebec": [
+   "tip"
+  ],
+  "fra-switzerland": [
+   "bonne-main",
+   "tringuelte"
+  ]
+ },
+ "toast": {
+  "fra-quebec": [
+   "rôtie"
+  ]
+ },
+ "toilet": {
+  "fra-quebec": [
+   "salle de bain"
+  ],
+  "fra-southwest": [
+   "cagadou"
+  ]
+ },
+ "tonight": {
+  "fra-belgium": [
+   "au soir"
+  ],
+  "fra-quebec": [
+   "à soir"
+  ]
+ },
+ "toy": {
+  "fra-quebec": [
+   "bébelle"
+  ]
+ },
+ "trailer": {
+  "fra-quebec": [
+   "trailer"
+  ]
+ },
+ "train": {
+  "fra-belgium": [
+   "tchouktchouk"
+  ]
+ },
+ "trauma": {
+  "fra-quebec": [
+   "victimisation"
+  ]
+ },
+ "tray": {
+  "fra-quebec": [
+   "cabaret"
+  ]
+ },
+ "truck": {
+  "fra-quebec": [
+   "truck",
+   "dix-huit roues"
+  ]
+ },
+ "tyre": {
+  "fra-quebec": [
+   "rubber",
+   "tire",
+   "robeur"
+  ]
+ },
+ "ugly": {
+  "fra-quebec": [
+   "laite"
+  ],
+  "fra-switzerland": [
+   "pouet"
+  ]
+ },
+ "understandable": {
+  "fra-quebec": [
+   "comprenable"
+  ]
+ },
+ "unpleasant": {
+  "fra-quebec": [
+   "tough"
+  ]
+ },
+ "usual": {
+  "fra-quebec": [
+   "ordinaire"
+  ]
+ },
+ "van": {
+  "fra-quebec": [
+   "panel",
+   "pick-up truck"
+  ]
+ },
+ "verification": {
+  "fra-quebec": [
+   "check-up"
+  ]
+ },
+ "view": {
+  "fra-quebec": [
+   "visionnement"
+  ]
+ },
+ "walnut": {
+  "fra-quebec": [
+   "neyer"
+  ]
+ },
+ "wash": {
+  "fra-quebec": [
+   "washer"
+  ]
+ },
+ "watch": {
+  "fra-switzerland": [
+   "péclet"
+  ]
+ },
+ "weekend": {
+  "fra-quebec": [
+   "fin de semaine"
+  ]
+ },
+ "whistle": {
+  "fra-quebec": [
+   "subler"
+  ]
+ },
+ "wholesale": {
+  "fra-quebec": [
+   "en bloc"
+  ]
+ },
+ "whore": {
+  "fra-quebec": [
+   "tabarnouche"
+  ]
+ },
+ "why": {
+  "fra-quebec": [
+   "à cause"
+  ]
+ },
+ "window": {
+  "fra-quebec": [
+   "vitre",
+   "châssis"
+  ]
+ },
+ "wipe": {
+  "fra-quebec": [
+   "wiper"
+  ]
+ },
+ "workshop": {
+  "fra-quebec": [
+   "shop"
+  ]
+ },
+ "_pages": {
+  "abandon": {
+   "laisser faire": "https://fr.wiktionary.org/wiki/laisser_faire"
+  },
+  "abdomen": {
+   "boudine": "https://fr.wiktionary.org/wiki/boudine",
+   "didine": "https://fr.wiktionary.org/wiki/didine"
+  },
+  "acceptable": {
+   "admettable": "https://fr.wiktionary.org/wiki/admettable"
+  },
+  "accommodation": {
+   "accommodation": "https://fr.wiktionary.org/wiki/accommodation"
+  },
+  "ace": {
+   "trou d’un coup": "https://fr.wiktionary.org/wiki/trou_d%E2%80%99un_coup"
+  },
+  "alcohol": {
+   "robine": "https://fr.wiktionary.org/wiki/robine"
+  },
+  "angry": {
+   "en maudit": "https://fr.wiktionary.org/wiki/en_maudit"
+  },
+  "apartment": {
+   "app.": "https://fr.wiktionary.org/wiki/app."
+  },
+  "apprentice": {
+   "pommeau": "https://fr.wiktionary.org/wiki/pommeau"
+  },
+  "arrange": {
+   "décotter": "https://fr.wiktionary.org/wiki/d%C3%A9cotter"
+  },
+  "aunt": {
+   "matante": "https://en.wiktionary.org/wiki/aunt"
+  },
+  "avenue": {
+   "allée": "https://fr.wiktionary.org/wiki/all%C3%A9e"
+  },
+  "bacon": {
+   "chpekr": "https://fr.wiktionary.org/wiki/chpekr"
+  },
+  "ball": {
+   "pelote": "https://fr.wiktionary.org/wiki/pelote"
+  },
+  "barber": {
+   "barbier": "https://fr.wiktionary.org/wiki/barbier",
+   "kéffeur": "https://fr.wiktionary.org/wiki/k%C3%A9ffeur",
+   "kéffeuse": "https://fr.wiktionary.org/wiki/k%C3%A9ffeuse"
+  },
+  "bass": {
+   "achigan": "https://en.wiktionary.org/wiki/bass"
+  },
+  "bean": {
+   "mongette": "https://fr.wiktionary.org/wiki/mongette"
+  },
+  "bearing": {
+   "bearings de roue": "https://fr.wiktionary.org/wiki/bearings_de_roue",
+   "tournus": "https://fr.wiktionary.org/wiki/tournus"
+  },
+  "beer": {
+   "broue": "https://fr.wiktionary.org/wiki/broue"
+  },
+  "begin": {
+   "starter": "https://fr.wiktionary.org/wiki/starter"
+  },
+  "believe": {
+   "accroire": "https://fr.wiktionary.org/wiki/accroire"
+  },
+  "bicycle": {
+   "bécyque": "https://fr.wiktionary.org/wiki/b%C3%A9cyque",
+   "bexon": "https://fr.wiktionary.org/wiki/bexon",
+   "bicycle à pédale": "https://fr.wiktionary.org/wiki/bicycle_%C3%A0_p%C3%A9dale"
+  },
+  "bird": {
+   "pit": "https://fr.wiktionary.org/wiki/pit"
+  },
+  "birthday": {
+   "fête": "https://en.wiktionary.org/wiki/birthday"
+  },
+  "bite": {
+   "gnaquer": "https://fr.wiktionary.org/wiki/gnaquer",
+   "gniaquer": "https://fr.wiktionary.org/wiki/gniaquer"
+  },
+  "blanket": {
+   "couenne": "https://fr.wiktionary.org/wiki/couenne"
+  },
+  "blogger": {
+   "carnettiste": "https://fr.wiktionary.org/wiki/carnettiste"
+  },
+  "bolt": {
+   "bolt": "https://fr.wiktionary.org/wiki/bolt"
+  },
+  "boring": {
+   "dull": "https://fr.wiktionary.org/wiki/dull"
+  },
+  "bother": {
+   "bâdrer": "https://en.wiktionary.org/wiki/bother"
+  },
+  "bowling": {
+   "quilles": "https://fr.wiktionary.org/wiki/quilles",
+   "salon de quille": "https://fr.wiktionary.org/wiki/salon_de_quille"
+  },
+  "boyfriend": {
+   "chum": "https://en.wiktionary.org/wiki/boyfriend"
+  },
+  "brake": {
+   "brake": "https://fr.wiktionary.org/wiki/brake"
+  },
+  "brandy": {
+   "fort": "https://fr.wiktionary.org/wiki/fort"
+  },
+  "brass": {
+   "brass": "https://fr.wiktionary.org/wiki/brass"
+  },
+  "break": {
+   "chieusser": "https://fr.wiktionary.org/wiki/chieusser",
+   "épécler": "https://fr.wiktionary.org/wiki/%C3%A9p%C3%A9cler"
+  },
+  "breakfast": {
+   "déjeuner": "https://en.wiktionary.org/wiki/breakfast"
+  },
+  "bring": {
+   "amener": "https://fr.wiktionary.org/wiki/amener"
+  },
+  "bubble": {
+   "balloune": "https://fr.wiktionary.org/wiki/balloune"
+  },
+  "bucket": {
+   "chaudière": "https://en.wiktionary.org/wiki/bucket"
+  },
+  "bullshit": {
+   "bullshit": "https://fr.wiktionary.org/wiki/bullshit"
+  },
+  "bumper": {
+   "bumper": "https://fr.wiktionary.org/wiki/bumper"
+  },
+  "butt": {
+   "péteux": "https://fr.wiktionary.org/wiki/p%C3%A9teux"
+  },
+  "cancel": {
+   "canceller": "https://fr.wiktionary.org/wiki/canceller"
+  },
+  "cane": {
+   "bâton": "https://fr.wiktionary.org/wiki/b%C3%A2ton"
+  },
+  "car": {
+   "char": "https://en.wiktionary.org/wiki/car",
+   "bagnole": "https://fr.wiktionary.org/wiki/bagnole",
+   "tacot": "https://fr.wiktionary.org/wiki/tacot"
+  },
+  "carpet": {
+   "tapis-plain": "https://fr.wiktionary.org/wiki/tapis-plain"
+  },
+  "cat": {
+   "noune": "https://en.wiktionary.org/wiki/pussy",
+   "chaton": "https://fr.wiktionary.org/wiki/chaton",
+   "minou": "https://fr.wiktionary.org/wiki/minou"
+  },
+  "catch": {
+   "catcher": "https://fr.wiktionary.org/wiki/catcher"
+  },
+  "cent": {
+   "sou": "https://en.wiktionary.org/wiki/cent",
+   "cenne noire": "https://en.wiktionary.org/wiki/cent",
+   "sou noir": "https://en.wiktionary.org/wiki/cent",
+   "cenne": "https://fr.wiktionary.org/wiki/cenne"
+  },
+  "cheat": {
+   "chinder": "https://fr.wiktionary.org/wiki/chinder",
+   "schinder": "https://fr.wiktionary.org/wiki/schinder"
+  },
+  "cheesecake": {
+   "gâteau au fromage": "https://en.wiktionary.org/wiki/cheesecake"
+  },
+  "chewing-gum": {
+   "gomme à mâcher": "https://en.wiktionary.org/wiki/chewing_gum",
+   "gomme": "https://fr.wiktionary.org/wiki/gomme",
+   "chique": "https://fr.wiktionary.org/wiki/chique",
+   "chiclet": "https://fr.wiktionary.org/wiki/chiclet",
+   "chiquelette": "https://fr.wiktionary.org/wiki/chiquelette"
+  },
+  "child-q7569": {
+   "flo": "https://en.wiktionary.org/wiki/kid"
+  },
+  "chip": {
+   "croustille": "https://en.wiktionary.org/wiki/chip"
+  },
+  "chocolate": {
+   "praline": "https://en.wiktionary.org/wiki/chocolate"
+  },
+  "choke": {
+   "escaner": "https://fr.wiktionary.org/wiki/escaner"
+  },
+  "cigarette": {
+   "smoke": "https://fr.wiktionary.org/wiki/smoke",
+   "cigouille": "https://fr.wiktionary.org/wiki/cigouille"
+  },
+  "clutch": {
+   "clutch": "https://fr.wiktionary.org/wiki/clutch"
+  },
+  "coat": {
+   "coat": "https://fr.wiktionary.org/wiki/coat"
+  },
+  "cold": {
+   "frette": "https://fr.wiktionary.org/wiki/frette"
+  },
+  "come": {
+   "viendre": "https://fr.wiktionary.org/wiki/viendre"
+  },
+  "condom": {
+   "condom": "https://en.wiktionary.org/wiki/condom"
+  },
+  "cone": {
+   "pive": "https://en.wiktionary.org/wiki/cone"
+  },
+  "confirm": {
+   "redire": "https://fr.wiktionary.org/wiki/redire"
+  },
+  "context": {
+   "background": "https://fr.wiktionary.org/wiki/background"
+  },
+  "cook": {
+   "cooker": "https://fr.wiktionary.org/wiki/cooker"
+  },
+  "cope": {
+   "tirer son plan": "https://fr.wiktionary.org/wiki/tirer_son_plan"
+  },
+  "count": {
+   "calculer": "https://fr.wiktionary.org/wiki/calculer"
+  },
+  "courgette": {
+   "zucchini": "https://en.wiktionary.org/wiki/courgette"
+  },
+  "cow": {
+   "cab": "https://fr.wiktionary.org/wiki/cab",
+   "grolle": "https://fr.wiktionary.org/wiki/grolle"
+  },
+  "crack": {
+   "craquelure": "https://fr.wiktionary.org/wiki/craquelure"
+  },
+  "crowded": {
+   "full": "https://fr.wiktionary.org/wiki/full"
+  },
+  "crush": {
+   "écrapoutir": "https://fr.wiktionary.org/wiki/%C3%A9crapoutir",
+   "spotcher": "https://fr.wiktionary.org/wiki/spotcher",
+   "effoirer": "https://fr.wiktionary.org/wiki/effoirer"
+  },
+  "cry": {
+   "bramer": "https://fr.wiktionary.org/wiki/bramer"
+  },
+  "cute": {
+   "quioute": "https://fr.wiktionary.org/wiki/quioute"
+  },
+  "dale": {
+   "coulée": "https://fr.wiktionary.org/wiki/coul%C3%A9e"
+  },
+  "dam": {
+   "dam": "https://fr.wiktionary.org/wiki/dam"
+  },
+  "darkness": {
+   "noirceur": "https://fr.wiktionary.org/wiki/noirceur"
+  },
+  "destroyer": {
+   "contre-torpilleur": "https://en.wiktionary.org/wiki/destroyer"
+  },
+  "diarrhea": {
+   "flu": "https://fr.wiktionary.org/wiki/flu"
+  },
+  "dinner": {
+   "souper": "https://en.wiktionary.org/wiki/dinner"
+  },
+  "disorder": {
+   "cheni": "https://fr.wiktionary.org/wiki/cheni"
+  },
+  "dog": {
+   "pitou": "https://fr.wiktionary.org/wiki/pitou"
+  },
+  "dollar": {
+   "piastre": "https://fr.wiktionary.org/wiki/piastre",
+   "piasse": "https://fr.wiktionary.org/wiki/piasse"
+  },
+  "doughnut": {
+   "smoutebolle": "https://fr.wiktionary.org/wiki/smoutebolle"
+  },
+  "downtown": {
+   "downtown": "https://fr.wiktionary.org/wiki/downtown"
+  },
+  "drill": {
+   "moine": "https://fr.wiktionary.org/wiki/moine"
+  },
+  "drive": {
+   "driver": "https://fr.wiktionary.org/wiki/driver"
+  },
+  "drunk": {
+   "paqueté": "https://en.wiktionary.org/wiki/drunk",
+   "soûlon": "https://en.wiktionary.org/wiki/drunk",
+   "soûlonne": "https://en.wiktionary.org/wiki/drunk",
+   "chaud": "https://fr.wiktionary.org/wiki/chaud",
+   "bitu": "https://fr.wiktionary.org/wiki/bitu",
+   "tibé": "https://fr.wiktionary.org/wiki/tib%C3%A9"
+  },
+  "eager": {
+   "malpatient": "https://fr.wiktionary.org/wiki/malpatient"
+  },
+  "edge": {
+   "tranche": "https://fr.wiktionary.org/wiki/tranche"
+  },
+  "equipment": {
+   "réguine": "https://fr.wiktionary.org/wiki/r%C3%A9guine"
+  },
+  "extreme": {
+   "au cube": "https://fr.wiktionary.org/wiki/au_cube"
+  },
+  "eye": {
+   "queneuille": "https://fr.wiktionary.org/wiki/queneuille"
+  },
+  "fail": {
+   "pocher": "https://fr.wiktionary.org/wiki/pocher"
+  },
+  "fear": {
+   "chienne": "https://fr.wiktionary.org/wiki/chienne",
+   "crainte": "https://fr.wiktionary.org/wiki/crainte",
+   "poeppers": "https://fr.wiktionary.org/wiki/poeppers"
+  },
+  "feel": {
+   "nifler": "https://fr.wiktionary.org/wiki/nifler"
+  },
+  "fell": {
+   "cupesser": "https://fr.wiktionary.org/wiki/cupesser"
+  },
+  "fence": {
+   "bouchure": "https://fr.wiktionary.org/wiki/bouchure"
+  },
+  "fine": {
+   "bûche": "https://fr.wiktionary.org/wiki/b%C3%BBche",
+   "surtaxe": "https://fr.wiktionary.org/wiki/surtaxe"
+  },
+  "fire": {
+   "foyer": "https://fr.wiktionary.org/wiki/foyer"
+  },
+  "firefly": {
+   "mouche à feu": "https://fr.wiktionary.org/wiki/mouche_%C3%A0_feu"
+  },
+  "firmware": {
+   "micrologiciel": "https://en.wiktionary.org/wiki/firmware"
+  },
+  "fix": {
+   "patenter": "https://fr.wiktionary.org/wiki/patenter"
+  },
+  "flat": {
+   "plate": "https://en.wiktionary.org/wiki/flat",
+   "planche": "https://fr.wiktionary.org/wiki/planche"
+  },
+  "fog": {
+   "peuf": "https://fr.wiktionary.org/wiki/peuf"
+  },
+  "fool": {
+   "twit": "https://en.wiktionary.org/wiki/fool"
+  },
+  "football": {
+   "soccer": "https://en.wiktionary.org/wiki/football"
+  },
+  "foreign": {
+   "estranger": "https://fr.wiktionary.org/wiki/estranger",
+   "aubain": "https://fr.wiktionary.org/wiki/aubain"
+  },
+  "forestry": {
+   "foresterie": "https://fr.wiktionary.org/wiki/foresterie"
+  },
+  "fray": {
+   "échiffer": "https://fr.wiktionary.org/wiki/%C3%A9chiffer"
+  },
+  "fuck": {
+   "baise": "https://fr.wiktionary.org/wiki/baise"
+  },
+  "fucking": {
+   "ostie de": "https://en.wiktionary.org/wiki/fucking",
+   "câlisse de": "https://en.wiktionary.org/wiki/fucking"
+  },
+  "gang": {
+   "gang": "https://en.wiktionary.org/wiki/gang"
+  },
+  "garbage": {
+   "bac": "https://fr.wiktionary.org/wiki/bac"
+  },
+  "generous": {
+   "bon": "https://fr.wiktionary.org/wiki/bon"
+  },
+  "girlfriend": {
+   "blonde": "https://en.wiktionary.org/wiki/girlfriend"
+  },
+  "goodbye": {
+   "babaille": "https://fr.wiktionary.org/wiki/babaille",
+   "à la revoyance": "https://fr.wiktionary.org/wiki/%C3%A0_la_revoyance",
+   "tourlou": "https://fr.wiktionary.org/wiki/tourlou"
+  },
+  "gossip": {
+   "mémérage": "https://fr.wiktionary.org/wiki/m%C3%A9m%C3%A9rage"
+  },
+  "grapefruit": {
+   "pamplemousse": "https://fr.wiktionary.org/wiki/pamplemousse"
+  },
+  "guess": {
+   "guesser": "https://fr.wiktionary.org/wiki/guesser"
+  },
+  "gymnasium": {
+   "collège": "https://fr.wiktionary.org/wiki/coll%C3%A8ge"
+  },
+  "half": {
+   "demi": "https://fr.wiktionary.org/wiki/demi"
+  },
+  "hardware": {
+   "gear": "https://fr.wiktionary.org/wiki/gear"
+  },
+  "head": {
+   "cabochon": "https://fr.wiktionary.org/wiki/cabochon",
+   "teston": "https://fr.wiktionary.org/wiki/teston"
+  },
+  "hello": {
+   "kwei": "https://fr.wiktionary.org/wiki/kwei"
+  },
+  "here": {
+   "icitte": "https://fr.wiktionary.org/wiki/icitte"
+  },
+  "highway": {
+   "chaussée": "https://en.wiktionary.org/wiki/highway"
+  },
+  "hole": {
+   "trou": "https://fr.wiktionary.org/wiki/trou"
+  },
+  "homeless": {
+   "itinérant": "https://en.wiktionary.org/wiki/homeless"
+  },
+  "horror": {
+   "zire": "https://fr.wiktionary.org/wiki/zire"
+  },
+  "hose": {
+   "hose": "https://fr.wiktionary.org/wiki/hose"
+  },
+  "house": {
+   "oustau": "https://fr.wiktionary.org/wiki/oustau",
+   "oustaou": "https://fr.wiktionary.org/wiki/oustaou"
+  },
+  "how": {
+   "comment c’est que": "https://fr.wiktionary.org/wiki/comment_c%E2%80%99est_que"
+  },
+  "hut": {
+   "cabane": "https://fr.wiktionary.org/wiki/cabane"
+  },
+  "indicator": {
+   "signofile": "https://en.wiktionary.org/wiki/indicator"
+  },
+  "interesting": {
+   "hot": "https://fr.wiktionary.org/wiki/hot"
+  },
+  "interfere": {
+   "vinculer": "https://fr.wiktionary.org/wiki/vinculer"
+  },
+  "interview": {
+   "entrevue": "https://fr.wiktionary.org/wiki/entrevue"
+  },
+  "jack": {
+   "jack": "https://fr.wiktionary.org/wiki/jack"
+  },
+  "judge": {
+   "magistrat": "https://fr.wiktionary.org/wiki/magistrat",
+   "magistrate": "https://fr.wiktionary.org/wiki/magistrate"
+  },
+  "kick": {
+   "kicker": "https://fr.wiktionary.org/wiki/kicker"
+  },
+  "kindergarten": {
+   "école maternelle": "https://fr.wiktionary.org/wiki/%C3%A9cole_maternelle"
+  },
+  "king": {
+   "roé": "https://fr.wiktionary.org/wiki/ro%C3%A9"
+  },
+  "laundry": {
+   "buanderie": "https://fr.wiktionary.org/wiki/buanderie"
+  },
+  "leader": {
+   "leader": "https://fr.wiktionary.org/wiki/leader"
+  },
+  "library": {
+   "biothèque": "https://fr.wiktionary.org/wiki/bioth%C3%A8que"
+  },
+  "lid": {
+   "couvert": "https://fr.wiktionary.org/wiki/couvert"
+  },
+  "light": {
+   "spot": "https://fr.wiktionary.org/wiki/spot"
+  },
+  "lighter": {
+   "bic": "https://fr.wiktionary.org/wiki/bic"
+  },
+  "like": {
+   "tomber dans l’œil": "https://fr.wiktionary.org/wiki/tomber_dans_l%E2%80%99%C5%93il"
+  },
+  "limestone": {
+   "calcareux": "https://fr.wiktionary.org/wiki/calcareux"
+  },
+  "lip": {
+   "pote": "https://fr.wiktionary.org/wiki/pote",
+   "potte": "https://fr.wiktionary.org/wiki/potte"
+  },
+  "loft": {
+   "galetas": "https://fr.wiktionary.org/wiki/galetas"
+  },
+  "look": {
+   "argarder": "https://fr.wiktionary.org/wiki/argarder",
+   "ar’garder": "https://fr.wiktionary.org/wiki/ar%E2%80%99garder",
+   "r’gorder": "https://fr.wiktionary.org/wiki/r%E2%80%99gorder"
+  },
+  "lucky": {
+   "mardeux": "https://fr.wiktionary.org/wiki/mardeux",
+   "chieux": "https://fr.wiktionary.org/wiki/chieux"
+  },
+  "lunch": {
+   "dîner": "https://en.wiktionary.org/wiki/lunch"
+  },
+  "maiden": {
+   "minoune": "https://fr.wiktionary.org/wiki/minoune"
+  },
+  "maize": {
+   "blé d'Inde": "https://en.wiktionary.org/wiki/maize",
+   "blé d’Inde": "https://fr.wiktionary.org/wiki/bl%C3%A9_d%E2%80%99Inde"
+  },
+  "major": {
+   "major": "https://fr.wiktionary.org/wiki/major"
+  },
+  "mall": {
+   "mail": "https://en.wiktionary.org/wiki/mall"
+  },
+  "maple": {
+   "isérable": "https://fr.wiktionary.org/wiki/is%C3%A9rable"
+  },
+  "masturbate": {
+   "séguer": "https://fr.wiktionary.org/wiki/s%C3%A9guer"
+  },
+  "match": {
+   "chloupette": "https://fr.wiktionary.org/wiki/chloupette"
+  },
+  "mayor": {
+   "bourgmestre": "https://en.wiktionary.org/wiki/mayor",
+   "syndic": "https://fr.wiktionary.org/wiki/syndic",
+   "mairesse": "https://fr.wiktionary.org/wiki/mairesse",
+   "mayeur": "https://fr.wiktionary.org/wiki/mayeur"
+  },
+  "medicine": {
+   "poutingue": "https://fr.wiktionary.org/wiki/poutingue"
+  },
+  "mess": {
+   "chenis": "https://en.wiktionary.org/wiki/mess",
+   "cheni": "https://fr.wiktionary.org/wiki/cheni"
+  },
+  "milkshake": {
+   "lait frappé": "https://en.wiktionary.org/wiki/milkshake"
+  },
+  "minutes": {
+   "protocole": "https://fr.wiktionary.org/wiki/protocole"
+  },
+  "mirror": {
+   "glace": "https://fr.wiktionary.org/wiki/glace"
+  },
+  "mix": {
+   "mêler": "https://fr.wiktionary.org/wiki/m%C3%AAler",
+   "mélangeailler": "https://fr.wiktionary.org/wiki/m%C3%A9langeailler"
+  },
+  "mobile-phone": {
+   "GSM": "https://en.wiktionary.org/wiki/mobile_phone",
+   "téléphone cellulaire": "https://en.wiktionary.org/wiki/mobile_phone",
+   "natel": "https://en.wiktionary.org/wiki/mobile_phone",
+   "mobilophone": "https://fr.wiktionary.org/wiki/mobilophone"
+  },
+  "money": {
+   "foin": "https://fr.wiktionary.org/wiki/foin"
+  },
+  "monster": {
+   "bibitte": "https://fr.wiktionary.org/wiki/bibitte"
+  },
+  "mop": {
+   "vadrouille": "https://en.wiktionary.org/wiki/mop",
+   "moppe": "https://en.wiktionary.org/wiki/mop",
+   "torchon": "https://en.wiktionary.org/wiki/mop",
+   "panosse": "https://fr.wiktionary.org/wiki/panosse",
+   "mop": "https://fr.wiktionary.org/wiki/mop"
+  },
+  "morning": {
+   "avant-midi": "https://en.wiktionary.org/wiki/morning"
+  },
+  "mother": {
+   "môman": "https://fr.wiktionary.org/wiki/m%C3%B4man"
+  },
+  "motorcycle": {
+   "bécyque": "https://fr.wiktionary.org/wiki/b%C3%A9cyque",
+   "bicycle à gaz": "https://fr.wiktionary.org/wiki/bicycle_%C3%A0_gaz",
+   "bécike à gaz": "https://fr.wiktionary.org/wiki/b%C3%A9cike_%C3%A0_gaz"
+  },
+  "mouth": {
+   "mâche-patate": "https://fr.wiktionary.org/wiki/m%C3%A2che-patate"
+  },
+  "move": {
+   "voguer": "https://fr.wiktionary.org/wiki/voguer"
+  },
+  "much": {
+   "bravement": "https://fr.wiktionary.org/wiki/bravement",
+   "en mautadit": "https://fr.wiktionary.org/wiki/en_mautadit",
+   "en torpinouche": "https://fr.wiktionary.org/wiki/en_torpinouche",
+   "une beurrée": "https://fr.wiktionary.org/wiki/une_beurr%C3%A9e",
+   "en sale": "https://fr.wiktionary.org/wiki/en_sale"
+  },
+  "music": {
+   "beat": "https://fr.wiktionary.org/wiki/beat"
+  },
+  "naive": {
+   "gnochon": "https://fr.wiktionary.org/wiki/gnochon"
+  },
+  "naughty": {
+   "chétit": "https://fr.wiktionary.org/wiki/ch%C3%A9tit"
+  },
+  "neglected": {
+   "garroché": "https://fr.wiktionary.org/wiki/garroch%C3%A9"
+  },
+  "nevertheless": {
+   "quand même": "https://fr.wiktionary.org/wiki/quand_m%C3%AAme"
+  },
+  "newspaper": {
+   "canard": "https://fr.wiktionary.org/wiki/canard"
+  },
+  "ninety": {
+   "nonante": "https://en.wiktionary.org/wiki/ninety"
+  },
+  "noise": {
+   "tamponne": "https://fr.wiktionary.org/wiki/tamponne"
+  },
+  "nonsense": {
+   "nounounerie": "https://fr.wiktionary.org/wiki/nounounerie"
+  },
+  "nose": {
+   "niflet": "https://fr.wiktionary.org/wiki/niflet"
+  },
+  "notebook": {
+   "carnet": "https://fr.wiktionary.org/wiki/carnet"
+  },
+  "nowadays": {
+   "présentement": "https://en.wiktionary.org/wiki/nowadays"
+  },
+  "obviously": {
+   "comme de raison": "https://fr.wiktionary.org/wiki/comme_de_raison"
+  },
+  "overtime": {
+   "overtime": "https://fr.wiktionary.org/wiki/overtime",
+   "surtemps": "https://fr.wiktionary.org/wiki/surtemps"
+  },
+  "parking": {
+   "stationnement": "https://fr.wiktionary.org/wiki/stationnement"
+  },
+  "party": {
+   "party": "https://en.wiktionary.org/wiki/party"
+  },
+  "peanut": {
+   "pinotte": "https://en.wiktionary.org/wiki/peanut",
+   "peanut": "https://fr.wiktionary.org/wiki/peanut",
+   "pinote": "https://fr.wiktionary.org/wiki/pinote"
+  },
+  "penis": {
+   "quette": "https://fr.wiktionary.org/wiki/quette",
+   "pissette": "https://fr.wiktionary.org/wiki/pissette",
+   "chichourle": "https://fr.wiktionary.org/wiki/chichourle",
+   "chichoune": "https://fr.wiktionary.org/wiki/chichoune",
+   "bout de bat": "https://fr.wiktionary.org/wiki/bout_de_bat",
+   "bisole": "https://fr.wiktionary.org/wiki/bisole"
+  },
+  "photograph": {
+   "portrait": "https://fr.wiktionary.org/wiki/portrait"
+  },
+  "pie": {
+   "gâteau": "https://fr.wiktionary.org/wiki/g%C3%A2teau"
+  },
+  "pillow": {
+   "coussin": "https://fr.wiktionary.org/wiki/coussin"
+  },
+  "pinch": {
+   "piger": "https://fr.wiktionary.org/wiki/piger"
+  },
+  "plum": {
+   "biloque": "https://fr.wiktionary.org/wiki/biloque"
+  },
+  "podcast": {
+   "balado": "https://en.wiktionary.org/wiki/podcast"
+  },
+  "police-officer": {
+   "police": "https://en.wiktionary.org/wiki/cop"
+  },
+  "pride": {
+   "fierté": "https://en.wiktionary.org/wiki/Pride"
+  },
+  "procedure": {
+   "pomérance": "https://fr.wiktionary.org/wiki/pom%C3%A9rance"
+  },
+  "properly": {
+   "comme du monde": "https://fr.wiktionary.org/wiki/comme_du_monde"
+  },
+  "prosecutor": {
+   "prélocuteur": "https://fr.wiktionary.org/wiki/pr%C3%A9locuteur"
+  },
+  "pump": {
+   "push-up": "https://fr.wiktionary.org/wiki/push-up"
+  },
+  "purse": {
+   "sacoche": "https://fr.wiktionary.org/wiki/sacoche"
+  },
+  "push": {
+   "stoumper": "https://fr.wiktionary.org/wiki/stoumper"
+  },
+  "put": {
+   "ploguer": "https://fr.wiktionary.org/wiki/ploguer"
+  },
+  "quantity": {
+   "quéquette": "https://fr.wiktionary.org/wiki/qu%C3%A9quette"
+  },
+  "reduce": {
+   "abaisser": "https://fr.wiktionary.org/wiki/abaisser"
+  },
+  "referendum": {
+   "votation": "https://fr.wiktionary.org/wiki/votation"
+  },
+  "render": {
+   "remettre": "https://fr.wiktionary.org/wiki/remettre"
+  },
+  "representative": {
+   "député": "https://fr.wiktionary.org/wiki/d%C3%A9put%C3%A9"
+  },
+  "resident": {
+   "habitant": "https://fr.wiktionary.org/wiki/habitant"
+  },
+  "return": {
+   "revirer": "https://fr.wiktionary.org/wiki/revirer",
+   "se rentourner": "https://fr.wiktionary.org/wiki/se_rentourner",
+   "rentourner": "https://fr.wiktionary.org/wiki/rentourner",
+   "renvenir": "https://fr.wiktionary.org/wiki/renvenir"
+  },
+  "rhythm": {
+   "beat": "https://fr.wiktionary.org/wiki/beat"
+  },
+  "ribbon": {
+   "tavelle": "https://fr.wiktionary.org/wiki/tavelle"
+  },
+  "ride": {
+   "grebatter": "https://fr.wiktionary.org/wiki/grebatter"
+  },
+  "rooster": {
+   "jau": "https://fr.wiktionary.org/wiki/jau",
+   "djao": "https://fr.wiktionary.org/wiki/djao"
+  },
+  "rotation": {
+   "tournus": "https://fr.wiktionary.org/wiki/tournus"
+  },
+  "round": {
+   "cercle": "https://fr.wiktionary.org/wiki/cercle"
+  },
+  "rubber": {
+   "condom": "https://en.wiktionary.org/wiki/rubber",
+   "rubber": "https://fr.wiktionary.org/wiki/rubber",
+   "robeur": "https://fr.wiktionary.org/wiki/robeur"
+  },
+  "scare": {
+   "épouairer": "https://fr.wiktionary.org/wiki/%C3%A9pouairer"
+  },
+  "scared": {
+   "avoir la chienne": "https://fr.wiktionary.org/wiki/avoir_la_chienne"
+  },
+  "scrap": {
+   "scrap": "https://fr.wiktionary.org/wiki/scrap"
+  },
+  "search": {
+   "fougner": "https://fr.wiktionary.org/wiki/fougner"
+  },
+  "section": {
+   "article": "https://en.wiktionary.org/wiki/section"
+  },
+  "see": {
+   "woir": "https://fr.wiktionary.org/wiki/woir"
+  },
+  "semester": {
+   "session": "https://fr.wiktionary.org/wiki/session"
+  },
+  "separation": {
+   "slittage": "https://fr.wiktionary.org/wiki/slittage"
+  },
+  "service": {
+   "prestation": "https://fr.wiktionary.org/wiki/prestation"
+  },
+  "seventy": {
+   "septante": "https://en.wiktionary.org/wiki/seventy"
+  },
+  "severe": {
+   "méchant": "https://fr.wiktionary.org/wiki/m%C3%A9chant"
+  },
+  "shake": {
+   "taguenasser": "https://fr.wiktionary.org/wiki/taguenasser"
+  },
+  "shape": {
+   "shape": "https://fr.wiktionary.org/wiki/shape"
+  },
+  "shelf": {
+   "tablard": "https://en.wiktionary.org/wiki/shelf",
+   "tablar": "https://fr.wiktionary.org/wiki/tablar"
+  },
+  "shock": {
+   "secousse": "https://fr.wiktionary.org/wiki/secousse"
+  },
+  "shoe": {
+   "soulier": "https://fr.wiktionary.org/wiki/soulier"
+  },
+  "shopping": {
+   "magasinage": "https://en.wiktionary.org/wiki/shopping"
+  },
+  "shy": {
+   "gêné": "https://en.wiktionary.org/wiki/shy"
+  },
+  "sink": {
+   "sink": "https://fr.wiktionary.org/wiki/sink",
+   "signe": "https://fr.wiktionary.org/wiki/signe",
+   "cuve": "https://fr.wiktionary.org/wiki/cuve",
+   "cygne": "https://fr.wiktionary.org/wiki/cygne"
+  },
+  "slide": {
+   "glissoire": "https://en.wiktionary.org/wiki/slide",
+   "glissade": "https://en.wiktionary.org/wiki/slide"
+  },
+  "smoke": {
+   "boucane": "https://fr.wiktionary.org/wiki/boucane"
+  },
+  "snack": {
+   "agoûter": "https://fr.wiktionary.org/wiki/ago%C3%BBter"
+  },
+  "sneaker": {
+   "espadrille": "https://en.wiktionary.org/wiki/sneaker"
+  },
+  "soccer": {
+   "soccer": "https://en.wiktionary.org/wiki/soccer"
+  },
+  "sock": {
+   "bas": "https://en.wiktionary.org/wiki/sock"
+  },
+  "soda": {
+   "liqueur": "https://en.wiktionary.org/wiki/soda"
+  },
+  "soft": {
+   "slaque": "https://fr.wiktionary.org/wiki/slaque"
+  },
+  "solve": {
+   "solver": "https://fr.wiktionary.org/wiki/solver"
+  },
+  "song": {
+   "toune": "https://fr.wiktionary.org/wiki/toune"
+  },
+  "soon": {
+   "betôt": "https://fr.wiktionary.org/wiki/bet%C3%B4t"
+  },
+  "sperm": {
+   "dèche": "https://fr.wiktionary.org/wiki/d%C3%A8che"
+  },
+  "spider": {
+   "tataragne": "https://fr.wiktionary.org/wiki/tataragne"
+  },
+  "splash": {
+   "spitter": "https://fr.wiktionary.org/wiki/spitter",
+   "resquiter": "https://fr.wiktionary.org/wiki/resquiter",
+   "splasher": "https://fr.wiktionary.org/wiki/splasher",
+   "esfritcher": "https://fr.wiktionary.org/wiki/esfritcher"
+  },
+  "spoil": {
+   "morpionner": "https://fr.wiktionary.org/wiki/morpionner"
+  },
+  "sponsor": {
+   "commanditaire": "https://en.wiktionary.org/wiki/sponsor"
+  },
+  "spouse": {
+   "conjoint": "https://fr.wiktionary.org/wiki/conjoint"
+  },
+  "squash": {
+   "coucourde": "https://fr.wiktionary.org/wiki/coucourde"
+  },
+  "squirrel": {
+   "écureau": "https://fr.wiktionary.org/wiki/%C3%A9cureau"
+  },
+  "stable": {
+   "écurie": "https://fr.wiktionary.org/wiki/%C3%A9curie"
+  },
+  "statue": {
+   "posture": "https://fr.wiktionary.org/wiki/posture"
+  },
+  "stick": {
+   "crosse": "https://fr.wiktionary.org/wiki/crosse",
+   "baguette": "https://fr.wiktionary.org/wiki/baguette",
+   "chtekr": "https://fr.wiktionary.org/wiki/chtekr"
+  },
+  "stone": {
+   "roche": "https://fr.wiktionary.org/wiki/roche"
+  },
+  "straight": {
+   "drette": "https://fr.wiktionary.org/wiki/drette"
+  },
+  "stroke": {
+   "niâcer": "https://fr.wiktionary.org/wiki/ni%C3%A2cer",
+   "minoucher": "https://fr.wiktionary.org/wiki/minoucher"
+  },
+  "stubborn": {
+   "bucké": "https://fr.wiktionary.org/wiki/buck%C3%A9"
+  },
+  "stunned": {
+   "ébaroui": "https://fr.wiktionary.org/wiki/%C3%A9baroui"
+  },
+  "surround": {
+   "encerner": "https://fr.wiktionary.org/wiki/encerner"
+  },
+  "sweep": {
+   "éterdre": "https://fr.wiktionary.org/wiki/%C3%A9terdre"
+  },
+  "swing": {
+   "balancine": "https://fr.wiktionary.org/wiki/balancine"
+  },
+  "t-shirt": {
+   "chandail": "https://en.wiktionary.org/wiki/T-shirt"
+  },
+  "talk": {
+   "babeler": "https://fr.wiktionary.org/wiki/babeler",
+   "placoter": "https://fr.wiktionary.org/wiki/placoter",
+   "badgeuler": "https://fr.wiktionary.org/wiki/badgeuler"
+  },
+  "tank": {
+   "tank": "https://en.wiktionary.org/wiki/tank"
+  },
+  "target": {
+   "target": "https://fr.wiktionary.org/wiki/target"
+  },
+  "television": {
+   "TV": "https://fr.wiktionary.org/wiki/TV"
+  },
+  "throw": {
+   "baquer": "https://fr.wiktionary.org/wiki/baquer"
+  },
+  "tip": {
+   "bonne-main": "https://en.wiktionary.org/wiki/tip",
+   "dringuelle": "https://en.wiktionary.org/wiki/tip",
+   "tip": "https://fr.wiktionary.org/wiki/tip",
+   "tringuelte": "https://fr.wiktionary.org/wiki/tringuelte"
+  },
+  "toast": {
+   "rôtie": "https://en.wiktionary.org/wiki/toast"
+  },
+  "toilet": {
+   "salle de bain": "https://en.wiktionary.org/wiki/toilet",
+   "cagadou": "https://fr.wiktionary.org/wiki/cagadou"
+  },
+  "tonight": {
+   "au soir": "https://en.wiktionary.org/wiki/tonight",
+   "à soir": "https://en.wiktionary.org/wiki/tonight"
+  },
+  "toy": {
+   "bébelle": "https://fr.wiktionary.org/wiki/b%C3%A9belle"
+  },
+  "trailer": {
+   "trailer": "https://fr.wiktionary.org/wiki/trailer"
+  },
+  "train": {
+   "tchouktchouk": "https://fr.wiktionary.org/wiki/tchouktchouk"
+  },
+  "trauma": {
+   "victimisation": "https://fr.wiktionary.org/wiki/victimisation"
+  },
+  "tray": {
+   "cabaret": "https://en.wiktionary.org/wiki/tray"
+  },
+  "truck": {
+   "truck": "https://fr.wiktionary.org/wiki/truck",
+   "dix-huit roues": "https://fr.wiktionary.org/wiki/dix-huit_roues"
+  },
+  "tyre": {
+   "rubber": "https://fr.wiktionary.org/wiki/rubber",
+   "tire": "https://fr.wiktionary.org/wiki/tire",
+   "robeur": "https://fr.wiktionary.org/wiki/robeur"
+  },
+  "ugly": {
+   "laite": "https://fr.wiktionary.org/wiki/laite",
+   "pouet": "https://fr.wiktionary.org/wiki/pouet"
+  },
+  "understandable": {
+   "comprenable": "https://en.wiktionary.org/wiki/understandable"
+  },
+  "unpleasant": {
+   "tough": "https://fr.wiktionary.org/wiki/tough"
+  },
+  "usual": {
+   "ordinaire": "https://fr.wiktionary.org/wiki/ordinaire"
+  },
+  "van": {
+   "panel": "https://fr.wiktionary.org/wiki/panel",
+   "pick-up truck": "https://fr.wiktionary.org/wiki/pick-up_truck"
+  },
+  "verification": {
+   "check-up": "https://fr.wiktionary.org/wiki/check-up"
+  },
+  "view": {
+   "visionnement": "https://en.wiktionary.org/wiki/view"
+  },
+  "walnut": {
+   "neyer": "https://fr.wiktionary.org/wiki/neyer"
+  },
+  "wash": {
+   "washer": "https://fr.wiktionary.org/wiki/washer"
+  },
+  "watch": {
+   "péclet": "https://fr.wiktionary.org/wiki/p%C3%A9clet"
+  },
+  "weekend": {
+   "fin de semaine": "https://en.wiktionary.org/wiki/weekend"
+  },
+  "whistle": {
+   "subler": "https://fr.wiktionary.org/wiki/subler"
+  },
+  "wholesale": {
+   "en bloc": "https://fr.wiktionary.org/wiki/en_bloc"
+  },
+  "whore": {
+   "tabarnouche": "https://fr.wiktionary.org/wiki/tabarnouche"
+  },
+  "why": {
+   "à cause": "https://fr.wiktionary.org/wiki/%C3%A0_cause"
+  },
+  "window": {
+   "vitre": "https://fr.wiktionary.org/wiki/vitre",
+   "châssis": "https://fr.wiktionary.org/wiki/ch%C3%A2ssis"
+  },
+  "wipe": {
+   "wiper": "https://fr.wiktionary.org/wiki/wiper"
+  },
+  "workshop": {
+   "shop": "https://fr.wiktionary.org/wiki/shop"
+  }
+ }
+}

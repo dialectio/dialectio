@@ -1,0 +1,4 @@
+# Words app.importers.wiktionary_regional must not tie to a concept (wrong meaning):
+# <language> <concept slug> <word>
+ukr sugar солодець
+ukr blackberry чорниця

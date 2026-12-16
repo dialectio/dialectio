@@ -1,0 +1,1839 @@
+{
+ "_comment": "Regional words found by app.importers.wiktionary_regional from Wiktionary usage labels (CC BY-SA 4.0), tied to concepts automatically: drafts to be checked by speakers. Regenerate with `wiktionary_regional build`.",
+ "absence": {
+  "deu-austria": [
+   "Absenz"
+  ],
+  "deu-switzerland": [
+   "Absenz"
+  ]
+ },
+ "accommodation": {
+  "deu-austria": [
+   "Nächtigung"
+  ],
+  "deu-switzerland": [
+   "Logiernacht"
+  ]
+ },
+ "actually": {
+  "deu-austria": [
+   "faktisch"
+  ]
+ },
+ "admit": {
+  "deu-austria": [
+   "einbekennen"
+  ]
+ },
+ "advance": {
+  "deu-austria": [
+   "Angabe"
+  ]
+ },
+ "again": {
+  "deu-austria": [
+   "neuerdings"
+  ],
+  "deu-switzerland": [
+   "neuerdings"
+  ]
+ },
+ "ambulance": {
+  "deu-austria": [
+   "Rettung"
+  ]
+ },
+ "applicant": {
+  "deu-austria": [
+   "Proponent"
+  ]
+ },
+ "apricot": {
+  "deu-austria": [
+   "Marille"
+  ]
+ },
+ "backward": {
+  "deu-austria": [
+   "retour"
+  ],
+  "deu-switzerland": [
+   "retour"
+  ]
+ },
+ "bacon": {
+  "deu-austria": [
+   "Wammerl"
+  ]
+ },
+ "banker": {
+  "deu-switzerland": [
+   "Bänkler"
+  ]
+ },
+ "barbecue": {
+  "deu-switzerland": [
+   "bräteln",
+   "grillieren"
+  ]
+ },
+ "barn": {
+  "deu-swabian": [
+   "Scheuer"
+  ]
+ },
+ "bed": {
+  "deu-central-east": [
+   "Molle"
+  ]
+ },
+ "behind": {
+  "deu-austria": [
+   "rückwärts"
+  ]
+ },
+ "bell-pepper": {
+  "deu-switzerland": [
+   "Peperoni"
+  ]
+ },
+ "bicycle": {
+  "deu-austria": [
+   "Radl"
+  ],
+  "deu-north": [
+   "Leeze"
+  ],
+  "deu-northeast": [
+   "Leeze"
+  ],
+  "deu-switzerland": [
+   "Velo"
+  ]
+ },
+ "birthday": {
+  "deu-switzerland": [
+   "Geburi"
+  ]
+ },
+ "blow": {
+  "deu-bavarian": [
+   "winden"
+  ],
+  "deu-swabian": [
+   "winden"
+  ],
+  "deu-switzerland": [
+   "winden"
+  ]
+ },
+ "boy": {
+  "deu-austria": [
+   "Bub"
+  ],
+  "deu-switzerland": [
+   "Bub"
+  ]
+ },
+ "brother": {
+  "deu-berlin": [
+   "Atze"
+  ]
+ },
+ "butcher": {
+  "deu-austria": [
+   "Fleischhauer"
+  ]
+ },
+ "butter": {
+  "deu-switzerland": [
+   "Anke"
+  ]
+ },
+ "butterfly": {
+  "deu-switzerland": [
+   "Sommervogel"
+  ]
+ },
+ "call": {
+  "deu-switzerland": [
+   "telefonieren"
+  ]
+ },
+ "candy": {
+  "deu-austria": [
+   "Zuckerl"
+  ]
+ },
+ "cauliflower": {
+  "deu-austria": [
+   "Karfiol"
+  ]
+ },
+ "chair": {
+  "deu-austria": [
+   "Sessel"
+  ]
+ },
+ "chandelier": {
+  "deu-austria": [
+   "Luster"
+  ]
+ },
+ "cheesecake": {
+  "deu-austria": [
+   "Topfentorte"
+  ]
+ },
+ "chin": {
+  "deu-central-west": [
+   "Kjen"
+  ]
+ },
+ "chocolate": {
+  "deu-switzerland": [
+   "Schoggi"
+  ]
+ },
+ "clothes": {
+  "deu-austria": [
+   "Gewand"
+  ]
+ },
+ "comb": {
+  "deu-central-west": [
+   "Rappe"
+  ]
+ },
+ "condom": {
+  "deu-switzerland": [
+   "Verhüterli"
+  ]
+ },
+ "cooper": {
+  "deu-austria": [
+   "Binder"
+  ],
+  "deu-bavarian": [
+   "Binder"
+  ],
+  "deu-swabian": [
+   "Binder"
+  ]
+ },
+ "cork": {
+  "deu-austria": [
+   "Kork"
+  ],
+  "deu-central-east": [
+   "Kork"
+  ]
+ },
+ "courgette": {
+  "deu-switzerland": [
+   "Zucchetti"
+  ]
+ },
+ "crazy": {
+  "deu-austria": [
+   "deppert"
+  ]
+ },
+ "cream": {
+  "deu-austria": [
+   "Obers",
+   "Schmetten",
+   "Schlagobers"
+  ],
+  "deu-central-east": [
+   "Schmetten"
+  ]
+ },
+ "crowd": {
+  "deu-switzerland": [
+   "Harst"
+  ]
+ },
+ "cupboard": {
+  "deu-austria": [
+   "Kasten"
+  ],
+  "deu-switzerland": [
+   "Kasten"
+  ]
+ },
+ "curb": {
+  "deu-austria": [
+   "Randstein",
+   "Gehsteigkante"
+  ],
+  "deu-bavarian": [
+   "Gehsteigkante"
+  ],
+  "deu-switzerland": [
+   "Randstein"
+  ]
+ },
+ "curious": {
+  "deu-switzerland": [
+   "wunderfitzig"
+  ]
+ },
+ "cushion": {
+  "deu-austria": [
+   "Polster"
+  ]
+ },
+ "deaf": {
+  "deu-austria": [
+   "derisch"
+  ]
+ },
+ "defense": {
+  "deu-switzerland": [
+   "Wuhr"
+  ]
+ },
+ "department": {
+  "deu-switzerland": [
+   "Departement"
+  ]
+ },
+ "deposit": {
+  "deu-switzerland": [
+   "Hinterlegung"
+  ]
+ },
+ "description": {
+  "deu-switzerland": [
+   "Beschrieb"
+  ]
+ },
+ "detailed": {
+  "deu-switzerland": [
+   "einlässlich"
+  ]
+ },
+ "disappear": {
+  "deu-austria": [
+   "hutschen"
+  ]
+ },
+ "drunk": {
+  "deu-austria": [
+   "fett",
+   "ölig"
+  ]
+ },
+ "elder": {
+  "deu-austria": [
+   "Holler"
+  ],
+  "deu-bavarian": [
+   "Holler"
+  ],
+  "deu-swabian": [
+   "Holler"
+  ]
+ },
+ "embarrassing": {
+  "deu-switzerland": [
+   "bemühend"
+  ]
+ },
+ "ending": {
+  "deu-austria": [
+   "Dekurs"
+  ]
+ },
+ "envelope": {
+  "deu-switzerland": [
+   "Couvert"
+  ]
+ },
+ "fail": {
+  "deu-austria": [
+   "derstessen"
+  ],
+  "deu-bavarian": [
+   "derstessen"
+  ]
+ },
+ "fair": {
+  "deu-austria": [
+   "Kirchtag"
+  ]
+ },
+ "fell": {
+  "deu-austria": [
+   "schlägern"
+  ]
+ },
+ "fence": {
+  "deu-switzerland": [
+   "Hag"
+  ]
+ },
+ "fifty": {
+  "deu-austria": [
+   "fuchzig"
+  ]
+ },
+ "fish": {
+  "deu-central-west": [
+   "Fusch"
+  ]
+ },
+ "fix": {
+  "deu-austria": [
+   "richten"
+  ],
+  "deu-switzerland": [
+   "richten"
+  ]
+ },
+ "food": {
+  "deu-northrhine": [
+   "acheln"
+  ]
+ },
+ "foot": {
+  "deu-switzerland": [
+   "Fuss"
+  ]
+ },
+ "football": {
+  "deu-switzerland": [
+   "Fussball"
+  ]
+ },
+ "footballer": {
+  "deu-switzerland": [
+   "Fussballer",
+   "Fussballerin",
+   "Fussballspieler",
+   "Fussballspielerin"
+  ]
+ },
+ "freeze": {
+  "deu-switzerland": [
+   "glaren"
+  ]
+ },
+ "friend": {
+  "deu-berlin": [
+   "Atze"
+  ]
+ },
+ "fun": {
+  "deu-austria": [
+   "Hetz"
+  ]
+ },
+ "funeral": {
+  "deu-austria": [
+   "Leiche",
+   "Verabschiedung"
+  ]
+ },
+ "furious": {
+  "deu-austria": [
+   "schiach"
+  ]
+ },
+ "furthermore": {
+  "deu-switzerland": [
+   "nebstdem"
+  ]
+ },
+ "future": {
+  "deu-austria": [
+   "Hinkunft"
+  ]
+ },
+ "gather": {
+  "deu-switzerland": [
+   "besammeln"
+  ]
+ },
+ "girl": {
+  "deu-central-west": [
+   "Maadche"
+  ]
+ },
+ "girlfriend": {
+  "deu-berlin": [
+   "Atze"
+  ]
+ },
+ "go": {
+  "deu-central-east": [
+   "machen"
+  ]
+ },
+ "goat": {
+  "deu-austria": [
+   "Geiß"
+  ],
+  "deu-central-west": [
+   "Geiß"
+  ],
+  "deu-switzerland": [
+   "Geiß"
+  ]
+ },
+ "goodbye": {
+  "deu-austria": [
+   "auf Wiederschauen",
+   "pfiat di"
+  ]
+ },
+ "grandfather": {
+  "deu-austria": [
+   "Ahn"
+  ],
+  "deu-switzerland": [
+   "Grossvater"
+  ]
+ },
+ "guilty": {
+  "deu-switzerland": [
+   "fehlbar"
+  ]
+ },
+ "head": {
+  "deu-northrhine": [
+   "Omme"
+  ]
+ },
+ "headache": {
+  "deu-austria": [
+   "Schädelweh"
+  ]
+ },
+ "helicopter": {
+  "deu-switzerland": [
+   "Heli"
+  ]
+ },
+ "hello": {
+  "deu-austria": [
+   "grüß Gott"
+  ]
+ },
+ "holiday": {
+  "deu-swabian": [
+   "Faidich"
+  ]
+ },
+ "horse": {
+  "deu-austria": [
+   "Ross"
+  ],
+  "deu-switzerland": [
+   "Ross"
+  ]
+ },
+ "hospital": {
+  "deu-austria": [
+   "Spital"
+  ],
+  "deu-switzerland": [
+   "Spital"
+  ]
+ },
+ "injection": {
+  "deu-austria": [
+   "Jaukerl"
+  ]
+ },
+ "january": {
+  "deu-austria": [
+   "Jänner"
+  ],
+  "deu-switzerland": [
+   "Jänner"
+  ]
+ },
+ "jar": {
+  "deu-austria": [
+   "Kumpf"
+  ],
+  "deu-bavarian": [
+   "Kumpf"
+  ],
+  "deu-swabian": [
+   "Kumpf"
+  ]
+ },
+ "jealous": {
+  "deu-swabian": [
+   "schalu"
+  ]
+ },
+ "jump": {
+  "deu-austria": [
+   "hupfen"
+  ],
+  "deu-bavarian": [
+   "hupfen"
+  ]
+ },
+ "kale": {
+  "deu-switzerland": [
+   "Federkohl"
+  ]
+ },
+ "kiss": {
+  "deu-austria": [
+   "schmusen",
+   "busseln",
+   "busserln"
+  ],
+  "deu-bavarian": [
+   "busseln"
+  ],
+  "deu-swabian": [
+   "busseln"
+  ]
+ },
+ "language": {
+  "deu-central-west": [
+   "Sproch"
+  ]
+ },
+ "lawyer": {
+  "deu-switzerland": [
+   "Fürsprecherin"
+  ]
+ },
+ "leg": {
+  "deu-austria": [
+   "Fuß"
+  ],
+  "deu-bavarian": [
+   "Fuß"
+  ],
+  "deu-swabian": [
+   "Fuß"
+  ]
+ },
+ "liable": {
+  "deu-austria": [
+   "haftbar"
+  ],
+  "deu-switzerland": [
+   "fehlbar"
+  ]
+ },
+ "loft": {
+  "deu-central-east": [
+   "Boden"
+  ],
+  "deu-central-west": [
+   "Speicher"
+  ],
+  "deu-switzerland": [
+   "Estrich",
+   "Winde"
+  ]
+ },
+ "maize": {
+  "deu-austria": [
+   "Kukuruz",
+   "Türken"
+  ]
+ },
+ "manage": {
+  "deu-austria": [
+   "gestionieren"
+  ]
+ },
+ "mobile-phone": {
+  "deu-switzerland": [
+   "Natel"
+  ]
+ },
+ "money": {
+  "deu-austria": [
+   "Marie",
+   "Gerstl"
+  ]
+ },
+ "moreover": {
+  "deu-austria": [
+   "weiters"
+  ],
+  "deu-switzerland": [
+   "weiters"
+  ]
+ },
+ "mother": {
+  "deu-switzerland": [
+   "Mami"
+  ]
+ },
+ "motorcycle": {
+  "deu-switzerland": [
+   "Töff"
+  ]
+ },
+ "mouth": {
+  "deu-central-west": [
+   "Gosche"
+  ]
+ },
+ "mud": {
+  "deu-austria": [
+   "Gatsch"
+  ],
+  "deu-bavarian": [
+   "Gatsch"
+  ]
+ },
+ "mushroom": {
+  "deu-austria": [
+   "Schwammerl"
+  ],
+  "deu-bavarian": [
+   "Schwammerl"
+  ]
+ },
+ "new": {
+  "deu-central-west": [
+   "nai"
+  ]
+ },
+ "old": {
+  "deu-switzerland": [
+   "a."
+  ]
+ },
+ "pancake": {
+  "deu-austria": [
+   "Palatschinken",
+   "Palatschinke"
+  ]
+ },
+ "parade": {
+  "deu-switzerland": [
+   "Dislozierung"
+  ]
+ },
+ "pedestrian": {
+  "deu-austria": [
+   "Fußgeher",
+   "Fußgeherin"
+  ]
+ },
+ "pen": {
+  "deu-austria": [
+   "Füllfeder"
+  ],
+  "deu-switzerland": [
+   "Füllfeder"
+  ]
+ },
+ "pick": {
+  "deu-austria": [
+   "Haue"
+  ],
+  "deu-switzerland": [
+   "Haue"
+  ]
+ },
+ "pillow": {
+  "deu-austria": [
+   "Ruhekissen",
+   "Kopfpolster",
+   "Polster"
+  ]
+ },
+ "pin": {
+  "deu-austria": [
+   "Spennadel"
+  ]
+ },
+ "pinch": {
+  "deu-central-west": [
+   "petzen"
+  ]
+ },
+ "pine-tree": {
+  "deu-austria": [
+   "Föhre"
+  ]
+ },
+ "planet": {
+  "deu-central-west": [
+   "planed"
+  ]
+ },
+ "pleasant": {
+  "deu-austria": [
+   "gustiös"
+  ]
+ },
+ "pledge": {
+  "deu-austria": [
+   "Versatzstück"
+  ]
+ },
+ "plum": {
+  "deu-central-west": [
+   "Quetsche"
+  ]
+ },
+ "pocket": {
+  "deu-austria": [
+   "Sack"
+  ],
+  "deu-switzerland": [
+   "Sack"
+  ]
+ },
+ "potato": {
+  "deu-austria": [
+   "Erdapfel",
+   "Bramburi"
+  ]
+ },
+ "potter": {
+  "deu-austria": [
+   "Häfner",
+   "Hafner"
+  ],
+  "deu-switzerland": [
+   "Häfner",
+   "Hafner"
+  ]
+ },
+ "prepare": {
+  "deu-austria": [
+   "richten"
+  ],
+  "deu-switzerland": [
+   "richten"
+  ]
+ },
+ "prison": {
+  "deu-austria": [
+   "Justizanstalt"
+  ]
+ },
+ "punish": {
+  "deu-switzerland": [
+   "büßen"
+  ]
+ },
+ "quarter": {
+  "deu-northeast": [
+   "Kiez"
+  ]
+ },
+ "rain": {
+  "deu-central-east": [
+   "Maium"
+  ]
+ },
+ "ram": {
+  "deu-austria": [
+   "Schöps"
+  ]
+ },
+ "refrigerator": {
+  "deu-austria": [
+   "Eiskasten"
+  ]
+ },
+ "rent": {
+  "deu-austria": [
+   "Mietzins"
+  ],
+  "deu-switzerland": [
+   "Mietzins"
+  ]
+ },
+ "reservation": {
+  "deu-switzerland": [
+   "Reservation"
+  ]
+ },
+ "respectively": {
+  "deu-austria": [
+   "beziehentlich"
+  ]
+ },
+ "rooster": {
+  "deu-austria": [
+   "Gockel"
+  ]
+ },
+ "rumor": {
+  "deu-austria": [
+   "Ondit"
+  ]
+ },
+ "sandwich": {
+  "deu-berlin": [
+   "Stulle"
+  ],
+  "deu-northeast": [
+   "Stulle"
+  ]
+ },
+ "scrap": {
+  "deu-austria": [
+   "Geraffel"
+  ]
+ },
+ "search": {
+  "deu-austria": [
+   "stieren"
+  ]
+ },
+ "second-person-plural": {
+  "deu-austria": [
+   "S’"
+  ]
+ },
+ "sell": {
+  "deu-austria": [
+   "verschleißen"
+  ]
+ },
+ "shit": {
+  "deu-switzerland": [
+   "Scheisse",
+   "Scheiss"
+  ]
+ },
+ "shopping": {
+  "deu-switzerland": [
+   "posten"
+  ]
+ },
+ "sidewalk": {
+  "deu-switzerland": [
+   "Trottoir"
+  ]
+ },
+ "sink": {
+  "deu-austria": [
+   "Abwasch",
+   "Abwaschbecken",
+   "Waschmuschel"
+  ],
+  "deu-switzerland": [
+   "Lavabo"
+  ]
+ },
+ "sister": {
+  "deu-berlin": [
+   "Atze"
+  ]
+ },
+ "slope": {
+  "deu-switzerland": [
+   "Rain"
+  ]
+ },
+ "smoking": {
+  "deu-north": [
+   "schmoken"
+  ],
+  "deu-northeast": [
+   "schmoken"
+  ]
+ },
+ "snack": {
+  "deu-austria": [
+   "Jause"
+  ]
+ },
+ "sock": {
+  "deu-austria": [
+   "Socken"
+  ],
+  "deu-switzerland": [
+   "Socken"
+  ]
+ },
+ "somewhat": {
+  "deu-swabian": [
+   "ebbes"
+  ]
+ },
+ "south": {
+  "deu-central-west": [
+   "Sied"
+  ]
+ },
+ "squirrel": {
+  "deu-austria": [
+   "Eichkatzerl"
+  ]
+ },
+ "stack": {
+  "deu-austria": [
+   "Schober"
+  ],
+  "deu-central-east": [
+   "Schober"
+  ]
+ },
+ "stairs": {
+  "deu-austria": [
+   "Stiege"
+  ],
+  "deu-bavarian": [
+   "Stiege"
+  ],
+  "deu-swabian": [
+   "Stiege"
+  ]
+ },
+ "stay": {
+  "deu-austria": [
+   "hocken"
+  ]
+ },
+ "steal": {
+  "deu-austria": [
+   "fladern",
+   "flauchen"
+  ]
+ },
+ "sticker": {
+  "deu-austria": [
+   "Pickerl"
+  ]
+ },
+ "sticky": {
+  "deu-bavarian": [
+   "patzig"
+  ],
+  "deu-swabian": [
+   "patzig"
+  ]
+ },
+ "stone": {
+  "deu-central-west": [
+   "Schdää"
+  ]
+ },
+ "stupid": {
+  "deu-austria": [
+   "deppert"
+  ]
+ },
+ "stylish": {
+  "deu-berlin": [
+   "schnieke"
+  ]
+ },
+ "supper": {
+  "deu-switzerland": [
+   "Znacht"
+  ]
+ },
+ "sweet": {
+  "deu-austria": [
+   "herzig"
+  ],
+  "deu-bavarian": [
+   "herzig"
+  ],
+  "deu-switzerland": [
+   "herzig"
+  ]
+ },
+ "swim": {
+  "deu-switzerland": [
+   "Schwumm"
+  ]
+ },
+ "swing": {
+  "deu-austria": [
+   "Hutsche"
+  ]
+ },
+ "t-shirt": {
+  "deu-austria": [
+   "Leiberl"
+  ]
+ },
+ "tattoo": {
+  "deu-austria": [
+   "Peckerl"
+  ]
+ },
+ "thank": {
+  "deu-austria": [
+   "bedanken"
+  ]
+ },
+ "think": {
+  "deu-switzerland": [
+   "finden"
+  ]
+ },
+ "threshold": {
+  "deu-austria": [
+   "Staffel",
+   "Türstaffel"
+  ]
+ },
+ "throat": {
+  "deu-central-west": [
+   "Strosse"
+  ]
+ },
+ "thunder": {
+  "deu-central-west": [
+   "Dunner"
+  ]
+ },
+ "tomato-q20638126": {
+  "deu-austria": [
+   "Paradeiser"
+  ]
+ },
+ "tree": {
+  "deu-central-west": [
+   "Baam"
+  ]
+ },
+ "trick": {
+  "deu-berlin": [
+   "Schisslaweng"
+  ]
+ },
+ "truck": {
+  "deu-switzerland": [
+   "Camion"
+  ]
+ },
+ "tunnel": {
+  "deu-austria": [
+   "Tunell"
+  ],
+  "deu-switzerland": [
+   "Tunell"
+  ]
+ },
+ "turkey": {
+  "deu-switzerland": [
+   "Trutenfleisch"
+  ]
+ },
+ "unemployed": {
+  "deu-austria": [
+   "hackenstad",
+   "hacknstad",
+   "hockenstad",
+   "hocknstad"
+  ]
+ },
+ "upwards": {
+  "deu-austria": [
+   "aufi"
+  ]
+ },
+ "urine": {
+  "deu-austria": [
+   "Lulu"
+  ]
+ },
+ "very": {
+  "deu-central-east": [
+   "doll"
+  ]
+ },
+ "viewer": {
+  "deu-austria": [
+   "Zuseher",
+   "Zuseherin"
+  ]
+ },
+ "waste": {
+  "deu-austria": [
+   "Mist"
+  ]
+ },
+ "water": {
+  "deu-central-east": [
+   "Maium"
+  ]
+ },
+ "weekday": {
+  "deu-swabian": [
+   "Werdich"
+  ]
+ },
+ "white": {
+  "deu-switzerland": [
+   "weiss",
+   "Weiss"
+  ]
+ },
+ "wine": {
+  "deu-central-west": [
+   "Woi"
+  ]
+ },
+ "worker": {
+  "deu-switzerland": [
+   "Büezer"
+  ]
+ },
+ "yeast": {
+  "deu-austria": [
+   "Germ"
+  ]
+ },
+ "zero": {
+  "deu-austria": [
+   "nullkommajosef"
+  ]
+ },
+ "_pages": {
+  "absence": {
+   "Absenz": "https://de.wiktionary.org/wiki/Absenz"
+  },
+  "accommodation": {
+   "Nächtigung": "https://de.wiktionary.org/wiki/N%C3%A4chtigung",
+   "Logiernacht": "https://de.wiktionary.org/wiki/Logiernacht"
+  },
+  "actually": {
+   "faktisch": "https://de.wiktionary.org/wiki/faktisch"
+  },
+  "admit": {
+   "einbekennen": "https://de.wiktionary.org/wiki/einbekennen"
+  },
+  "advance": {
+   "Angabe": "https://de.wiktionary.org/wiki/Angabe"
+  },
+  "again": {
+   "neuerdings": "https://de.wiktionary.org/wiki/neuerdings"
+  },
+  "ambulance": {
+   "Rettung": "https://de.wiktionary.org/wiki/Rettung"
+  },
+  "applicant": {
+   "Proponent": "https://de.wiktionary.org/wiki/Proponent"
+  },
+  "apricot": {
+   "Marille": "https://en.wiktionary.org/wiki/apricot"
+  },
+  "backward": {
+   "retour": "https://de.wiktionary.org/wiki/retour"
+  },
+  "bacon": {
+   "Wammerl": "https://de.wiktionary.org/wiki/Wammerl"
+  },
+  "banker": {
+   "Bänkler": "https://de.wiktionary.org/wiki/B%C3%A4nkler"
+  },
+  "barbecue": {
+   "bräteln": "https://de.wiktionary.org/wiki/br%C3%A4teln",
+   "grillieren": "https://de.wiktionary.org/wiki/grillieren"
+  },
+  "barn": {
+   "Scheuer": "https://de.wiktionary.org/wiki/Scheuer"
+  },
+  "bed": {
+   "Molle": "https://de.wiktionary.org/wiki/Molle"
+  },
+  "behind": {
+   "rückwärts": "https://de.wiktionary.org/wiki/r%C3%BCckw%C3%A4rts"
+  },
+  "bell-pepper": {
+   "Peperoni": "https://de.wiktionary.org/wiki/Peperoni"
+  },
+  "bicycle": {
+   "Velo": "https://en.wiktionary.org/wiki/bicycle",
+   "Leeze": "https://de.wiktionary.org/wiki/Leeze",
+   "Radl": "https://de.wiktionary.org/wiki/Radl"
+  },
+  "birthday": {
+   "Geburi": "https://de.wiktionary.org/wiki/Geburi"
+  },
+  "blow": {
+   "winden": "https://de.wiktionary.org/wiki/winden"
+  },
+  "boy": {
+   "Bub": "https://de.wiktionary.org/wiki/Bub"
+  },
+  "brother": {
+   "Atze": "https://de.wiktionary.org/wiki/Atze"
+  },
+  "butcher": {
+   "Fleischhauer": "https://de.wiktionary.org/wiki/Fleischhauer"
+  },
+  "butter": {
+   "Anke": "https://en.wiktionary.org/wiki/butter"
+  },
+  "butterfly": {
+   "Sommervogel": "https://de.wiktionary.org/wiki/Sommervogel"
+  },
+  "call": {
+   "telefonieren": "https://en.wiktionary.org/wiki/call"
+  },
+  "candy": {
+   "Zuckerl": "https://de.wiktionary.org/wiki/Zuckerl"
+  },
+  "cauliflower": {
+   "Karfiol": "https://en.wiktionary.org/wiki/cauliflower"
+  },
+  "chair": {
+   "Sessel": "https://de.wiktionary.org/wiki/Sessel"
+  },
+  "chandelier": {
+   "Luster": "https://en.wiktionary.org/wiki/chandelier"
+  },
+  "cheesecake": {
+   "Topfentorte": "https://en.wiktionary.org/wiki/cheesecake"
+  },
+  "chin": {
+   "Kjen": "https://en.wiktionary.org/wiki/chin"
+  },
+  "chocolate": {
+   "Schoggi": "https://de.wiktionary.org/wiki/Schoggi"
+  },
+  "clothes": {
+   "Gewand": "https://en.wiktionary.org/wiki/clothes"
+  },
+  "comb": {
+   "Rappe": "https://de.wiktionary.org/wiki/Rappe"
+  },
+  "condom": {
+   "Verhüterli": "https://en.wiktionary.org/wiki/condom"
+  },
+  "cooper": {
+   "Binder": "https://de.wiktionary.org/wiki/Binder"
+  },
+  "cork": {
+   "Kork": "https://de.wiktionary.org/wiki/Kork"
+  },
+  "courgette": {
+   "Zucchetti": "https://en.wiktionary.org/wiki/courgette"
+  },
+  "crazy": {
+   "deppert": "https://de.wiktionary.org/wiki/deppert"
+  },
+  "cream": {
+   "Obers": "https://en.wiktionary.org/wiki/cream",
+   "Schmetten": "https://en.wiktionary.org/wiki/cream",
+   "Schlagobers": "https://de.wiktionary.org/wiki/Schlagobers"
+  },
+  "crowd": {
+   "Harst": "https://de.wiktionary.org/wiki/Harst"
+  },
+  "cupboard": {
+   "Kasten": "https://de.wiktionary.org/wiki/Kasten"
+  },
+  "curb": {
+   "Randstein": "https://de.wiktionary.org/wiki/Randstein",
+   "Gehsteigkante": "https://de.wiktionary.org/wiki/Gehsteigkante"
+  },
+  "curious": {
+   "wunderfitzig": "https://de.wiktionary.org/wiki/wunderfitzig"
+  },
+  "cushion": {
+   "Polster": "https://de.wiktionary.org/wiki/Polster"
+  },
+  "deaf": {
+   "derisch": "https://de.wiktionary.org/wiki/derisch"
+  },
+  "defense": {
+   "Wuhr": "https://de.wiktionary.org/wiki/Wuhr"
+  },
+  "department": {
+   "Departement": "https://de.wiktionary.org/wiki/Departement"
+  },
+  "deposit": {
+   "Hinterlegung": "https://en.wiktionary.org/wiki/deposit"
+  },
+  "description": {
+   "Beschrieb": "https://de.wiktionary.org/wiki/Beschrieb"
+  },
+  "detailed": {
+   "einlässlich": "https://de.wiktionary.org/wiki/einl%C3%A4sslich"
+  },
+  "disappear": {
+   "hutschen": "https://de.wiktionary.org/wiki/hutschen"
+  },
+  "drunk": {
+   "fett": "https://en.wiktionary.org/wiki/drunk",
+   "ölig": "https://de.wiktionary.org/wiki/%C3%B6lig"
+  },
+  "elder": {
+   "Holler": "https://de.wiktionary.org/wiki/Holler"
+  },
+  "embarrassing": {
+   "bemühend": "https://en.wiktionary.org/wiki/embarrassing"
+  },
+  "ending": {
+   "Dekurs": "https://de.wiktionary.org/wiki/Dekurs"
+  },
+  "envelope": {
+   "Couvert": "https://de.wiktionary.org/wiki/Couvert"
+  },
+  "fail": {
+   "derstessen": "https://de.wiktionary.org/wiki/derstessen"
+  },
+  "fair": {
+   "Kirchtag": "https://en.wiktionary.org/wiki/fair"
+  },
+  "fell": {
+   "schlägern": "https://de.wiktionary.org/wiki/schl%C3%A4gern"
+  },
+  "fence": {
+   "Hag": "https://en.wiktionary.org/wiki/fence"
+  },
+  "fifty": {
+   "fuchzig": "https://en.wiktionary.org/wiki/fifty"
+  },
+  "fish": {
+   "Fusch": "https://en.wiktionary.org/wiki/fish"
+  },
+  "fix": {
+   "richten": "https://de.wiktionary.org/wiki/richten"
+  },
+  "food": {
+   "acheln": "https://de.wiktionary.org/wiki/acheln"
+  },
+  "foot": {
+   "Fuss": "https://en.wiktionary.org/wiki/foot"
+  },
+  "football": {
+   "Fussball": "https://en.wiktionary.org/wiki/football"
+  },
+  "footballer": {
+   "Fussballer": "https://en.wiktionary.org/wiki/footballer",
+   "Fussballerin": "https://en.wiktionary.org/wiki/footballer",
+   "Fussballspieler": "https://en.wiktionary.org/wiki/footballer",
+   "Fussballspielerin": "https://en.wiktionary.org/wiki/footballer"
+  },
+  "freeze": {
+   "glaren": "https://de.wiktionary.org/wiki/glaren"
+  },
+  "friend": {
+   "Atze": "https://de.wiktionary.org/wiki/Atze"
+  },
+  "fun": {
+   "Hetz": "https://de.wiktionary.org/wiki/Hetz"
+  },
+  "funeral": {
+   "Leiche": "https://de.wiktionary.org/wiki/Leiche",
+   "Verabschiedung": "https://de.wiktionary.org/wiki/Verabschiedung"
+  },
+  "furious": {
+   "schiach": "https://de.wiktionary.org/wiki/schiach"
+  },
+  "furthermore": {
+   "nebstdem": "https://de.wiktionary.org/wiki/nebstdem"
+  },
+  "future": {
+   "Hinkunft": "https://de.wiktionary.org/wiki/Hinkunft"
+  },
+  "gather": {
+   "besammeln": "https://de.wiktionary.org/wiki/besammeln"
+  },
+  "girl": {
+   "Maadche": "https://en.wiktionary.org/wiki/girl"
+  },
+  "girlfriend": {
+   "Atze": "https://de.wiktionary.org/wiki/Atze"
+  },
+  "go": {
+   "machen": "https://de.wiktionary.org/wiki/machen"
+  },
+  "goat": {
+   "Geiß": "https://de.wiktionary.org/wiki/Gei%C3%9F"
+  },
+  "goodbye": {
+   "auf Wiederschauen": "https://en.wiktionary.org/wiki/goodbye",
+   "pfiat di": "https://de.wiktionary.org/wiki/pfiat_di"
+  },
+  "grandfather": {
+   "Grossvater": "https://en.wiktionary.org/wiki/grandfather",
+   "Ahn": "https://de.wiktionary.org/wiki/Ahn"
+  },
+  "guilty": {
+   "fehlbar": "https://en.wiktionary.org/wiki/guilty"
+  },
+  "head": {
+   "Omme": "https://de.wiktionary.org/wiki/Omme"
+  },
+  "headache": {
+   "Schädelweh": "https://de.wiktionary.org/wiki/Sch%C3%A4delweh"
+  },
+  "helicopter": {
+   "Heli": "https://de.wiktionary.org/wiki/Heli"
+  },
+  "hello": {
+   "grüß Gott": "https://en.wiktionary.org/wiki/hello"
+  },
+  "holiday": {
+   "Faidich": "https://de.wiktionary.org/wiki/Faidich"
+  },
+  "horse": {
+   "Ross": "https://de.wiktionary.org/wiki/Ross"
+  },
+  "hospital": {
+   "Spital": "https://en.wiktionary.org/wiki/hospital"
+  },
+  "injection": {
+   "Jaukerl": "https://de.wiktionary.org/wiki/Jaukerl"
+  },
+  "january": {
+   "Jänner": "https://en.wiktionary.org/wiki/January"
+  },
+  "jar": {
+   "Kumpf": "https://de.wiktionary.org/wiki/Kumpf"
+  },
+  "jealous": {
+   "schalu": "https://de.wiktionary.org/wiki/schalu"
+  },
+  "jump": {
+   "hupfen": "https://de.wiktionary.org/wiki/hupfen"
+  },
+  "kale": {
+   "Federkohl": "https://en.wiktionary.org/wiki/kale"
+  },
+  "kiss": {
+   "schmusen": "https://en.wiktionary.org/wiki/kiss",
+   "busseln": "https://de.wiktionary.org/wiki/busseln",
+   "busserln": "https://de.wiktionary.org/wiki/busserln"
+  },
+  "language": {
+   "Sproch": "https://en.wiktionary.org/wiki/language"
+  },
+  "lawyer": {
+   "Fürsprecherin": "https://de.wiktionary.org/wiki/F%C3%BCrsprecherin"
+  },
+  "leg": {
+   "Fuß": "https://de.wiktionary.org/wiki/Fu%C3%9F"
+  },
+  "liable": {
+   "fehlbar": "https://en.wiktionary.org/wiki/liable",
+   "haftbar": "https://en.wiktionary.org/wiki/liable"
+  },
+  "loft": {
+   "Boden": "https://de.wiktionary.org/wiki/Boden",
+   "Estrich": "https://de.wiktionary.org/wiki/Estrich",
+   "Speicher": "https://de.wiktionary.org/wiki/Speicher",
+   "Winde": "https://de.wiktionary.org/wiki/Winde"
+  },
+  "maize": {
+   "Kukuruz": "https://en.wiktionary.org/wiki/maize",
+   "Türken": "https://en.wiktionary.org/wiki/maize"
+  },
+  "manage": {
+   "gestionieren": "https://de.wiktionary.org/wiki/gestionieren"
+  },
+  "mobile-phone": {
+   "Natel": "https://en.wiktionary.org/wiki/mobile_phone"
+  },
+  "money": {
+   "Marie": "https://de.wiktionary.org/wiki/Marie",
+   "Gerstl": "https://de.wiktionary.org/wiki/Gerstl"
+  },
+  "moreover": {
+   "weiters": "https://de.wiktionary.org/wiki/weiters"
+  },
+  "mother": {
+   "Mami": "https://de.wiktionary.org/wiki/Mami"
+  },
+  "motorcycle": {
+   "Töff": "https://de.wiktionary.org/wiki/T%C3%B6ff"
+  },
+  "mouth": {
+   "Gosche": "https://en.wiktionary.org/wiki/mouth"
+  },
+  "mud": {
+   "Gatsch": "https://de.wiktionary.org/wiki/Gatsch"
+  },
+  "mushroom": {
+   "Schwammerl": "https://en.wiktionary.org/wiki/mushroom"
+  },
+  "new": {
+   "nai": "https://en.wiktionary.org/wiki/new"
+  },
+  "old": {
+   "a.": "https://de.wiktionary.org/wiki/a."
+  },
+  "pancake": {
+   "Palatschinken": "https://en.wiktionary.org/wiki/pancake",
+   "Palatschinke": "https://de.wiktionary.org/wiki/Palatschinke"
+  },
+  "parade": {
+   "Dislozierung": "https://de.wiktionary.org/wiki/Dislozierung"
+  },
+  "pedestrian": {
+   "Fußgeher": "https://de.wiktionary.org/wiki/Fu%C3%9Fgeher",
+   "Fußgeherin": "https://de.wiktionary.org/wiki/Fu%C3%9Fgeherin"
+  },
+  "pen": {
+   "Füllfeder": "https://de.wiktionary.org/wiki/F%C3%BCllfeder"
+  },
+  "pick": {
+   "Haue": "https://de.wiktionary.org/wiki/Haue"
+  },
+  "pillow": {
+   "Ruhekissen": "https://en.wiktionary.org/wiki/pillow",
+   "Kopfpolster": "https://en.wiktionary.org/wiki/pillow",
+   "Polster": "https://en.wiktionary.org/wiki/pillow"
+  },
+  "pin": {
+   "Spennadel": "https://de.wiktionary.org/wiki/Spennadel"
+  },
+  "pinch": {
+   "petzen": "https://de.wiktionary.org/wiki/petzen"
+  },
+  "pine-tree": {
+   "Föhre": "https://en.wiktionary.org/wiki/pine"
+  },
+  "planet": {
+   "planed": "https://en.wiktionary.org/wiki/planet"
+  },
+  "pleasant": {
+   "gustiös": "https://de.wiktionary.org/wiki/gusti%C3%B6s"
+  },
+  "pledge": {
+   "Versatzstück": "https://de.wiktionary.org/wiki/Versatzst%C3%BCck"
+  },
+  "plum": {
+   "Quetsche": "https://de.wiktionary.org/wiki/Quetsche"
+  },
+  "pocket": {
+   "Sack": "https://de.wiktionary.org/wiki/Sack"
+  },
+  "potato": {
+   "Erdapfel": "https://en.wiktionary.org/wiki/potato",
+   "Bramburi": "https://en.wiktionary.org/wiki/potato"
+  },
+  "potter": {
+   "Häfner": "https://de.wiktionary.org/wiki/H%C3%A4fner",
+   "Hafner": "https://de.wiktionary.org/wiki/Hafner"
+  },
+  "prepare": {
+   "richten": "https://de.wiktionary.org/wiki/richten"
+  },
+  "prison": {
+   "Justizanstalt": "https://de.wiktionary.org/wiki/Justizanstalt"
+  },
+  "punish": {
+   "büßen": "https://de.wiktionary.org/wiki/b%C3%BC%C3%9Fen"
+  },
+  "quarter": {
+   "Kiez": "https://de.wiktionary.org/wiki/Kiez"
+  },
+  "rain": {
+   "Maium": "https://de.wiktionary.org/wiki/Maium"
+  },
+  "ram": {
+   "Schöps": "https://en.wiktionary.org/wiki/ram"
+  },
+  "refrigerator": {
+   "Eiskasten": "https://en.wiktionary.org/wiki/refrigerator"
+  },
+  "rent": {
+   "Mietzins": "https://de.wiktionary.org/wiki/Mietzins"
+  },
+  "reservation": {
+   "Reservation": "https://de.wiktionary.org/wiki/Reservation"
+  },
+  "respectively": {
+   "beziehentlich": "https://de.wiktionary.org/wiki/beziehentlich"
+  },
+  "rooster": {
+   "Gockel": "https://de.wiktionary.org/wiki/Gockel"
+  },
+  "rumor": {
+   "Ondit": "https://de.wiktionary.org/wiki/Ondit"
+  },
+  "sandwich": {
+   "Stulle": "https://de.wiktionary.org/wiki/Stulle"
+  },
+  "scrap": {
+   "Geraffel": "https://de.wiktionary.org/wiki/Geraffel"
+  },
+  "search": {
+   "stieren": "https://de.wiktionary.org/wiki/stieren"
+  },
+  "second-person-plural": {
+   "S’": "https://de.wiktionary.org/wiki/S%E2%80%99"
+  },
+  "sell": {
+   "verschleißen": "https://de.wiktionary.org/wiki/verschlei%C3%9Fen"
+  },
+  "shit": {
+   "Scheisse": "https://en.wiktionary.org/wiki/shit",
+   "Scheiss": "https://en.wiktionary.org/wiki/shit"
+  },
+  "shopping": {
+   "posten": "https://de.wiktionary.org/wiki/posten"
+  },
+  "sidewalk": {
+   "Trottoir": "https://en.wiktionary.org/wiki/sidewalk"
+  },
+  "sink": {
+   "Abwasch": "https://en.wiktionary.org/wiki/sink",
+   "Abwaschbecken": "https://en.wiktionary.org/wiki/sink",
+   "Waschmuschel": "https://en.wiktionary.org/wiki/sink",
+   "Lavabo": "https://en.wiktionary.org/wiki/sink"
+  },
+  "sister": {
+   "Atze": "https://de.wiktionary.org/wiki/Atze"
+  },
+  "slope": {
+   "Rain": "https://de.wiktionary.org/wiki/Rain"
+  },
+  "smoking": {
+   "schmoken": "https://de.wiktionary.org/wiki/schmoken"
+  },
+  "snack": {
+   "Jause": "https://en.wiktionary.org/wiki/snack"
+  },
+  "sock": {
+   "Socken": "https://de.wiktionary.org/wiki/Socken"
+  },
+  "somewhat": {
+   "ebbes": "https://de.wiktionary.org/wiki/ebbes"
+  },
+  "south": {
+   "Sied": "https://en.wiktionary.org/wiki/south"
+  },
+  "squirrel": {
+   "Eichkatzerl": "https://de.wiktionary.org/wiki/Eichkatzerl"
+  },
+  "stack": {
+   "Schober": "https://de.wiktionary.org/wiki/Schober"
+  },
+  "stairs": {
+   "Stiege": "https://en.wiktionary.org/wiki/stairs"
+  },
+  "stay": {
+   "hocken": "https://de.wiktionary.org/wiki/hocken"
+  },
+  "steal": {
+   "fladern": "https://de.wiktionary.org/wiki/fladern",
+   "flauchen": "https://de.wiktionary.org/wiki/flauchen"
+  },
+  "sticker": {
+   "Pickerl": "https://en.wiktionary.org/wiki/sticker"
+  },
+  "sticky": {
+   "patzig": "https://de.wiktionary.org/wiki/patzig"
+  },
+  "stone": {
+   "Schdää": "https://en.wiktionary.org/wiki/stone"
+  },
+  "stupid": {
+   "deppert": "https://de.wiktionary.org/wiki/deppert"
+  },
+  "stylish": {
+   "schnieke": "https://de.wiktionary.org/wiki/schnieke"
+  },
+  "supper": {
+   "Znacht": "https://de.wiktionary.org/wiki/Znacht"
+  },
+  "sweet": {
+   "herzig": "https://de.wiktionary.org/wiki/herzig"
+  },
+  "swim": {
+   "Schwumm": "https://de.wiktionary.org/wiki/Schwumm"
+  },
+  "swing": {
+   "Hutsche": "https://de.wiktionary.org/wiki/Hutsche"
+  },
+  "t-shirt": {
+   "Leiberl": "https://en.wiktionary.org/wiki/T-shirt"
+  },
+  "tattoo": {
+   "Peckerl": "https://de.wiktionary.org/wiki/Peckerl"
+  },
+  "thank": {
+   "bedanken": "https://de.wiktionary.org/wiki/bedanken"
+  },
+  "think": {
+   "finden": "https://en.wiktionary.org/wiki/think"
+  },
+  "threshold": {
+   "Staffel": "https://de.wiktionary.org/wiki/Staffel",
+   "Türstaffel": "https://de.wiktionary.org/wiki/T%C3%BCrstaffel"
+  },
+  "throat": {
+   "Strosse": "https://de.wiktionary.org/wiki/Strosse"
+  },
+  "thunder": {
+   "Dunner": "https://en.wiktionary.org/wiki/thunder"
+  },
+  "tomato-q20638126": {
+   "Paradeiser": "https://en.wiktionary.org/wiki/tomato"
+  },
+  "tree": {
+   "Baam": "https://en.wiktionary.org/wiki/tree"
+  },
+  "trick": {
+   "Schisslaweng": "https://de.wiktionary.org/wiki/Schisslaweng"
+  },
+  "truck": {
+   "Camion": "https://de.wiktionary.org/wiki/Camion"
+  },
+  "tunnel": {
+   "Tunell": "https://de.wiktionary.org/wiki/Tunell"
+  },
+  "turkey": {
+   "Trutenfleisch": "https://en.wiktionary.org/wiki/turkey"
+  },
+  "unemployed": {
+   "hackenstad": "https://de.wiktionary.org/wiki/hackenstad",
+   "hacknstad": "https://de.wiktionary.org/wiki/hacknstad",
+   "hockenstad": "https://de.wiktionary.org/wiki/hockenstad",
+   "hocknstad": "https://de.wiktionary.org/wiki/hocknstad"
+  },
+  "upwards": {
+   "aufi": "https://de.wiktionary.org/wiki/aufi"
+  },
+  "urine": {
+   "Lulu": "https://de.wiktionary.org/wiki/Lulu"
+  },
+  "very": {
+   "doll": "https://de.wiktionary.org/wiki/doll"
+  },
+  "viewer": {
+   "Zuseher": "https://de.wiktionary.org/wiki/Zuseher",
+   "Zuseherin": "https://de.wiktionary.org/wiki/Zuseherin"
+  },
+  "waste": {
+   "Mist": "https://de.wiktionary.org/wiki/Mist"
+  },
+  "water": {
+   "Maium": "https://de.wiktionary.org/wiki/Maium"
+  },
+  "weekday": {
+   "Werdich": "https://de.wiktionary.org/wiki/Werdich"
+  },
+  "white": {
+   "weiss": "https://en.wiktionary.org/wiki/white",
+   "Weiss": "https://en.wiktionary.org/wiki/white"
+  },
+  "wine": {
+   "Woi": "https://en.wiktionary.org/wiki/wine"
+  },
+  "worker": {
+   "Büezer": "https://de.wiktionary.org/wiki/B%C3%BCezer"
+  },
+  "yeast": {
+   "Germ": "https://en.wiktionary.org/wiki/yeast"
+  },
+  "zero": {
+   "nullkommajosef": "https://de.wiktionary.org/wiki/nullkommajosef"
+  }
+ }
+}
