@@ -50,7 +50,7 @@ export default async function SupportPage({
                 href={DONATE.kofi}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`${BUTTON} bg-sky-600 hover:bg-sky-700`}
+                className={`${BUTTON} bg-sky-700 hover:bg-sky-800`}
               >
                 ☕ {t("kofi")}
               </a>

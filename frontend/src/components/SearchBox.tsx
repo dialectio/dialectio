@@ -108,7 +108,20 @@ export default function SearchBox({ onSelect }: { onSelect: (hit: SearchHit) => 
           {hits.map((hit, i) => {
             const { concept } = hit;
             const description = localized(locale, concept.description_en, concept.description_uk, concept.descriptions);
-            return (
+            const language = localized(locale, hit.matched_language_en, hit.matched_language_uk, hit.matched_language_names);
+            const gloss = localized(locale, concept.gloss_en, concept.gloss_uk, concept.glosses);
+            // Look-alikes ("panca" for "pancake"): under their own heading, the matched word first
+            const firstLookalike = hit.lookalike && !hits[i - 1]?.lookalike;
+            return [
+              firstLookalike && (
+                <li
+                  key="lookalikes"
+                  role="presentation"
+                  className="border-t border-black/10 px-3 pt-2 pb-1 text-xs font-medium tracking-wide text-black/50 uppercase"
+                >
+                  {t("lookalikes")}
+                </li>
+              ),
               <li
                 key={concept.id}
                 role="option"
@@ -121,18 +134,22 @@ export default function SearchBox({ onSelect }: { onSelect: (hit: SearchHit) => 
                 onMouseEnter={() => setActive(i)}
                 className={`cursor-pointer px-3 py-2 ${i === active ? "bg-blue-50" : ""}`}
               >
-                <div className="font-medium">
-                  {localized(locale, concept.gloss_en, concept.gloss_uk, concept.glosses)}
-                </div>
-                {description && <div className="text-xs text-black/60">{description}</div>}
-                <div className="text-xs text-black/50">
-                  {t("matched", {
-                    word: hit.matched_spelling,
-                    language: localized(locale, hit.matched_language_en, hit.matched_language_uk, hit.matched_language_names),
-                  })}
-                </div>
-              </li>
-            );
+                {hit.lookalike ? (
+                  <div className="text-sm">
+                    <span className="font-medium">{t("matched", { word: hit.matched_spelling, language })}</span>
+                    <span className="text-black/60"> — {gloss}</span>
+                  </div>
+                ) : (
+                  <>
+                    <div className="font-medium">{gloss}</div>
+                    {description && <div className="text-xs text-black/60">{description}</div>}
+                    <div className="text-xs text-black/50">
+                      {t("matched", { word: hit.matched_spelling, language })}
+                    </div>
+                  </>
+                )}
+              </li>,
+            ];
           })}
         </ul>
       )}

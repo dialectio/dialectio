@@ -60,7 +60,10 @@ SEARCH = text("""
                     ELSE similarity(search_key(matched), :key) END AS score
         FROM candidates
     )
-    SELECT DISTINCT ON (concept_id) concept_id, matched, variety_id, score
+    SELECT DISTINCT ON (concept_id) concept_id, matched, variety_id, score,
+           -- a concept name (gloss) or a word of the preferred language
+           coalesce(variety_id = (SELECT id FROM variety WHERE iso639_3 = :prefer), true)
+               AS preferred
     FROM scored
     ORDER BY concept_id, score DESC,
              variety_id = (SELECT id FROM variety WHERE iso639_3 = :prefer) DESC NULLS LAST,
@@ -69,6 +72,14 @@ SEARCH = text("""
 
 
 SIMILARITY = "0.4"  # minimal trigram similarity of a fuzzy match
+
+
+LOOKALIKE_BELOW = 2  # score of a prefix match ignoring accents/script
+
+
+def is_lookalike(row) -> bool:
+    """Only a similar spelling in another language than the visitor's."""
+    return row.score < LOOKALIKE_BELOW and not row.preferred
 
 
 def like_prefix(q: str) -> str:
@@ -101,7 +112,9 @@ def search(
         text("SELECT set_config('pg_trgm.similarity_threshold', :t, true)"), {"t": SIMILARITY}
     )
     rows = session.execute(SEARCH, params).all()
-    rows = sorted(rows, key=lambda r: r.score, reverse=True)[:limit]
+    # Exact and prefix matches, and anything in the visitor's language, come first; fuzzy
+    # look-alikes in other languages ("pancake" -> Italian "panca", bench) after them.
+    rows = sorted(rows, key=lambda r: (is_lookalike(r), -r.score, not r.preferred))[:limit]
 
     concepts = {
         c.id: c
@@ -125,6 +138,7 @@ def search(
                 matched_language_en=variety.name_en if variety else "English",
                 matched_language_uk=variety.name_uk if variety else None,
                 matched_language_names=variety.names if variety else {},
+                lookalike=is_lookalike(row),
             )
         )
     return hits

@@ -43,6 +43,8 @@ class SearchHit(BaseModel):
     matched_language_en: str
     matched_language_uk: str | None
     matched_language_names: dict[str, str] = {}
+    # Only a similar spelling in another language (Italian "panca" for "pancake"): listed apart
+    lookalike: bool = False
 
 
 class AudioOut(ORMModel):

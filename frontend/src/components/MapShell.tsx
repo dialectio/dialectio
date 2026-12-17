@@ -60,6 +60,7 @@ const EMPTY_VIEW: MapView = {
 };
 
 const MapViewContext = createContext<(view: MapView) => void>(() => {});
+const CaptionContext = createContext<(caption: ReactNode) => void>(() => {});
 const SnapshotContext = createContext<RefObject<SnapshotFn | null> | null>(
   null,
 );
@@ -113,6 +114,18 @@ export function useMapView(view: MapView) {
   useEffect(() => () => setView(EMPTY_VIEW), [setView]);
 }
 
+/**
+ * A short caption over the top of the map on phones (the home page: what the site is and the
+ * word of the day), so the first screen is not a bare map. Pass a memoized node.
+ */
+export function useMapCaption(caption: ReactNode) {
+  const setCaption = useContext(CaptionContext);
+  useEffect(() => {
+    setCaption(caption);
+    return () => setCaption(null);
+  }, [setCaption, caption]);
+}
+
 /** Puts a word on the map: its countries and regions highlighted, its words as labels. */
 export function useConceptOnMap(
   concept: ConceptDetail | null,
@@ -149,6 +162,7 @@ export default function MapShell({ children }: { children: ReactNode }) {
   const router = useRouter();
   const [view, setView] = useState<MapView>(EMPTY_VIEW);
   const [point, setPoint] = useState<PointProps | null>(null);
+  const [caption, setCaption] = useState<ReactNode>(null);
   // Another word's points: close the open one
   const [shownPoints, setShownPoints] = useState(view.points);
   if (shownPoints !== view.points) {
@@ -172,57 +186,64 @@ export default function MapShell({ children }: { children: ReactNode }) {
 
   return (
     <MapViewContext.Provider value={setView}>
-      <SnapshotContext.Provider value={snapshotRef}>
-        <QuizProvider>
-          <main className="flex h-full flex-col">
-            <header className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-black/10 px-4 py-3 dark:border-white/15">
-              <Link href="/" aria-label="Dialectio">
-                <Logo />
-              </Link>
-              <SearchBox onSelect={openHit} />
-              <InfoNav
-                className="hidden shrink-0 xl:flex"
-                pages={HEADER_PAGES}
-              />
-              <LocaleSwitcher />
-              <AccountButton />
-              <MobileMenu />
-            </header>
-            <div className="flex min-h-0 flex-1 flex-col md:flex-row">
-              <section className="relative min-h-[50vh] flex-1">
-                <WorldMap
-                  highlightCodes={view.highlightCodes}
-                  labels={view.labels}
-                  selectedCode={view.selectedCode}
-                  bounds={view.bounds ?? null}
-                  colors={view.colors ?? null}
-                  points={view.points ?? null}
-                  onSelectPoint={setPoint}
-                  snapshotRef={snapshotRef}
-                  onSelectRegion={selectRegion}
+      <CaptionContext.Provider value={setCaption}>
+        <SnapshotContext.Provider value={snapshotRef}>
+          <QuizProvider>
+            <main className="flex h-full flex-col">
+              <header className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-black/10 px-4 py-3 dark:border-white/15">
+                <Link href="/" aria-label="Dialectio">
+                  <Logo />
+                </Link>
+                <SearchBox onSelect={openHit} />
+                <InfoNav
+                  className="hidden shrink-0 xl:flex"
+                  pages={HEADER_PAGES}
                 />
-                {point && (
-                  <PointCard
-                    key={point.form_id + point.place}
-                    point={point}
-                    onClose={() => setPoint(null)}
+                <LocaleSwitcher />
+                <AccountButton />
+                <MobileMenu />
+              </header>
+              <div className="flex min-h-0 flex-1 flex-col md:flex-row">
+                <section className="relative min-h-[50vh] flex-1">
+                  <WorldMap
+                    highlightCodes={view.highlightCodes}
+                    labels={view.labels}
+                    selectedCode={view.selectedCode}
+                    bounds={view.bounds ?? null}
+                    colors={view.colors ?? null}
+                    points={view.points ?? null}
+                    onSelectPoint={setPoint}
+                    snapshotRef={snapshotRef}
+                    onSelectRegion={selectRegion}
                   />
-                )}
-              </section>
-              <div
-                ref={panelRef}
-                className={`border-black/10 md:w-96 md:overflow-y-auto md:border-l dark:border-white/15 ${
-                  view.panelFirstOnPhone ? "order-first md:order-none" : ""
-                }`}
-              >
-                {children}
-                {/* Every map page ends with the project's pages (support, privacy ...) */}
-                <InfoNav className="px-4 pt-2 pb-6" />
+                  {caption && (
+                    <div className="pointer-events-none absolute top-2 right-12 left-2 z-10 md:hidden">
+                      {caption}
+                    </div>
+                  )}
+                  {point && (
+                    <PointCard
+                      key={point.form_id + point.place}
+                      point={point}
+                      onClose={() => setPoint(null)}
+                    />
+                  )}
+                </section>
+                <div
+                  ref={panelRef}
+                  className={`border-black/10 md:w-96 md:overflow-y-auto md:border-l dark:border-white/15 ${
+                    view.panelFirstOnPhone ? "order-first md:order-none" : ""
+                  }`}
+                >
+                  {children}
+                  {/* Every map page ends with the project's pages (support, privacy ...) */}
+                  <InfoNav className="px-4 pt-2 pb-6" />
+                </div>
               </div>
-            </div>
-          </main>
-        </QuizProvider>
-      </SnapshotContext.Provider>
+            </main>
+          </QuizProvider>
+        </SnapshotContext.Provider>
+      </CaptionContext.Provider>
     </MapViewContext.Provider>
   );
 }
