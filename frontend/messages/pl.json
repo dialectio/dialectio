@@ -11,7 +11,8 @@
     "label": "Szukaj słowa",
     "noResults": "Nie mamy jeszcze tego słowa. Zapisaliśmy zapytanie i je dodamy.",
     "error": "Wyszukiwanie nie powiodło się. Spróbuj ponownie.",
-    "matched": "{word} ({language})"
+    "matched": "{word} ({language})",
+    "lookalikes": "Podobne słowa w innych językach"
   },
   "Explorer": {
     "hint": "Wpisz słowo, np. „woda”, „matka” albo „słońce”, i zobacz na mapie, jak brzmi w różnych językach.",
@@ -250,6 +251,7 @@
   "Home": {
     "heading": "Mapa dialektów i języków",
     "intro": "Wpisz słowo w dowolnym języku i zobacz na mapie, jak się je pisze, wymawia i jak brzmi w językach świata, ich gwarach i odmianach regionalnych. Albo zacznij od tych przykładów:",
+    "phoneIntro": "Słowo i to, jak się je mówi w różnych językach i gwarach, na mapie.",
     "wordOfDay": "Słowo dnia",
     "inDialects": "W gwarach:",
     "open": "Pokaż wszystkie języki i gwary",

@@ -11,7 +11,8 @@
     "label": "Search for a word",
     "noResults": "We don't have this word yet. We noted it and will add it.",
     "error": "Search failed. Please try again.",
-    "matched": "{word} ({language})"
+    "matched": "{word} ({language})",
+    "lookalikes": "Similar words in other languages"
   },
   "Explorer": {
     "hint": "Type a word such as “water”, “mother” or “sun” and see on the map how it sounds in different languages.",
@@ -250,6 +251,7 @@
   "Home": {
     "heading": "Map of dialects and languages",
     "intro": "Type a word in any language and see on the map how it is written, pronounced and sounds in the world's languages, their dialects and regional varieties. Or start with these examples:",
+    "phoneIntro": "A word, and how it is said across languages and dialects, on a map.",
     "wordOfDay": "Word of the day",
     "inDialects": "Around the regions:",
     "open": "Show all languages and dialects",

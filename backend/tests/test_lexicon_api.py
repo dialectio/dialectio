@@ -372,3 +372,12 @@ def test_belgian_and_canadian_regions_show_their_own_languages() -> None:
     assert "aardappel" in labels["BE-BRU"] and "pomme de terre" in labels["BE-BRU"]
     assert labels["CA-QC"] == "pomme de terre"
     assert labels["CA-ON"] == "potato"
+
+
+def test_search_lists_lookalikes_from_other_languages_last() -> None:
+    hits = search("pancake", prefer="eng")
+    assert hits[0]["concept"]["gloss_en"].startswith("pancake")
+    assert not hits[0]["lookalike"]
+    flags = [hit["lookalike"] for hit in hits]
+    assert flags == sorted(flags)  # look-alikes only after the real matches
+    assert any(flags)  # Italian "panca" (bench) ...

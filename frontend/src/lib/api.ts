@@ -34,6 +34,8 @@ export type SearchHit = {
   matched_language_en: string;
   matched_language_uk: string | null;
   matched_language_names?: Names;
+  /** Only a similar spelling in another language: listed under its own heading */
+  lookalike?: boolean;
 };
 
 export type Audio = {

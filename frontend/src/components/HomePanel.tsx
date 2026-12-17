@@ -3,7 +3,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { useMemo } from "react";
 
-import { useConceptOnMap } from "@/components/MapShell";
+import { useConceptOnMap, useMapCaption } from "@/components/MapShell";
 import { familyColors, wordFamilies } from "@/components/OriginTools";
 import { Link, useRouter } from "@/i18n/navigation";
 import { type ConceptDetail, type FeaturedConcept, localized } from "@/lib/api";
@@ -51,6 +51,37 @@ export default function HomePanel({
     colors,
     DIALECT_BOUNDS[language] ?? null,
   );
+
+  // Phones: the map comes first, so say over it what the site is and which word it shows.
+  const caption = useMemo(
+    () => (
+      <div className="pointer-events-auto rounded-lg bg-white/90 px-3 py-2 text-sm shadow dark:bg-neutral-900/90">
+        <p className="opacity-80">{t("phoneIntro")}</p>
+        {wordOfDay && (
+          <Link
+            href={`/word/${wordOfDay.slug}`}
+            className="mt-1 block !no-underline"
+          >
+            <span className="opacity-70">{t("wordOfDay")}: </span>
+            <span className="font-semibold">
+              {localized(
+                locale,
+                wordOfDay.gloss_en,
+                wordOfDay.gloss_uk,
+                wordOfDay.glosses,
+              )}
+            </span>
+            <span className="text-violet-700 dark:text-violet-300">
+              {" — "}
+              {wordOfDay.examples.slice(0, 3).join(", ")} →
+            </span>
+          </Link>
+        )}
+      </div>
+    ),
+    [t, locale, wordOfDay],
+  );
+  useMapCaption(caption);
 
   return (
     <aside className="space-y-6 p-4">
@@ -114,7 +145,7 @@ export default function HomePanel({
           <span className="block font-semibold">{t("voiceTitle")}</span>
           <span className="block text-sm opacity-80">{t("voiceText")}</span>
         </span>
-        <span className="shrink-0 rounded-md bg-sky-600 px-3 py-1.5 text-sm font-medium text-white">
+        <span className="shrink-0 rounded-md bg-sky-700 px-3 py-1.5 text-sm font-medium text-white">
           {t("gamePlay")}
         </span>
       </Link>
@@ -148,7 +179,6 @@ export default function HomePanel({
           </ul>
         </section>
       )}
-
     </aside>
   );
 }

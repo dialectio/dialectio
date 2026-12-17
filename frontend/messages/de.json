@@ -11,7 +11,8 @@
     "label": "Wort suchen",
     "noResults": "Dieses Wort haben wir noch nicht. Wir haben es notiert und fügen es hinzu.",
     "error": "Die Suche ist fehlgeschlagen. Bitte versuche es erneut.",
-    "matched": "{word} ({language})"
+    "matched": "{word} ({language})",
+    "lookalikes": "Ähnliche Wörter in anderen Sprachen"
   },
   "Explorer": {
     "hint": "Gib ein Wort ein, z. B. „Wasser“, „Mutter“ oder „Sonne“, und sieh auf der Karte, wie es in verschiedenen Sprachen klingt.",
@@ -250,6 +251,7 @@
   "Home": {
     "heading": "Karte der Dialekte und Sprachen",
     "intro": "Gib ein Wort in einer beliebigen Sprache ein und sieh auf der Karte, wie es in den Sprachen der Welt, ihren Dialekten und regionalen Varianten geschrieben, ausgesprochen und gesprochen wird. Oder beginne mit diesen Beispielen:",
+    "phoneIntro": "Ein Wort und wie man es in Sprachen und Dialekten sagt, auf der Karte.",
     "wordOfDay": "Wort des Tages",
     "inDialects": "In den Regionen:",
     "open": "Alle Sprachen und Dialekte zeigen",
