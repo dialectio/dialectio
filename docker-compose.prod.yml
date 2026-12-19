@@ -74,7 +74,9 @@ services:
         condition: service_healthy
 
   caddy:
-    image: caddy:2
+    build:
+      context: .
+      dockerfile: deploy/caddy.Dockerfile
     restart: unless-stopped
     environment:
       DOMAIN: ${DOMAIN}

@@ -1,4 +1,8 @@
 # Site, API and media on one domain; statistics on stats.<domain>.
+{
+	order rate_limit before basic_auth
+}
+
 {$DOMAIN} {
 	encode zstd gzip
 	# A scraper that took the site down (2026-11-02) fakes a Google search Referer;
@@ -11,6 +15,30 @@
 	@scraper header_regexp User-Agent (?i)lightpanda
 	handle @scraper {
 		respond 403
+	}
+	# A crawler opened ~100 word pages a second from many addresses (2026-12-19):
+	# each page needs a database query, the pool ran dry and the site went down.
+	# Full page loads of word and dialect pages are limited per address and in total;
+	# in-app navigation (RSC requests, prefetch of the links on a page) is not counted.
+	rate_limit {
+		zone pages_per_ip {
+			match {
+				path /*/slovo/* /*/word/* /*/dialects/* /*/false-friends*
+				not header RSC *
+			}
+			key {client_ip}
+			events 30
+			window 1m
+		}
+		zone pages_total {
+			match {
+				path /*/slovo/* /*/word/* /*/dialects/* /*/false-friends*
+				not header RSC *
+			}
+			key static
+			events 600
+			window 1m
+		}
 	}
 	@api path /api/* /media/* /health
 	handle @api {
