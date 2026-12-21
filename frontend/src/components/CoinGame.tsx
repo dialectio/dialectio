@@ -6,9 +6,9 @@ import { type FormEvent, useCallback, useEffect, useMemo, useState } from "react
 import { useAccount } from "@/components/Account";
 import Captcha from "@/components/Captcha";
 import CoinMap from "@/components/CoinMap";
+import { ShareButton, ShareCall, useCoinReason } from "@/components/CoinShare";
 import PlacePicker, { type Where } from "@/components/PlacePicker";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
-import { AccountError } from "@/lib/account";
 import {
   type CoinRound,
   type CoinWord,
@@ -29,56 +29,45 @@ const FIELD =
 const BUTTON =
   "rounded-md bg-violet-600 px-4 py-2 font-medium text-white hover:bg-violet-700 disabled:opacity-50";
 
-/** The API's reason as a message of the game. */
-function useReason() {
-  const t = useTranslations("Coin");
-  return (error: unknown) => {
-    const code = error instanceof AccountError ? error.message : "";
-    if (code.startsWith("Too many")) return t("errors.tooMany");
-    return t.has(`errors.${code}`) ? t(`errors.${code}`) : t("errors.other");
-  };
-}
+const MEDALS = ["🥇", "🥈", "🥉"];
 
-/** "I coined «горесало». Vote!": the phone's share sheet, else the text goes to the clipboard. */
-function ShareButton({ word }: { word: Pick<CoinWord, "id" | "word" | "mine"> }) {
-  const t = useTranslations("Coin");
-  const locale = useLocale();
-  const [copied, setCopied] = useState(false);
-  const share = async () => {
-    const url = `${window.location.origin}/${locale}/games/word/${word.id}`;
-    const text = t(word.mine ? "shareMine" : "shareOther", { word: word.word });
-    try {
-      if (navigator.share) await navigator.share({ text, url });
-      else {
-        await navigator.clipboard.writeText(`${text}\n${url}`);
-        setCopied(true);
-      }
-    } catch {
-      // the visitor closed the share sheet
-    }
-  };
-  return (
-    <button type="button" onClick={share} className="hover:underline">
-      {copied ? t("copied") : t("share")}
-    </button>
+/** The medal of each word by its votes: equal votes share one, no votes get none. */
+function medalsOf(words: CoinWord[]): Map<number, string> {
+  const scores = [...new Set(words.map((w) => w.votes ?? 0))]
+    .filter((votes) => votes > 0)
+    .sort((a, b) => b - a);
+  return new Map(
+    words.flatMap((w) => {
+      const medal = MEDALS[scores.indexOf(w.votes ?? 0)];
+      return medal ? [[w.id, medal] as const] : [];
+    }),
   );
 }
 
 function WordRow({
   word,
   round,
+  medal,
+  most,
+  justVoted,
   canReport,
   onVote,
   onRound,
 }: {
   word: CoinWord;
   round: CoinRound;
+  /** 🥇🥈🥉 once the vote is over */
+  medal?: string;
+  /** The leader's votes, for the length of the bars */
+  most: number;
+  /** The member has just voted for it: the call to share goes here, where they are looking */
+  justVoted: boolean;
   canReport: boolean;
   onVote: (id: number) => void;
   onRound: (round: CoinRound) => void;
 }) {
   const t = useTranslations("Coin");
-  const reason = useReason();
+  const reason = useCoinReason();
   const [reporting, setReporting] = useState(false);
   const [note, setNote] = useState<string | null>(null);
   const chosen = round.my_vote === word.id;
@@ -112,7 +101,10 @@ function WordRow({
     >
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1">
-          <p className="font-serif text-xl font-semibold break-words">{word.word}</p>
+          <p className="font-serif text-xl font-semibold break-words">
+            {medal && `${medal} `}
+            {word.word}
+          </p>
           <p className="text-sm break-words">{word.explanation}</p>
           <p className="text-xs opacity-60">
             {word.author ?? t("noAuthor")}
@@ -140,6 +132,22 @@ function WordRow({
           )}
         </div>
       </div>
+      {word.votes !== null && (
+        <div aria-hidden="true" className="mt-2 h-2 rounded-full bg-black/5 dark:bg-white/10">
+          <div
+            className={`h-full rounded-full ${medal === MEDALS[0] ? "bg-amber-500" : "bg-violet-500"}`}
+            style={{ width: `${most > 0 ? (100 * word.votes) / most : 0}%` }}
+          />
+        </div>
+      )}
+      {justVoted && (
+        <div className="mt-3">
+          <ShareCall
+            text={t("votedFor", { word: word.word, count: word.votes ?? 0 })}
+            word={word}
+          />
+        </div>
+      )}
       <div className="mt-1 flex flex-wrap gap-x-4 text-xs opacity-70">
         <ShareButton word={word} />
         {word.mine && round.phase === "proposing" && (
@@ -177,13 +185,13 @@ function WordRow({
 
 function ProposeForm({
   round,
-  onRound,
+  onAdded,
 }: {
   round: CoinRound;
-  onRound: (round: CoinRound) => void;
+  onAdded: (round: CoinRound) => void;
 }) {
   const t = useTranslations("Coin");
-  const reason = useReason();
+  const reason = useCoinReason();
   const [word, setWord] = useState("");
   const [explanation, setExplanation] = useState("");
   const [withPlace, setWithPlace] = useState(false);
@@ -200,7 +208,7 @@ function ProposeForm({
     setError(null);
     const place = withPlace ? where : null;
     try {
-      onRound(
+      onAdded(
         await proposeWord({
           round_id: round.id,
           word,
@@ -282,7 +290,7 @@ function ProposeForm({
 export default function CoinGame() {
   const t = useTranslations("Coin");
   const locale = useLocale();
-  const reason = useReason();
+  const reason = useCoinReason();
   const router = useRouter();
   const pathname = usePathname();
   const { member } = useAccount();
@@ -291,6 +299,8 @@ export default function CoinGame() {
   const [error, setError] = useState<string | null>(null);
   // During the vote the form waits behind a button: voting comes first there
   const [adding, setAdding] = useState(false);
+  // What the member just did, with a call to share it
+  const [done, setDone] = useState<"voted" | "added" | null>(null);
   const memberId = member?.id;
 
   const vote = useCallback(
@@ -303,6 +313,7 @@ export default function CoinGame() {
       }
       try {
         setRound(await voteWord(id));
+        setDone("voted");
       } catch (err) {
         setError(reason(err));
       }
@@ -350,6 +361,11 @@ export default function CoinGame() {
   const capitalized = (name: string) =>
     name.charAt(0).toLocaleUpperCase(locale) + name.slice(1);
   const winner = round.winner;
+  const over = round.phase === "counting" || round.phase === "finished";
+  const medals = over ? medalsOf(round.words) : new Map<number, string>();
+  const most = Math.max(0, ...round.words.map((w) => w.votes ?? 0));
+  // The member's new word, to share (the newest of theirs: the list has it first)
+  const added = done === "added" ? round.words.find((w) => w.mine) : undefined;
 
   return (
     <div className="space-y-5">
@@ -381,9 +397,9 @@ export default function CoinGame() {
               .filter(Boolean)
               .join(" · ")}
           </p>
-          <p className="mt-2 text-sm">
-            <ShareButton word={{ id: winner.id, word: winner.word, mine: false }} />
-          </p>
+          <div className="mt-3">
+            <ShareButton word={{ id: winner.id, word: winner.word, mine: false }} won big />
+          </div>
         </section>
       )}
 
@@ -416,7 +432,14 @@ export default function CoinGame() {
         (member ? (
           member.email_verified &&
           (round.phase === "proposing" || adding ? (
-            <ProposeForm round={round} onRound={setRound} />
+            <ProposeForm
+              round={round}
+              onAdded={(r) => {
+                setRound(r);
+                setAdding(false);
+                setDone("added");
+              }}
+            />
           ) : (
             <button
               type="button"
@@ -450,6 +473,8 @@ export default function CoinGame() {
         </p>
       )}
 
+      {added && <ShareCall text={t("addedCall", { word: added.word })} word={added} />}
+
       <section>
         <h2 className="!mt-0">{t("words", { count: round.words.length })}</h2>
         {round.words.length === 0 && <p className="mt-2 text-sm opacity-80">{t("beFirst")}</p>}
@@ -459,6 +484,9 @@ export default function CoinGame() {
               key={word.id}
               word={word}
               round={round}
+              medal={medals.get(word.id)}
+              most={most}
+              justVoted={done === "voted" && round.my_vote === word.id}
               canReport={Boolean(member?.email_verified)}
               onVote={vote}
               onRound={setRound}

@@ -3,8 +3,8 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import CoinMap from "@/components/CoinMap";
+import CoinWordVote from "@/components/CoinWordVote";
 import InfoPage from "@/components/InfoPage";
-import { Link } from "@/i18n/navigation";
 import { COIN_LOCALE, sharedWord } from "@/lib/coin";
 
 export async function generateMetadata({
@@ -40,14 +40,9 @@ export default async function CoinedWordPage({
       </p>
       <p className="font-serif text-xl">{word.situation}</p>
       <p>{word.explanation}</p>
+      <CoinWordVote word={word} />
       <CoinMap foreign={word.foreign_words} winner={word.winner} />
       <p className="text-xs opacity-60">{t("mapNote")}</p>
-      <Link
-        href="/games/word"
-        className="inline-block rounded-md bg-violet-600 px-4 py-2 font-medium text-white !no-underline hover:bg-violet-700"
-      >
-        {t(`go.${word.phase}`)}
-      </Link>
     </InfoPage>
   );
 }
