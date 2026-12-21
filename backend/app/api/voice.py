@@ -9,8 +9,10 @@ first mark on a recording is final: the answer is only revealed by it.
 import time
 import uuid
 from collections import defaultdict, deque
-from datetime import datetime
+from datetime import date, datetime, timedelta
+from datetime import time as day_time
 from typing import Annotated
+from zoneinfo import ZoneInfo
 
 from fastapi import (
     APIRouter,
@@ -25,6 +27,7 @@ from fastapi import (
 )
 from pydantic import BaseModel, Field
 from sqlalchemy import func, select, text
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from app import scores
@@ -42,6 +45,7 @@ from app.models import (
     LINGUA_LIBRE,
     VISIBLE,
     VOICE_LANGUAGES,
+    DailyVoice,
     RecordingReport,
     Region,
     User,
@@ -476,6 +480,124 @@ def recording_page(
         mine=mine,
         hidden=recording.status != VISIBLE,
         average_km=round(average) if average is not None and (mine or own) else None,
+    )
+
+
+# --- the voice of the day ---
+
+KYIV = ZoneInfo("Europe/Kyiv")
+
+
+def kyiv_today() -> date:
+    return datetime.now(KYIV).date()
+
+
+def pick_daily(session: Session, day: date) -> VoiceRecording | None:
+    """A visible recording never the voice of the day yet, else the one longest ago; not in
+    yesterday's language when another will do. Recordings of every game language take turns,
+    so all players share one voice a day."""
+    yesterday = session.scalar(
+        select(VoiceRecording.language)
+        .join(DailyVoice, DailyVoice.recording_id == VoiceRecording.id)
+        .where(DailyVoice.day == day - timedelta(days=1))
+    )
+    last_used = (
+        select(func.max(DailyVoice.day))
+        .where(DailyVoice.recording_id == VoiceRecording.id, DailyVoice.day < day)
+        .scalar_subquery()
+    )
+    order = [last_used.asc().nulls_first()]
+    if yesterday:
+        order.append(VoiceRecording.language == yesterday)
+    return session.scalar(
+        select(VoiceRecording)
+        .where(VoiceRecording.status == VISIBLE)
+        .order_by(*order, func.random())
+        .limit(1)
+    )
+
+
+def daily_recording(session: Session, day: date) -> VoiceRecording | None:
+    """The day's recording, picked on the first visit; a new one if it was hidden since."""
+    daily = session.get(DailyVoice, day)
+    if daily is not None and daily.recording.status == VISIBLE:
+        return daily.recording
+    recording = pick_daily(session, day)
+    if recording is None:
+        return None
+    if daily is not None:
+        daily.recording_id = recording.id
+    else:
+        session.add(DailyVoice(day=day, recording_id=recording.id))
+    try:
+        session.commit()
+    except IntegrityError:
+        # Another visitor picked it at the same moment
+        session.rollback()
+        return session.get(DailyVoice, day).recording  # type: ignore[union-attr]
+    return recording
+
+
+class Daily(BaseModel):
+    day: date
+    # "Voice of the day #12": days since the first one
+    number: int
+    card: Card
+    # Once the player has marked it
+    answer: Answer | None
+    mark: Mark | None
+    # The player's own recording: they can't mark it
+    mine: bool
+    # Players who marked it today
+    players: int
+    # After the player's mark: the average distance of today's marks, and the share (%) of
+    # the other players today who scored less (None while nobody else played)
+    average_km: float | None
+    better_than: int | None
+
+
+@router.get("/daily")
+def daily(
+    request: Request,
+    session: SessionDep,
+    voter: Annotated[str, Query(min_length=8, max_length=64)],
+) -> Daily:
+    day = kyiv_today()
+    recording = daily_recording(session, day)
+    if recording is None:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "No recordings")
+    player, user = player_of(request, session, voter)
+    mine = user is not None and recording.user_id == user.id
+    since = datetime.combine(day, day_time(), KYIV)
+    today = select(VoiceGuess).where(
+        VoiceGuess.recording_id == recording.id, VoiceGuess.created_at >= since
+    )
+    marks = session.scalars(today).all()
+    own = session.scalar(
+        select(VoiceGuess).where(
+            VoiceGuess.recording_id == recording.id, VoiceGuess.player == player
+        )
+    )
+    mark = average = better = None
+    if own is not None:
+        mark = Mark(lng=own.lng, lat=own.lat, distance_km=own.distance_km, points=own.points)
+        if marks:
+            average = round(sum(m.distance_km for m in marks) / len(marks))
+        others = [m for m in marks if m.player != player]
+        if others:
+            better = round(100 * sum(m.points < own.points for m in others) / len(others))
+    days = select(func.count()).select_from(DailyVoice).where(DailyVoice.day <= day)
+    number = session.scalar(days) or 1
+    return Daily(
+        day=day,
+        number=number,
+        card=card(recording),
+        answer=answer_of(recording) if (own or mine) else None,
+        mark=mark,
+        mine=mine,
+        players=len(marks),
+        average_km=average,
+        better_than=better,
     )
 
 

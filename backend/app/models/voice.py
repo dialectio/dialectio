@@ -4,11 +4,12 @@ guess on the map where the speaker is from, and points are kept in a ledger.
 See docs/voice-game.md.
 """
 
-from datetime import datetime
+from datetime import date, datetime
 
 from sqlalchemy import (
     Boolean,
     CheckConstraint,
+    Date,
     DateTime,
     Float,
     ForeignKey,
@@ -119,6 +120,21 @@ class VoiceGuess(Base):
     distance_km: Mapped[float] = mapped_column(Float)
     points: Mapped[int] = mapped_column(Integer)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class DailyVoice(Base):
+    """The voice of the day: one recording for every player, picked on the day's first visit
+    (Kyiv time). Its first mark counts like any other: a player who marked it before sees it
+    as already played."""
+
+    __tablename__ = "daily_voice"
+
+    day: Mapped[date] = mapped_column(Date, primary_key=True)
+    recording_id: Mapped[int] = mapped_column(
+        ForeignKey("voice_recording.id", ondelete="CASCADE"), index=True
+    )
+
+    recording: Mapped[VoiceRecording] = relationship()
 
 
 class ScoreEvent(Base):

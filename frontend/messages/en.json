@@ -261,7 +261,9 @@
     "gameText": "Do people say it like this? One click per word helps the map.",
     "gamePlay": "Play",
     "voiceTitle": "\"Where is this voice from?\"",
-    "voiceText": "Listen to someone describing a picture and guess on the map where they are from."
+    "voiceText": "Listen to someone describing a picture and guess on the map where they are from.",
+    "dailyTitle": "Voice of the day",
+    "dailyText": "One new voice a day, the same for everyone. Guess where the speaker is from and see how you did against the others."
   },
   "Dialects": {
     "title": "Dialects and regional languages",
@@ -734,7 +736,9 @@
     "pointsShort": "{points}",
     "leaderboardNote": "Points: for marks in \"Where is this voice from?\"; the speaker gets +1 for each mark within 100 km (up to 50 per recording) and +20 when the recording has been in the game a week; +1 for a right answer in \"Check the words\"; +10 for an added word once accepted; +10 for an achievement. Weeks start on Monday (Kyiv time). You can hide your name in your profile.",
     "leaderboardGuest": "Members collect points.",
-    "signIn": "Sign in or sign up"
+    "signIn": "Sign in or sign up",
+    "dailyTitle": "Voice of the day",
+    "dailyText": "One new voice a day, the same for everyone. Guess where the speaker is from and see how you did against the others."
   },
   "Voice": {
     "title": "Where is this voice from?",
@@ -865,5 +869,24 @@
     "creditAfterAnswer": "The author is named after your answer",
     "archiveSource": "The full recording with its description (Wikimedia Commons)",
     "archiveWordsSource": "All recordings of this speaker (Lingua Libre, Wikimedia Commons)"
+  },
+  "Daily": {
+    "title": "Voice of the day",
+    "metaDescription": "A new voice every day: listen and mark on the map where the speaker is from. One try, the same voice for everyone — compare your result.",
+    "intro": "A new voice every day, the same for everyone. Listen, mark on the map where the speaker is from and compare your result with the others. One try only.",
+    "number": "#{number}",
+    "language": "Language: {language}",
+    "streak": "🔥 {days} days in a row",
+    "mine": "Today's voice is your recording! Come back later to see how others guess it.",
+    "players": "Played today: {count}",
+    "average": "Average distance: {km} km",
+    "betterThan": "You did better than {percent}% of players",
+    "firstToday": "You are among the first today — no other results yet.",
+    "next": "Next voice in {hours} h {minutes} min",
+    "share": "Share your result",
+    "copied": "Copied!",
+    "more": "5 more voices",
+    "shareTitle": "Dialectio · Voice of the day #{number}",
+    "empty": "No voice today. Come back tomorrow!"
   }
 }
