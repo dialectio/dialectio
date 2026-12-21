@@ -43,6 +43,9 @@ export type CoinRound = {
   votes_needed: number;
   my_vote: number | null;
   words_left: number;
+  /** New words are welcome: in the first stage, and in the vote except its last days */
+  takes_words: boolean;
+  words_until: string | null;
   winner: {
     id: number;
     word: string;

@@ -289,6 +289,8 @@ export default function CoinGame() {
   const [round, setRound] = useState<CoinRound | null>(null);
   const [failed, setFailed] = useState<"none" | "error" | null>(null);
   const [error, setError] = useState<string | null>(null);
+  // During the vote the form waits behind a button: voting comes first there
+  const [adding, setAdding] = useState(false);
   const memberId = member?.id;
 
   const vote = useCallback(
@@ -410,9 +412,20 @@ export default function CoinGame() {
           {t("errors.email_not_verified")} <Link href="/account">{t("profile")}</Link>
         </p>
       )}
-      {round.phase === "proposing" &&
+      {round.takes_words &&
         (member ? (
-          member.email_verified && <ProposeForm round={round} onRound={setRound} />
+          member.email_verified &&
+          (round.phase === "proposing" || adding ? (
+            <ProposeForm round={round} onRound={setRound} />
+          ) : (
+            <button
+              type="button"
+              onClick={() => setAdding(true)}
+              className="w-full rounded-lg border-2 border-dashed border-violet-500/60 px-4 py-3 font-medium text-violet-800 hover:bg-violet-500/10 dark:text-violet-300"
+            >
+              {t("addOwn")}
+            </button>
+          ))
         ) : (
           <Link
             href={`/login?next=${encodeURIComponent(pathname)}`}
@@ -421,6 +434,13 @@ export default function CoinGame() {
             {t("signInToPropose")}
           </Link>
         ))}
+      {round.phase === "voting" && round.words_until && (
+        <p className="-mt-2 text-sm opacity-70">
+          {round.takes_words
+            ? t("wordsUntil", { date: date(round.words_until) })
+            : t("wordsClosed")}
+        </p>
+      )}
       {round.phase === "voting" && round.my_vote === null && (
         <p className="text-sm opacity-80">{t("votesHidden")}</p>
       )}

@@ -127,6 +127,16 @@ def test_a_round_runs_from_words_to_a_winner_on_the_map(round_id: int) -> None:
     other = word_id(propose(new_member(), round_id, "тестопуз").json(), "тестопуз")
     data = author.get("/api/coin/current").json()
     assert data["phase"] == "voting" and data["examples"] == []
+
+    # Words still come in during the vote, except its last days
+    assert data["takes_words"]
+    late = propose(author, round_id, "тестопізно").json()
+    assert late["phase"] == "voting" and late["words_left"] == 1
+    with SessionLocal() as session:
+        session.get(CoinRound, round_id).voting_until = datetime.now(UTC) + timedelta(days=1)
+        session.execute(delete(CoinedWord).where(CoinedWord.word == "тестопізно"))
+        session.commit()
+    assert not author.get("/api/coin/current").json()["takes_words"]
     assert propose(author, round_id, "тестопізно").json()["detail"] == "stage_over"
 
     # Votes show only after one's own; one vote each, and it can move

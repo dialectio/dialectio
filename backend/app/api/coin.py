@@ -2,9 +2,11 @@
 the winner goes on the map.
 
 Anyone reads; only members with a proven email propose, vote and report, so a vote costs an
-account. The first stage lasts until `proposals_until` and MIN_WORDS words, the vote VOTING_DAYS
-and MIN_VOTES votes, whichever is later: a winner with three votes is no prize. How the vote
-stands shows only after the member's own vote (else everybody follows the leader).
+account. Words come in during the vote too, except its last CLOSING_DAYS (a late word would have
+no time to collect votes). The first stage lasts until `proposals_until` and MIN_WORDS words,
+the vote VOTING_DAYS and MIN_VOTES votes, whichever is later: a winner with three votes is no
+prize. How the vote stands shows only after the member's own vote (else everybody follows
+the leader).
 """
 
 import gzip
@@ -55,6 +57,7 @@ WORDS_EACH = 3  # words a member may propose in a round
 MIN_WORDS = 5
 MIN_VOTES = 20
 VOTING_DAYS = 7
+CLOSING_DAYS = 2  # no new words this long before the vote ends
 WORD_LIMIT = (20, 3600)  # per IP per hour
 REPORT_LIMIT = (20, 3600)
 
@@ -116,6 +119,19 @@ def next_phase(session: Session, round_: CoinRound, now: datetime) -> str:
     ):
         return COUNTING
     return round_.phase
+
+
+def words_until(round_: CoinRound) -> datetime | None:
+    """When the round stops taking words; None while no end is set."""
+    if round_.voting_until is None:
+        return None
+    return round_.voting_until - timedelta(days=CLOSING_DAYS)
+
+
+def takes_words(round_: CoinRound) -> bool:
+    if round_.phase == PROPOSING:
+        return True
+    return round_.phase == VOTING and datetime.now(UTC) < words_until(round_)
 
 
 def advance(session: Session, round_: CoinRound) -> CoinRound:
@@ -192,6 +208,8 @@ class RoundOut(BaseModel):
     votes_needed: int
     my_vote: int | None
     words_left: int  # words the member may still propose
+    takes_words: bool
+    words_until: datetime | None
     winner: Winner | None
 
 
@@ -294,6 +312,8 @@ def round_out(session: Session, round_: CoinRound, user: User | None) -> RoundOu
         votes_needed=max(0, MIN_VOTES - sum(votes.values())),
         my_vote=my_vote,
         words_left=max(0, WORDS_EACH - proposed),
+        takes_words=takes_words(round_),
+        words_until=words_until(round_),
         winner=winner,
     )
 
@@ -391,9 +411,12 @@ class WordIn(BaseModel):
     captcha: str = Field(default="", max_length=2048)
 
 
-def open_round(session: Session, round_id: int, phase: str) -> CoinRound:
+def open_round(session: Session, round_id: int, phase: str | None = None) -> CoinRound:
+    """The round if it is in `phase` (None: if it still takes words), else 409."""
     round_ = session.get(CoinRound, round_id)
-    if round_ is None or advance(session, round_).phase != phase:
+    if round_ is not None:
+        advance(session, round_)
+    if round_ is None or not (takes_words(round_) if phase is None else round_.phase == phase):
         raise HTTPException(status.HTTP_409_CONFLICT, "stage_over")
     return round_
 
@@ -427,7 +450,7 @@ def propose(data: WordIn, request: Request, session: SessionDep) -> RoundOut:
         raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, "bad_word")
     if len(explanation) < 3 or re.search(r"https?:|www\.", explanation, re.IGNORECASE):
         raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, "bad_explanation")
-    round_ = open_round(session, data.round_id, PROPOSING)
+    round_ = open_round(session, data.round_id)
     # The member's row is locked: two requests at once can't pass the limit together
     session.scalar(select(User.id).where(User.id == user.id).with_for_update())
     proposed = session.scalar(
@@ -460,7 +483,7 @@ def propose(data: WordIn, request: Request, session: SessionDep) -> RoundOut:
 
 @router.delete("/words/{word_id}")
 def withdraw(word_id: int, request: Request, session: SessionDep) -> RoundOut:
-    """Members take their own word back while words are being proposed. A hidden one stays with
+    """Members take their own word back until the vote starts. A hidden one stays with
     the editors (it also keeps counting against the limit)."""
     user = require_member(request, session)
     word = visible_word(session, word_id)
