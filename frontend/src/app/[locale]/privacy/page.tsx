@@ -14,6 +14,7 @@ const SECTIONS = [
   "votes",
   "comments",
   "voice",
+  "coin",
   "ip",
   "browser",
   "third",

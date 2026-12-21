@@ -7,6 +7,7 @@ import { useConceptOnMap, useMapCaption } from "@/components/MapShell";
 import { familyColors, wordFamilies } from "@/components/OriginTools";
 import { Link, useRouter } from "@/i18n/navigation";
 import { type ConceptDetail, type FeaturedConcept, localized } from "@/lib/api";
+import { COIN_LOCALE } from "@/lib/coin";
 import { DIALECT_BOUNDS } from "@/lib/visitor";
 
 const EXAMPLES_SHOWN = 5;
@@ -132,6 +133,25 @@ export default function HomePanel({
           {t("gamePlay")}
         </span>
       </Link>
+
+      {/* "A word is missing": coin a word and vote, in Ukrainian only */}
+      {locale === COIN_LOCALE && (
+        <Link
+          href="/games/word"
+          className="-mt-3 flex items-center gap-3 rounded-lg border border-violet-500/40 bg-violet-500/10 p-4 !no-underline hover:bg-violet-500/20"
+        >
+          <span aria-hidden="true" className="text-3xl">
+            💡
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-semibold">{t("coinTitle")}</span>
+            <span className="block text-sm opacity-80">{t("coinText")}</span>
+          </span>
+          <span className="shrink-0 rounded-md bg-violet-600 px-3 py-1.5 text-sm font-medium text-white">
+            {t("gamePlay")}
+          </span>
+        </Link>
+      )}
 
       {/* The voice of the day: one speaker a day for everyone, marked on a map */}
       <Link

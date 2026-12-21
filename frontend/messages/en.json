@@ -112,7 +112,10 @@
     "recordings": "Reported or hidden voice recordings ({count})",
     "recordingComment": "Recording #{id}",
     "openRecording": "recording page",
-    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?",
+    "coin": "Game “A word is missing” ({phase}): reported or hidden words: {count}",
+    "coinWin": "Confirm as the winner",
+    "coinWinConfirm": "Make “{word}” the winner? This ends the round."
   },
   "Word": {
     "title": "{word} in different languages — spelling and pronunciation | Dialectio",
@@ -246,7 +249,9 @@
     "commentsTitle": "Word discussions",
     "comments": "Comments in word discussions are public: everyone sees them with the name from your profile and the date. You can edit or delete your comment; deleting your account deletes all your comments. We keep reports of comments with a hash of the reporter's id (not their name), so one person cannot report twice.",
     "voiceTitle": "Voice recordings in \"Where is this voice from?\"",
-    "voice": "If you record your voice, we store the audio, the language, the picture and the place you gave (a settlement, or only the region or country; \"I am there now\" rounds the place, as for words). Players hear the recording without your name and see the place only after their own mark; your name shows only if you write in the recording's discussion yourself. Players' marks are stored with the member's number or a hash of the guest's browser id. The recording is kept until you delete it (in your profile) or delete your account: then the audio file, the marks and the discussion go too. A recording goes into the open corpus of living speech (CC BY 4.0) only with your separate consent, without your name or account: the audio, language, region and picture. After deletion we leave the recording out of later corpus releases, but we cannot recall copies downloaded before. Members' points and achievements show on the leaderboard under their profile name; you can hide yourself in your profile."
+    "voice": "If you record your voice, we store the audio, the language, the picture and the place you gave (a settlement, or only the region or country; \"I am there now\" rounds the place, as for words). Players hear the recording without your name and see the place only after their own mark; your name shows only if you write in the recording's discussion yourself. Players' marks are stored with the member's number or a hash of the guest's browser id. The recording is kept until you delete it (in your profile) or delete your account: then the audio file, the marks and the discussion go too. A recording goes into the open corpus of living speech (CC BY 4.0) only with your separate consent, without your name or account: the audio, language, region and picture. After deletion we leave the recording out of later corpus releases, but we cannot recall copies downloaded before. Members' points and achievements show on the leaderboard under their profile name; you can hide yourself in your profile.",
+    "coinTitle": "The game “A word is missing” (Ukrainian)",
+    "coin": "If you propose a word, we store the word, its explanation, the place (if you gave one) and your account's number; everyone sees the word, your profile name and the place. Votes and reports are stored with the account's number and not shown to others. You can take your word back during the first stage. If you delete your account, words and votes stay without your name or any link to you, and reports are deleted. We print a word with your name only with your separate consent."
   },
   "Home": {
     "heading": "Map of dialects and languages",

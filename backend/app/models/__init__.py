@@ -1,5 +1,15 @@
 from app.models.account import EDITOR, MEMBER, AuthSession, EmailToken, User
 from app.models.base import Base
+from app.models.coin import (
+    COUNTING,
+    FINISHED,
+    PROPOSING,
+    VOTING,
+    CoinedWord,
+    CoinReport,
+    CoinRound,
+    CoinVote,
+)
 from app.models.discussion import HIDDEN, HIDE_AFTER, MAX_COMMENT, VISIBLE, Comment, CommentReport
 from app.models.feedback import (
     CONFIRMED,
@@ -49,6 +59,14 @@ from app.models.voice import (
 )
 
 __all__ = [
+    "COUNTING",
+    "FINISHED",
+    "PROPOSING",
+    "VOTING",
+    "CoinReport",
+    "CoinRound",
+    "CoinVote",
+    "CoinedWord",
     "LINGUA_LIBRE",
     "VOICE_LANGUAGES",
     "Achievement",

@@ -56,7 +56,8 @@ export default function InfoPage({
         </Link>
         <Link
           href="/"
-          className="text-sm opacity-70 hover:underline hover:opacity-100"
+          // On narrow phones the menu needs the room, and the logo leads there too
+          className="hidden text-sm opacity-70 hover:underline hover:opacity-100 sm:inline"
         >
           {t("map")}
         </Link>

@@ -233,3 +233,30 @@ export const listReviewVarieties = (token: string) =>
 /** The quick review queue: drafts, submissions and reported words of one variety (or all). */
 export const listReview = (token: string, variety: string) =>
   request<QueueItem[]>(token, `/review?variety=${encodeURIComponent(variety)}`);
+
+export type EditorCoinWord = {
+  id: number;
+  word: string;
+  explanation: string;
+  author: string | null;
+  hidden: boolean;
+  votes: number;
+  /** Of the open reports, "" when none was given */
+  reasons: string[];
+};
+
+export type EditorCoinRound = {
+  id: number;
+  situation: string;
+  phase: string;
+  words: EditorCoinWord[];
+  /** The words with the most votes once the voting is over */
+  leaders: EditorCoinWord[];
+};
+
+/** The game "A word is missing": its round with reported and hidden words. */
+export const coinRound = (token: string) => request<EditorCoinRound | null>(token, "/coin");
+
+/** Hide or restore a word (which answers its reports), or confirm the winner. */
+export const moderateCoin = (token: string, id: number, action: "hide" | "restore" | "win") =>
+  request<void>(token, `/coin/words/${id}/${action}`, { method: "POST" });

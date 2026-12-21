@@ -7,6 +7,7 @@ from sqlalchemy.exc import OperationalError
 
 from app.api import (
     accounts,
+    coin,
     community,
     contribute,
     dialect_words,
@@ -60,6 +61,8 @@ app.include_router(points.router)
 app.include_router(voice.router)
 app.include_router(voice.editor_router)
 app.include_router(scores.router)
+app.include_router(coin.router)
+app.include_router(coin.editor_router)
 
 app.add_middleware(GZipMiddleware, minimum_size=1000)
 app.add_middleware(

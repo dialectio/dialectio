@@ -112,7 +112,10 @@
     "recordings": "Reported or hidden voice recordings ({count})",
     "recordingComment": "Recording #{id}",
     "openRecording": "recording page",
-    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?",
+    "coin": "Game “A word is missing” ({phase}): reported or hidden words: {count}",
+    "coinWin": "Confirm as the winner",
+    "coinWinConfirm": "Make “{word}” the winner? This ends the round."
   },
   "Word": {
     "title": "{word} en distintos idiomas — escritura y pronunciación | Dialectio",
@@ -246,7 +249,9 @@
     "commentsTitle": "Debates sobre palabras",
     "comments": "Los comentarios en los debates sobre palabras son públicos: todos los ven con el nombre de tu perfil y la fecha. Puedes editar o eliminar tu comentario; al eliminar la cuenta se eliminan todos tus comentarios. Guardamos las denuncias de comentarios con un hash del identificador de quien denuncia (no con su nombre), para que nadie denuncie dos veces.",
     "voiceTitle": "Grabaciones de voz en «¿De dónde es esta voz?»",
-    "voice": "Si grabas tu voz, guardamos el audio, el idioma, el dibujo y el lugar que indicaste (una localidad o solo la región o el país; «Estoy aquí ahora» redondea el lugar, como con las palabras). Los jugadores oyen la grabación sin tu nombre y ven el lugar solo después de su propia marca; tu nombre solo aparece si escribes tú en el debate de la grabación. Las marcas de los jugadores se guardan con el número de miembro o un hash del identificador del navegador del invitado. La grabación se guarda hasta que la eliminas (en tu perfil) o eliminas tu cuenta: entonces se borran también el archivo de audio, las marcas y el debate. Una grabación entra en el corpus abierto de habla viva (CC BY 4.0) solo con tu consentimiento aparte, sin tu nombre ni tu cuenta: audio, idioma, región y dibujo. Tras eliminarla, no la incluimos en las siguientes versiones del corpus, pero no podemos retirar las copias descargadas antes. Los puntos y logros de los miembros aparecen en la clasificación con su nombre de perfil; puedes ocultarte en tu perfil."
+    "voice": "Si grabas tu voz, guardamos el audio, el idioma, el dibujo y el lugar que indicaste (una localidad o solo la región o el país; «Estoy aquí ahora» redondea el lugar, como con las palabras). Los jugadores oyen la grabación sin tu nombre y ven el lugar solo después de su propia marca; tu nombre solo aparece si escribes tú en el debate de la grabación. Las marcas de los jugadores se guardan con el número de miembro o un hash del identificador del navegador del invitado. La grabación se guarda hasta que la eliminas (en tu perfil) o eliminas tu cuenta: entonces se borran también el archivo de audio, las marcas y el debate. Una grabación entra en el corpus abierto de habla viva (CC BY 4.0) solo con tu consentimiento aparte, sin tu nombre ni tu cuenta: audio, idioma, región y dibujo. Tras eliminarla, no la incluimos en las siguientes versiones del corpus, pero no podemos retirar las copias descargadas antes. Los puntos y logros de los miembros aparecen en la clasificación con su nombre de perfil; puedes ocultarte en tu perfil.",
+    "coinTitle": "El juego «Falta una palabra» (en ucraniano)",
+    "coin": "Si propones una palabra, guardamos la palabra, la explicación, el lugar (si lo indicas) y el número de tu cuenta; la palabra, tu nombre de perfil y el lugar los ven todos. Los votos y las denuncias se guardan con el número de la cuenta y no se muestran a otros. Puedes retirar tu palabra durante la primera fase. Si eliminas la cuenta, las palabras y los votos quedan sin nombre ni vínculo contigo, y las denuncias se borran. Solo imprimimos una palabra con tu nombre con tu consentimiento aparte."
   },
   "Home": {
     "heading": "Mapa de dialectos y lenguas",
