@@ -5,7 +5,7 @@ import { type FormEvent, useCallback, useEffect, useMemo, useState } from "react
 
 import { useAccount } from "@/components/Account";
 import Captcha from "@/components/Captcha";
-import CoinMap, { type CoinLabel } from "@/components/CoinMap";
+import CoinMap from "@/components/CoinMap";
 import PlacePicker, { type Where } from "@/components/PlacePicker";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { AccountError } from "@/lib/account";
@@ -28,7 +28,6 @@ const FIELD =
   "w-full rounded-md border border-black/15 bg-transparent px-3 py-2 dark:border-white/20";
 const BUTTON =
   "rounded-md bg-violet-600 px-4 py-2 font-medium text-white hover:bg-violet-700 disabled:opacity-50";
-const UKRAINE = { lng: 31.4, lat: 49 };
 
 /** The API's reason as a message of the game. */
 function useReason() {
@@ -349,24 +348,6 @@ export default function CoinGame() {
   const capitalized = (name: string) =>
     name.charAt(0).toLocaleUpperCase(locale) + name.slice(1);
   const winner = round.winner;
-  const labels: CoinLabel[] = [
-    ...round.foreign_words.map((w) => ({
-      text: w.word,
-      note: languageNames.of(w.language) ?? w.language,
-      lng: w.lng,
-      lat: w.lat,
-      kind: "foreign" as const,
-    })),
-    winner
-      ? {
-          text: `✨ ${winner.word}`,
-          note: [t("coined"), winner.author, winner.place].filter(Boolean).join(" · "),
-          lng: winner.lng,
-          lat: winner.lat,
-          kind: "coined" as const,
-        }
-      : { text: "?", note: t("missingHere"), ...UKRAINE, kind: "empty" as const },
-  ];
 
   return (
     <div className="space-y-5">
@@ -404,7 +385,7 @@ export default function CoinGame() {
         </section>
       )}
 
-      <CoinMap labels={labels} />
+      <CoinMap foreign={round.foreign_words} winner={winner} />
       <p className="text-xs opacity-60">{t("mapNote")}</p>
 
       <p className="font-medium" role="status">

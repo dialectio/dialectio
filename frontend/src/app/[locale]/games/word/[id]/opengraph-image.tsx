@@ -18,7 +18,7 @@ export default async function Image({ params }: { params: Promise<{ id: string }
   return renderCard({
     kicker: word.situation,
     title: word.word,
-    highlight: [t(word.won ? "ogWon" : "ogNew")],
+    highlight: [t(word.winner ? "ogWon" : "ogNew")],
     footer: `${t("title")} · dialectio.org`,
   });
 }

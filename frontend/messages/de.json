@@ -12,7 +12,8 @@
     "noResults": "Dieses Wort haben wir noch nicht. Wir haben es notiert und fügen es hinzu.",
     "error": "Die Suche ist fehlgeschlagen. Bitte versuche es erneut.",
     "matched": "{word} ({language})",
-    "lookalikes": "Ähnliche Wörter in anderen Sprachen"
+    "lookalikes": "Ähnliche Wörter in anderen Sprachen",
+    "coined": "erfunden im Spiel „Ein Wort fehlt“"
   },
   "Explorer": {
     "hint": "Gib ein Wort ein, z. B. „Wasser“, „Mutter“ oder „Sonne“, und sieh auf der Karte, wie es in verschiedenen Sprachen klingt.",

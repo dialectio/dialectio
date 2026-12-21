@@ -162,7 +162,18 @@ def test_a_round_runs_from_words_to_a_winner_on_the_map(round_id: int) -> None:
         "тестогоре", "Авторка", "Полтава", 2,
     )  # fmt: skip
     assert abs(winner.lng - 34.55) < 0.2 and abs(winner.lat - 49.59) < 0.2
-    assert guest.get(f"/api/coin/words/{best}").json()["won"]
+    assert guest.get(f"/api/coin/words/{best}").json()["winner"]["place"] == "Полтава"
+    assert guest.get(f"/api/coin/words/{other}").json()["winner"] is None
+
+    # The search box finds the winner (in Latin letters too), never the other words
+    def found(q: str) -> list[tuple[int, bool]]:
+        hits = guest.get("/api/coin/search", params={"q": q}).json()
+        return [(h["id"], h["exact"]) for h in hits if h["situation"] == "Тестова ситуація"]
+
+    assert found("Тестогоре") == [(best, True)] and found("testoh") == [(best, False)]
+    assert found("тестопуз") == [] and found("те") == [] and found("%%%") == []
+    words = guest.get("/api/search", params={"q": "тестогоре"}).json()
+    assert all(h["matched_spelling"] != "тестогоре" for h in words)
 
     # The word outlives its author's account, without the name; so do the votes
     assert author.delete("/api/auth/me").status_code == 204

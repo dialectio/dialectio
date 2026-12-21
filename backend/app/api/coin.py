@@ -12,10 +12,11 @@ import re
 from datetime import UTC, datetime, timedelta
 from functools import lru_cache
 from pathlib import Path
+from typing import Annotated
 
-from fastapi import APIRouter, Depends, HTTPException, Request, status
+from fastapi import APIRouter, Depends, HTTPException, Query, Request, status
 from pydantic import BaseModel, Field
-from sqlalchemy import func, select
+from sqlalchemy import func, select, text
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
@@ -24,7 +25,7 @@ from app.api.accounts import current_user, require_member
 from app.api.contribute import find_place
 from app.api.editor import require_editor
 from app.api.feedback import check_limit
-from app.api.lexicon import SessionDep
+from app.api.lexicon import SessionDep, like_prefix
 from app.api.points import region_centers
 from app.models import (
     COUNTING,
@@ -217,6 +218,24 @@ def place_point(session: Session, word: CoinedWord) -> tuple[float, float]:
     return UKRAINE
 
 
+def winner_out(
+    session: Session, round_: CoinRound, word: CoinedWord, author: str | None
+) -> Winner | None:
+    """The word as the round's winner, or None if it isn't one."""
+    if round_.phase != FINISHED or round_.winner_id != word.id:
+        return None
+    lng, lat = place_point(session, word)
+    return Winner(
+        id=word.id,
+        word=word.word,
+        author=author,
+        place=place_name(word),
+        votes=votes_by_word(session, round_.id).get(word.id, 0),
+        lng=lng,
+        lat=lat,
+    )
+
+
 def round_out(session: Session, round_: CoinRound, user: User | None) -> RoundOut:
     rows = session.execute(
         select(CoinedWord, User.name)
@@ -243,19 +262,14 @@ def round_out(session: Session, round_: CoinRound, user: User | None) -> RoundOu
             )
         )
     show_votes = my_vote is not None or round_.phase in (COUNTING, FINISHED)
-    winner = None
-    for word, author in rows:
-        if round_.phase == FINISHED and word.id == round_.winner_id:
-            lng, lat = place_point(session, word)
-            winner = Winner(
-                id=word.id,
-                word=word.word,
-                author=author,
-                place=place_name(word),
-                votes=votes.get(word.id, 0),
-                lng=lng,
-                lat=lat,
-            )
+    winner = next(
+        (
+            winner_out(session, round_, word, author)
+            for word, author in rows
+            if word.id == round_.winner_id
+        ),
+        None,
+    )
     return RoundOut(
         id=round_.id,
         situation=round_.situation,
@@ -308,7 +322,9 @@ class SharedWord(BaseModel):
     author: str | None
     situation: str
     phase: str
-    won: bool
+    foreign_words: list[ForeignWord]
+    # Its place on the map, for a winner
+    winner: Winner | None
 
 
 @router.get("/words/{word_id}")
@@ -323,8 +339,43 @@ def get_word(word_id: int, session: SessionDep) -> SharedWord:
         author=author.name if author else None,
         situation=round_.situation,
         phase=round_.phase,
-        won=round_.phase == FINISHED and round_.winner_id == word.id,
+        foreign_words=[ForeignWord(**w) for w in round_.foreign_words],
+        winner=winner_out(session, round_, word, author.name if author else None),
     )
+
+
+class CoinHit(BaseModel):
+    id: int
+    word: str
+    situation: str
+    exact: bool  # the whole word was typed
+
+
+# Winners by their beginning, or by a foreign word of their round ("Kummerspeck"); search_key
+# ignores accents and script, as in the word search
+SEARCH = text("""
+    SELECT w.id, w.word, r.situation, search_key(w.word) = search_key(:q) AS exact
+    FROM coin_round r JOIN coined_word w ON w.id = r.winner_id
+    WHERE r.phase = 'finished' AND w.status = 'visible'
+      AND (search_key(w.word) LIKE :prefix ESCAPE '\\'
+           OR EXISTS (SELECT 1 FROM jsonb_array_elements(r.foreign_words) f
+                      WHERE search_key(f->>'word') LIKE :prefix ESCAPE '\\'))
+    ORDER BY exact DESC, w.word
+    LIMIT 3
+""")
+
+
+@router.get("/search")
+def search_winners(
+    session: SessionDep, q: Annotated[str, Query(min_length=1, max_length=100)]
+) -> list[CoinHit]:
+    """The rounds' winners for the search box, which lists them apart from real words."""
+    q = clean_word(q)
+    key = session.scalar(select(func.search_key(q)))
+    if not key or len(key) < 3:
+        return []
+    rows = session.execute(SEARCH, {"q": q, "prefix": like_prefix(key)}).mappings()
+    return [CoinHit(**row) for row in rows]
 
 
 # --- proposing ---

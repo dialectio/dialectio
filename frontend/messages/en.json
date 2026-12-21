@@ -12,7 +12,8 @@
     "noResults": "We don't have this word yet. We noted it and will add it.",
     "error": "Search failed. Please try again.",
     "matched": "{word} ({language})",
-    "lookalikes": "Similar words in other languages"
+    "lookalikes": "Similar words in other languages",
+    "coined": "coined in the game “A word is missing”"
   },
   "Explorer": {
     "hint": "Type a word such as “water”, “mother” or “sun” and see on the map how it sounds in different languages.",

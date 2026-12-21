@@ -12,7 +12,8 @@
     "noResults": "Nous n'avons pas encore ce mot. Nous l'avons noté et nous l'ajouterons.",
     "error": "La recherche a échoué. Veuillez réessayer.",
     "matched": "{word} ({language})",
-    "lookalikes": "Mots semblables dans d'autres langues"
+    "lookalikes": "Mots semblables dans d'autres langues",
+    "coined": "inventé dans le jeu « Il manque un mot »"
   },
   "Explorer": {
     "hint": "Saisissez un mot comme « eau », « mère » ou « soleil » et voyez sur la carte comment il sonne dans différentes langues.",

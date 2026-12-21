@@ -12,7 +12,8 @@
     "noResults": "Nie mamy jeszcze tego słowa. Zapisaliśmy zapytanie i je dodamy.",
     "error": "Wyszukiwanie nie powiodło się. Spróbuj ponownie.",
     "matched": "{word} ({language})",
-    "lookalikes": "Podobne słowa w innych językach"
+    "lookalikes": "Podobne słowa w innych językach",
+    "coined": "wymyślone w grze „Brakuje słowa”"
   },
   "Explorer": {
     "hint": "Wpisz słowo, np. „woda”, „matka” albo „słońce”, i zobacz na mapie, jak brzmi w różnych językach.",

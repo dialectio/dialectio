@@ -2,12 +2,13 @@
 
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Map as MapLibreMap, Marker as MapLibreMarker } from "maplibre-gl";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useRef } from "react";
 
 import { BASEMAP_STYLE, localizeBasemapLabels, WORKER_URL } from "@/components/WorldMap";
+import type { CoinRound, ForeignWord } from "@/lib/coin";
 
-export type CoinLabel = {
+type CoinLabel = {
   text: string;
   note: string;
   lng: number;
@@ -22,9 +23,40 @@ const STYLE: Record<CoinLabel["kind"], string> = {
   coined: "border-dashed border-violet-600 bg-violet-100 text-violet-900",
 };
 
-/** The world with the languages' words for the situation, and the coined one in Ukraine. */
-export default function CoinMap({ labels }: { labels: CoinLabel[] }) {
+const UKRAINE = { lng: 31.4, lat: 49 };
+/** All of Ukraine is always in view: [west, south, east, north] */
+const VIEW = [22.1, 44.4, 40.2, 52.4];
+
+/** The languages' words for a situation where they are spoken, and in Ukraine the coined word
+ * that won, or a "?" while there is none. */
+export default function CoinMap({
+  foreign,
+  winner,
+}: {
+  foreign: ForeignWord[];
+  winner: CoinRound["winner"];
+}) {
   const locale = useLocale();
+  const t = useTranslations("Coin");
+  const languageNames = new Intl.DisplayNames([locale], { type: "language" });
+  const labels: CoinLabel[] = [
+    ...foreign.map((w) => ({
+      text: w.word,
+      note: languageNames.of(w.language) ?? w.language,
+      lng: w.lng,
+      lat: w.lat,
+      kind: "foreign" as const,
+    })),
+    winner
+      ? {
+          text: `✨ ${winner.word}`,
+          note: [t("coined"), winner.author, winner.place].filter(Boolean).join(" · "),
+          lng: winner.lng,
+          lat: winner.lat,
+          kind: "coined" as const,
+        }
+      : { text: "?", note: t("missingHere"), ...UKRAINE, kind: "empty" as const },
+  ];
   const containerRef = useRef<HTMLDivElement>(null);
   const key = JSON.stringify(labels);
 
@@ -41,8 +73,13 @@ export default function CoinMap({ labels }: { labels: CoinLabel[] }) {
       const m = new Map({
         container: containerRef.current,
         style: BASEMAP_STYLE,
-        bounds: [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)],
-        fitBoundsOptions: { padding: { top: 90, bottom: 60, left: 90, right: 90 }, maxZoom: 5 },
+        bounds: [
+          Math.min(VIEW[0], ...lngs),
+          Math.min(VIEW[1], ...lats),
+          Math.max(VIEW[2], ...lngs),
+          Math.max(VIEW[3], ...lats),
+        ],
+        fitBoundsOptions: { padding: { top: 20, bottom: 20, left: 75, right: 20 } },
         cooperativeGestures: true,
       });
       map = m;

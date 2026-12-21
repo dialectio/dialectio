@@ -61,8 +61,16 @@ export type SharedWord = {
   author: string | null;
   situation: string;
   phase: CoinRound["phase"];
-  won: boolean;
+  foreign_words: ForeignWord[];
+  /** Its place on the map, when it won */
+  winner: CoinRound["winner"];
 };
+
+/** A winner found by the search box */
+export type CoinHit = { id: number; word: string; situation: string; exact: boolean };
+
+export const searchCoined = (q: string) =>
+  apiCall<CoinHit[]>(`/api/coin/search?${new URLSearchParams({ q })}`);
 
 export const currentRound = () => apiCall<CoinRound>("/api/coin/current");
 
