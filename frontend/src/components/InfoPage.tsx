@@ -50,7 +50,7 @@ export default function InfoPage({
   const t = useTranslations("Nav");
   return (
     <div className="flex min-h-full flex-col">
-      <header className="flex items-center gap-4 border-b border-black/10 px-4 py-3 dark:border-white/15">
+      <header className="flex items-center gap-2 border-b sm:gap-4 border-black/10 px-4 py-3 dark:border-white/15">
         <Link href="/" aria-label="Dialectio">
           <Logo />
         </Link>
