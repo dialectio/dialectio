@@ -3,6 +3,7 @@ import { connection } from "next/server";
 
 import { INFO_PAGES } from "@/components/InfoPage";
 import { routing } from "@/i18n/routing";
+import { COIN_LOCALE } from "@/lib/coin";
 import {
   listConceptLinks,
   listDialects,
@@ -38,10 +39,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...falseFriends.map((language) => `/false-friends/${language.code}`),
   ];
 
-  return paths.flatMap((path) =>
+  const pages = paths.flatMap((path) =>
     routing.locales.map((locale) => ({
       url: `${SITE_URL}/${locale}${path}`,
       alternates: alternates(path),
     })),
   );
+  // The game of coined words exists in one language
+  return [...pages, { url: `${SITE_URL}/${COIN_LOCALE}/games/word` }];
 }

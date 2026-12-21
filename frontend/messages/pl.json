@@ -12,7 +12,8 @@
     "noResults": "Nie mamy jeszcze tego słowa. Zapisaliśmy zapytanie i je dodamy.",
     "error": "Wyszukiwanie nie powiodło się. Spróbuj ponownie.",
     "matched": "{word} ({language})",
-    "lookalikes": "Podobne słowa w innych językach"
+    "lookalikes": "Podobne słowa w innych językach",
+    "coined": "wymyślone w grze „Brakuje słowa”"
   },
   "Explorer": {
     "hint": "Wpisz słowo, np. „woda”, „matka” albo „słońce”, i zobacz na mapie, jak brzmi w różnych językach.",
@@ -112,7 +113,10 @@
     "recordings": "Reported or hidden voice recordings ({count})",
     "recordingComment": "Recording #{id}",
     "openRecording": "recording page",
-    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?",
+    "coin": "Game “A word is missing” ({phase}): reported or hidden words: {count}",
+    "coinWin": "Confirm as the winner",
+    "coinWinConfirm": "Make “{word}” the winner? This ends the round."
   },
   "Word": {
     "title": "{word} w różnych językach — pisownia i wymowa | Dialectio",
@@ -246,7 +250,9 @@
     "commentsTitle": "Dyskusje o słowach",
     "comments": "Komentarze w dyskusjach o słowach są publiczne: każdy widzi je z imieniem z Twojego profilu i datą. Możesz edytować lub usunąć swój komentarz; usunięcie konta usuwa wszystkie Twoje komentarze. Zgłoszenia komentarzy przechowujemy z hashem identyfikatora zgłaszającego (nie z imieniem), aby jedna osoba nie zgłaszała dwa razy.",
     "voiceTitle": "Nagrania głosu w grze „Skąd jest ten głos?”",
-    "voice": "Jeśli nagrywasz swój głos, przechowujemy dźwięk, język, obrazek i podane miejsce (miejscowość albo tylko region lub kraj; „Jestem tu teraz” zaokrągla miejsce, tak jak przy słowach). Gracze słyszą nagranie bez Twojego imienia, a miejsce widzą dopiero po swoim znaczniku; imię widać tylko wtedy, gdy sam(a) piszesz w dyskusji nagrania. Znaczniki graczy przechowujemy z numerem uczestnika albo skrótem (hashem) identyfikatora przeglądarki gościa. Nagranie przechowujemy, dopóki go nie usuniesz (w profilu) albo nie usuniesz konta: wtedy znikają plik dźwiękowy, znaczniki i dyskusja. Do otwartego korpusu żywej mowy (CC BY 4.0) nagranie trafia tylko za Twoją osobną zgodą, bez imienia i konta: dźwięk, język, region i obrazek. Po usunięciu nie włączamy nagrania do kolejnych wydań korpusu, ale nie możemy odwołać kopii pobranych wcześniej. Punkty i odznaki uczestników widać w rankingu pod nazwą profilu; można się ukryć w profilu."
+    "voice": "Jeśli nagrywasz swój głos, przechowujemy dźwięk, język, obrazek i podane miejsce (miejscowość albo tylko region lub kraj; „Jestem tu teraz” zaokrągla miejsce, tak jak przy słowach). Gracze słyszą nagranie bez Twojego imienia, a miejsce widzą dopiero po swoim znaczniku; imię widać tylko wtedy, gdy sam(a) piszesz w dyskusji nagrania. Znaczniki graczy przechowujemy z numerem uczestnika albo skrótem (hashem) identyfikatora przeglądarki gościa. Nagranie przechowujemy, dopóki go nie usuniesz (w profilu) albo nie usuniesz konta: wtedy znikają plik dźwiękowy, znaczniki i dyskusja. Do otwartego korpusu żywej mowy (CC BY 4.0) nagranie trafia tylko za Twoją osobną zgodą, bez imienia i konta: dźwięk, język, region i obrazek. Po usunięciu nie włączamy nagrania do kolejnych wydań korpusu, ale nie możemy odwołać kopii pobranych wcześniej. Punkty i odznaki uczestników widać w rankingu pod nazwą profilu; można się ukryć w profilu.",
+    "coinTitle": "Gra „Brakuje słowa” (po ukraińsku)",
+    "coin": "Jeśli proponujesz słowo, przechowujemy słowo, objaśnienie, miejsce (jeśli je podasz) i numer Twojego konta; słowo, nazwę z profilu i miejsce widzą wszyscy. Głosy i zgłoszenia zapisujemy z numerem konta i nie pokazujemy ich innym. Swoje słowo możesz wycofać w pierwszym etapie. Po usunięciu konta słowa i głosy zostają bez nazwy i powiązania z Tobą, a zgłoszenia są usuwane. Słowo z nazwą autora drukujemy tylko za Twoją osobną zgodą."
   },
   "Home": {
     "heading": "Mapa dialektów i języków",

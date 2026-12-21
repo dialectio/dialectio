@@ -12,7 +12,8 @@
     "noResults": "Dieses Wort haben wir noch nicht. Wir haben es notiert und fügen es hinzu.",
     "error": "Die Suche ist fehlgeschlagen. Bitte versuche es erneut.",
     "matched": "{word} ({language})",
-    "lookalikes": "Ähnliche Wörter in anderen Sprachen"
+    "lookalikes": "Ähnliche Wörter in anderen Sprachen",
+    "coined": "erfunden im Spiel „Ein Wort fehlt“"
   },
   "Explorer": {
     "hint": "Gib ein Wort ein, z. B. „Wasser“, „Mutter“ oder „Sonne“, und sieh auf der Karte, wie es in verschiedenen Sprachen klingt.",
@@ -112,7 +113,10 @@
     "recordings": "Reported or hidden voice recordings ({count})",
     "recordingComment": "Recording #{id}",
     "openRecording": "recording page",
-    "recordingDeleteConfirm": "Delete this recording and its audio file for good?"
+    "recordingDeleteConfirm": "Delete this recording and its audio file for good?",
+    "coin": "Game “A word is missing” ({phase}): reported or hidden words: {count}",
+    "coinWin": "Confirm as the winner",
+    "coinWinConfirm": "Make “{word}” the winner? This ends the round."
   },
   "Word": {
     "title": "{word} in verschiedenen Sprachen — Schreibung und Aussprache | Dialectio",
@@ -246,7 +250,9 @@
     "commentsTitle": "Diskussionen zu Wörtern",
     "comments": "Kommentare in den Diskussionen zu Wörtern sind öffentlich: Alle sehen sie mit dem Namen aus deinem Profil und dem Datum. Du kannst deinen Kommentar bearbeiten oder löschen; mit dem Konto werden alle deine Kommentare gelöscht. Meldungen zu Kommentaren speichern wir mit einem Hash der Kennung der meldenden Person (nicht mit dem Namen), damit niemand doppelt meldet.",
     "voiceTitle": "Sprachaufnahmen im Spiel „Woher kommt diese Stimme?“",
-    "voice": "Wenn du deine Stimme aufnimmst, speichern wir die Aufnahme, die Sprache, das Bild und den angegebenen Ort (einen Ort oder nur die Region bzw. das Land; „Ich bin gerade hier“ rundet den Ort wie bei Wörtern). Spieler hören die Aufnahme ohne deinen Namen und sehen den Ort erst nach ihrer eigenen Markierung; dein Name erscheint nur, wenn du selbst in der Diskussion der Aufnahme schreibst. Markierungen der Spieler speichern wir mit der Mitgliedsnummer oder einem Hash der Browser-Kennung eines Gastes. Die Aufnahme bleibt gespeichert, bis du sie (im Profil) oder dein Konto löschst: dann verschwinden auch die Audiodatei, die Markierungen und die Diskussion. In das offene Korpus gesprochener Sprache (CC BY 4.0) kommt eine Aufnahme nur mit deiner gesonderten Einwilligung, ohne Namen und Konto: Audio, Sprache, Region und Bild. Nach dem Löschen nehmen wir die Aufnahme nicht mehr in spätere Ausgaben des Korpus auf, können aber früher heruntergeladene Kopien nicht zurückholen. Punkte und Auszeichnungen von Mitgliedern erscheinen in der Bestenliste unter ihrem Profilnamen; im Profil kannst du dich ausblenden."
+    "voice": "Wenn du deine Stimme aufnimmst, speichern wir die Aufnahme, die Sprache, das Bild und den angegebenen Ort (einen Ort oder nur die Region bzw. das Land; „Ich bin gerade hier“ rundet den Ort wie bei Wörtern). Spieler hören die Aufnahme ohne deinen Namen und sehen den Ort erst nach ihrer eigenen Markierung; dein Name erscheint nur, wenn du selbst in der Diskussion der Aufnahme schreibst. Markierungen der Spieler speichern wir mit der Mitgliedsnummer oder einem Hash der Browser-Kennung eines Gastes. Die Aufnahme bleibt gespeichert, bis du sie (im Profil) oder dein Konto löschst: dann verschwinden auch die Audiodatei, die Markierungen und die Diskussion. In das offene Korpus gesprochener Sprache (CC BY 4.0) kommt eine Aufnahme nur mit deiner gesonderten Einwilligung, ohne Namen und Konto: Audio, Sprache, Region und Bild. Nach dem Löschen nehmen wir die Aufnahme nicht mehr in spätere Ausgaben des Korpus auf, können aber früher heruntergeladene Kopien nicht zurückholen. Punkte und Auszeichnungen von Mitgliedern erscheinen in der Bestenliste unter ihrem Profilnamen; im Profil kannst du dich ausblenden.",
+    "coinTitle": "Das Spiel „Ein Wort fehlt“ (auf Ukrainisch)",
+    "coin": "Wenn du ein Wort vorschlägst, speichern wir das Wort, die Erklärung, den Ort (falls angegeben) und die Nummer deines Kontos; Wort, Profilname und Ort sehen alle. Stimmen und Meldungen speichern wir mit der Kontonummer und zeigen sie anderen nicht. Dein Wort kannst du in der ersten Phase zurückziehen. Löschst du dein Konto, bleiben Wörter und Stimmen ohne Namen und ohne Verbindung zu dir, Meldungen werden gelöscht. Ein Wort mit deinem Namen drucken wir nur mit deiner gesonderten Einwilligung."
   },
   "Home": {
     "heading": "Karte der Dialekte und Sprachen",

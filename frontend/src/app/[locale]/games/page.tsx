@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import GamesScore from "@/components/GamesScore";
 import InfoPage from "@/components/InfoPage";
 import { Link } from "@/i18n/navigation";
+import { COIN_LOCALE } from "@/lib/coin";
 import { pageMetadata } from "@/lib/metadata";
 
 export async function generateMetadata({
@@ -30,6 +31,12 @@ export default async function GamesPage({ params }: PageProps<"/[locale]/games">
         <span className="block text-lg font-semibold">📅 {t("dailyTitle")}</span>
         <span className="block text-sm opacity-80">{t("dailyText")}</span>
       </Link>
+      {locale === COIN_LOCALE && (
+        <Link href="/games/word" className={`${CARD} border-amber-500/40 bg-amber-400/10`}>
+          <span className="block text-lg font-semibold">💡 {t("coinTitle")}</span>
+          <span className="block text-sm opacity-80">{t("coinText")}</span>
+        </Link>
+      )}
       <Link href="/games/voice" className={`${CARD} border-violet-500/30 bg-violet-500/5`}>
         <span className="block text-lg font-semibold">🎧 {t("voiceTitle")}</span>
         <span className="block text-sm opacity-80">{t("voiceText")}</span>

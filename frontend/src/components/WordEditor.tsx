@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { type FormEvent, useEffect, useState } from "react";
 
 import ChangeLog from "@/components/ChangeLog";
+import CoinModeration from "@/components/CoinModeration";
 import QuickReview from "@/components/QuickReview";
 import { API_URL, localized } from "@/lib/api";
 import {
@@ -1001,6 +1002,7 @@ export default function WordEditor() {
       {token && !error && <Feedback token={token} />}
       {token && !error && <Comments token={token} />}
       {token && !error && <Recordings token={token} />}
+      {token && !error && <CoinModeration token={token} />}
       {token && !error && <Missing token={token} />}
       {token && !error && <Experts token={token} />}
       {token && !error && <Changes token={token} />}

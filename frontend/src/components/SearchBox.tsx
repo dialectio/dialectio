@@ -3,7 +3,9 @@
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useId, useRef, useState } from "react";
 
+import { useRouter } from "@/i18n/navigation";
 import { localized, searchWords, type SearchHit } from "@/lib/api";
+import { COIN_LOCALE, type CoinHit, searchCoined } from "@/lib/coin";
 import { recordMissing } from "@/lib/feedback";
 
 const DEBOUNCE_MS = 250;
@@ -14,9 +16,12 @@ const MISSING_AFTER_MS = 2000;
 export default function SearchBox({ onSelect }: { onSelect: (hit: SearchHit) => void }) {
   const t = useTranslations("Search");
   const locale = useLocale();
+  const router = useRouter();
   const listId = useId();
   const [query, setQuery] = useState("");
   const [hits, setHits] = useState<SearchHit[]>([]);
+  // Winners of the game "A word is missing": listed apart, they are not real words
+  const [coined, setCoined] = useState<CoinHit[]>([]);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
   const [error, setError] = useState(false);
@@ -24,7 +29,7 @@ export default function SearchBox({ onSelect }: { onSelect: (hit: SearchHit) => 
   const [resultFor, setResultFor] = useState("");
   const recorded = useRef(new Set<string>());
 
-  const noResults = !error && hits.length === 0 && resultFor !== "" && resultFor === query.trim();
+  const noResults = !error && hits.length === 0 && coined.length === 0 && resultFor !== "" && resultFor === query.trim();
 
   const record = (q: string) => {
     if (recorded.current.has(q)) return;
@@ -43,9 +48,15 @@ export default function SearchBox({ onSelect }: { onSelect: (hit: SearchHit) => 
     if (!q) return;
     const controller = new AbortController();
     const timer = setTimeout(() => {
-      searchWords(q, locale, controller.signal)
-        .then((result) => {
+      Promise.all([
+        searchWords(q, locale, controller.signal),
+        // Without the game's words the search still works
+        locale === COIN_LOCALE ? searchCoined(q).catch(() => []) : [],
+      ])
+        .then(([result, winners]) => {
+          if (controller.signal.aborted) return;
           setHits(result);
+          setCoined(winners);
           setResultFor(q);
           setActive(0);
           setError(false);
@@ -69,6 +80,37 @@ export default function SearchBox({ onSelect }: { onSelect: (hit: SearchHit) => 
     setOpen(false);
   };
 
+  const chooseCoined = (hit: CoinHit) => {
+    router.push(`/games/word/${hit.id}`);
+    setQuery(hit.word);
+    setOpen(false);
+  };
+
+  // The coined word typed in full comes first, else after the real words
+  const coinedFirst = coined[0]?.exact ?? false;
+  const coinedAt = coinedFirst ? 0 : hits.length;
+  const hitsAt = coinedFirst ? coined.length : 0;
+  const total = hits.length + coined.length;
+  const coinedList = coined.map((hit, i) => (
+    <li
+      key={`coined-${hit.id}`}
+      role="option"
+      aria-selected={coinedAt + i === active}
+      onMouseDown={(e) => {
+        e.preventDefault();
+        chooseCoined(hit);
+      }}
+      onMouseEnter={() => setActive(coinedAt + i)}
+      className={`cursor-pointer border-y border-dashed border-violet-300 px-3 py-2 ${
+        coinedAt + i === active ? "bg-violet-100" : "bg-violet-50"
+      }`}
+    >
+      <div className="font-medium">✨ {hit.word}</div>
+      <div className="text-xs text-black/60">{hit.situation}</div>
+      <div className="text-xs text-violet-800">{t("coined")}</div>
+    </li>
+  ));
+
   const showList = open && query.trim().length > 0;
 
   return (
@@ -83,15 +125,20 @@ export default function SearchBox({ onSelect }: { onSelect: (hit: SearchHit) => 
         value={query}
         onChange={(e) => {
           setQuery(e.target.value);
-          if (!e.target.value.trim()) setHits([]);
+          if (!e.target.value.trim()) {
+            setHits([]);
+            setCoined([]);
+          }
           setOpen(true);
         }}
         onFocus={() => setOpen(true)}
         onBlur={() => setOpen(false)}
         onKeyDown={(e) => {
-          if (e.key === "ArrowDown") setActive((i) => Math.min(i + 1, hits.length - 1));
+          if (e.key === "ArrowDown") setActive((i) => Math.min(i + 1, total - 1));
           else if (e.key === "ArrowUp") setActive((i) => Math.max(i - 1, 0));
-          else if (e.key === "Enter" && hits[active]) choose(hits[active]);
+          else if (e.key === "Enter" && coined[active - coinedAt])
+            chooseCoined(coined[active - coinedAt]);
+          else if (e.key === "Enter" && hits[active - hitsAt]) choose(hits[active - hitsAt]);
           else if (e.key === "Enter" && noResults) record(resultFor);
           else if (e.key === "Escape") setOpen(false);
         }}
@@ -105,6 +152,7 @@ export default function SearchBox({ onSelect }: { onSelect: (hit: SearchHit) => 
         >
           {error && <li className="px-3 py-2 text-sm text-red-700">{t("error")}</li>}
           {noResults && <li className="px-3 py-2 text-sm text-black/60">{t("noResults")}</li>}
+          {coinedFirst && coinedList}
           {hits.map((hit, i) => {
             const { concept } = hit;
             const description = localized(locale, concept.description_en, concept.description_uk, concept.descriptions);
@@ -125,14 +173,14 @@ export default function SearchBox({ onSelect }: { onSelect: (hit: SearchHit) => 
               <li
                 key={concept.id}
                 role="option"
-                aria-selected={i === active}
+                aria-selected={hitsAt + i === active}
                 // mousedown fires before the input's blur, which would close the list first
                 onMouseDown={(e) => {
                   e.preventDefault();
                   choose(hit);
                 }}
-                onMouseEnter={() => setActive(i)}
-                className={`cursor-pointer px-3 py-2 ${i === active ? "bg-blue-50" : ""}`}
+                onMouseEnter={() => setActive(hitsAt + i)}
+                className={`cursor-pointer px-3 py-2 ${hitsAt + i === active ? "bg-blue-50" : ""}`}
               >
                 {hit.lookalike ? (
                   <div className="text-sm">
@@ -151,6 +199,7 @@ export default function SearchBox({ onSelect }: { onSelect: (hit: SearchHit) => 
               </li>,
             ];
           })}
+          {!coinedFirst && coinedList}
         </ul>
       )}
     </div>

@@ -1,0 +1,19 @@
+{
+  "salo-vid-horia": {
+    "situation": "Кілограми, які набираєш, бо сумно й заїдаєш горе.",
+    "foreign_words": [
+      {
+        "word": "Kummerspeck",
+        "language": "de",
+        "literal": "сало від горя",
+        "source_url": "https://de.wiktionary.org/wiki/Kummerspeck",
+        "lng": 10.4,
+        "lat": 51.2
+      }
+    ],
+    "examples": [
+      { "word": "горесало", "explanation": "горе + сало" },
+      { "word": "сумопуз", "explanation": "сум + пузо" }
+    ]
+  }
+}
