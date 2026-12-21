@@ -887,6 +887,10 @@
     "copied": "Kopiert!",
     "more": "5 weitere Stimmen",
     "shareTitle": "Dialectio · Stimme des Tages Nr. {number}",
-    "empty": "Heute gibt es keine Stimme. Schau morgen wieder vorbei!"
+    "empty": "Heute gibt es keine Stimme. Schau morgen wieder vorbei!",
+    "ogKicker": "Jeden Tag eine neue Stimme — für alle dieselbe",
+    "ogListen": "zuhören",
+    "ogMark": "auf der Karte markieren",
+    "ogCompare": "vergleichen"
   }
 }
