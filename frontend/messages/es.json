@@ -887,6 +887,10 @@
     "copied": "¡Copiado!",
     "more": "5 voces más",
     "shareTitle": "Dialectio · La voz del día n.º {number}",
-    "empty": "Hoy no hay voz. ¡Vuelve mañana!"
+    "empty": "Hoy no hay voz. ¡Vuelve mañana!",
+    "ogKicker": "Cada día una voz nueva — la misma para todos",
+    "ogListen": "escucha",
+    "ogMark": "márcala en el mapa",
+    "ogCompare": "compara"
   }
 }
