@@ -261,7 +261,9 @@
     "gameText": "Ça se dit ou pas ? Un clic par mot aide la carte.",
     "gamePlay": "Jouer",
     "voiceTitle": "Jeu « D’où vient cette voix ? »",
-    "voiceText": "Écoutez quelqu’un décrire une image et devinez sur la carte d’où il vient."
+    "voiceText": "Écoutez quelqu’un décrire une image et devinez sur la carte d’où il vient.",
+    "dailyTitle": "La voix du jour",
+    "dailyText": "Une nouvelle voix chaque jour, la même pour tous. Devine d’où vient la personne et compare-toi aux autres."
   },
   "Dialects": {
     "title": "Dialectes et langues régionales",
@@ -734,7 +736,9 @@
     "pointsShort": "{points}",
     "leaderboardNote": "Points : pour les marques dans « D’où vient cette voix ? » ; la personne enregistrée reçoit +1 pour chaque marque à moins de 100 km (jusqu'à 50 par enregistrement) et +20 quand l'enregistrement est dans le jeu depuis une semaine ; +1 par bonne réponse dans « Vérifiez les mots » ; +10 pour un mot ajouté et accepté ; +10 par badge. La semaine commence le lundi (heure de Kyiv). Vous pouvez masquer votre nom dans le profil.",
     "leaderboardGuest": "Les points sont réservés aux membres.",
-    "signIn": "Se connecter ou s'inscrire"
+    "signIn": "Se connecter ou s'inscrire",
+    "dailyTitle": "La voix du jour",
+    "dailyText": "Une nouvelle voix chaque jour, la même pour tous. Devine d’où vient la personne et compare-toi aux autres."
   },
   "Voice": {
     "title": "D’où vient cette voix ?",
@@ -865,5 +869,24 @@
     "creditAfterAnswer": "L’auteur est indiqué après la réponse",
     "archiveSource": "L’enregistrement complet et sa description (Wikimedia Commons)",
     "archiveWordsSource": "Tous les enregistrements de cette personne (Lingua Libre, Wikimedia Commons)"
+  },
+  "Daily": {
+    "title": "La voix du jour",
+    "metaDescription": "Une nouvelle voix chaque jour : écoute et marque sur la carte d’où vient la personne. Un seul essai, la même voix pour tous — compare ton résultat.",
+    "intro": "Une nouvelle voix chaque jour, la même pour tous. Écoute, marque sur la carte d’où vient la personne et compare ton résultat avec les autres. Un seul essai.",
+    "number": "n° {number}",
+    "language": "Langue : {language}",
+    "streak": "🔥 {days} jours d’affilée",
+    "mine": "La voix du jour, c’est ton enregistrement ! Reviens plus tard pour voir comment les autres la devinent.",
+    "players": "Ont joué aujourd’hui : {count}",
+    "average": "Distance moyenne : {km} km",
+    "betterThan": "Tu as fait mieux que {percent} % des joueurs",
+    "firstToday": "Tu es parmi les premiers aujourd’hui : pas encore d’autres résultats.",
+    "next": "Prochaine voix dans {hours} h {minutes} min",
+    "share": "Partager le résultat",
+    "copied": "Copié !",
+    "more": "5 voix de plus",
+    "shareTitle": "Dialectio · La voix du jour n° {number}",
+    "empty": "Pas de voix aujourd’hui. Reviens demain !"
   }
 }

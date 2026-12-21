@@ -2,6 +2,7 @@
 
 import uuid
 from collections.abc import Iterator
+from datetime import date
 
 import pytest
 from fastapi.testclient import TestClient
@@ -12,7 +13,7 @@ from app.api.voice import points_for
 from app.config import MEDIA_DIR
 from app.db.session import SessionLocal
 from app.main import app
-from app.models import ScoreEvent, User, VoiceRecording
+from app.models import DailyVoice, ScoreEvent, User, VoiceRecording
 from tests.test_lexicon_api import pytestmark  # noqa: F401  (skip without data)
 
 AUDIO = b"\x1aE\xdf\xa3fake-webm"
@@ -340,3 +341,64 @@ def test_lingua_libre_recordings_are_marked_as_words() -> None:
                     license="CC0")
     credit = credit_of(VoiceRecording(source=source, credit="Speaker"))
     assert credit is not None and credit.words and credit.author == "Speaker"
+
+
+TEST_DAY = date(2001, 1, 1)
+
+
+@pytest.fixture
+def test_day(monkeypatch: pytest.MonkeyPatch) -> Iterator[date]:
+    """The voice of the day on a day of its own, cleared afterwards."""
+    monkeypatch.setattr(voice, "kyiv_today", lambda: TEST_DAY)
+    yield TEST_DAY
+    with SessionLocal() as session:
+        session.execute(delete(DailyVoice).where(DailyVoice.day == TEST_DAY))
+        session.commit()
+
+
+def make_daily(day: date, recording_id: int) -> None:
+    with SessionLocal() as session:
+        session.merge(DailyVoice(day=day, recording_id=recording_id))
+        session.commit()
+
+
+def test_the_voice_of_the_day_is_one_for_all_and_compares_the_players(test_day: date) -> None:
+    speaker = new_member()
+    recording_id = record(speaker, settlement_id=str(settlement(speaker, "Львів")))
+    make_daily(test_day, recording_id)
+
+    first = TestClient(app).get("/api/voice/daily", params={"voter": "daily-guest-1"}).json()
+    assert first["card"]["id"] == recording_id
+    assert first["answer"] is None and first["mark"] is None
+    assert first["number"] == 1 and first["players"] == 0
+
+    near = {"recording_id": recording_id, "voter": "daily-guest-1", "lng": LVIV[0], "lat": LVIV[1]}
+    far = {**near, "voter": "daily-guest-2", "lng": KYIV[0], "lat": KYIV[1]}
+    TestClient(app).post("/api/voice/guesses", json=near)
+    TestClient(app).post("/api/voice/guesses", json=far)
+
+    best = TestClient(app).get("/api/voice/daily", params={"voter": "daily-guest-1"}).json()
+    assert best["answer"]["place_names"]["uk"] == "Львів"
+    assert best["mark"]["points"] == 110
+    assert best["players"] == 2 and best["better_than"] == 100
+    worst = TestClient(app).get("/api/voice/daily", params={"voter": "daily-guest-2"}).json()
+    assert worst["better_than"] == 0
+
+    # The speaker sees their own recording with its answer, without a mark
+    own = speaker.get("/api/voice/daily", params={"voter": "speaker-daily"}).json()
+    assert own["mine"] and own["answer"] is not None and own["mark"] is None
+
+
+def test_a_hidden_voice_of_the_day_gives_way_to_another(test_day: date) -> None:
+    speaker = new_member()
+    recording_id = record(speaker, region="UA-46")
+    make_daily(test_day, recording_id)
+    with SessionLocal() as session:
+        session.get(VoiceRecording, recording_id).status = "hidden"  # type: ignore[union-attr]
+        session.commit()
+
+    picked = TestClient(app).get("/api/voice/daily", params={"voter": "daily-guest-3"}).json()
+    assert picked["card"]["id"] != recording_id
+    # Picked once: every visitor gets the same one that day
+    again = TestClient(app).get("/api/voice/daily", params={"voter": "daily-guest-4"}).json()
+    assert again["card"]["id"] == picked["card"]["id"]

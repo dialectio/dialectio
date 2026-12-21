@@ -26,6 +26,10 @@ export default async function GamesPage({ params }: PageProps<"/[locale]/games">
     <InfoPage title={t("title")}>
       <p>{t("intro")}</p>
       <GamesScore />
+      <Link href="/games/daily" className={`${CARD} border-emerald-500/40 bg-emerald-500/5`}>
+        <span className="block text-lg font-semibold">📅 {t("dailyTitle")}</span>
+        <span className="block text-sm opacity-80">{t("dailyText")}</span>
+      </Link>
       <Link href="/games/voice" className={`${CARD} border-violet-500/30 bg-violet-500/5`}>
         <span className="block text-lg font-semibold">🎧 {t("voiceTitle")}</span>
         <span className="block text-sm opacity-80">{t("voiceText")}</span>

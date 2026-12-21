@@ -261,7 +261,9 @@
     "gameText": "¿Se dice así o no? Un clic por palabra ayuda al mapa.",
     "gamePlay": "Jugar",
     "voiceTitle": "Juego «¿De dónde es esta voz?»",
-    "voiceText": "Escucha cómo alguien describe un dibujo y adivina en el mapa de dónde es."
+    "voiceText": "Escucha cómo alguien describe un dibujo y adivina en el mapa de dónde es.",
+    "dailyTitle": "La voz del día",
+    "dailyText": "Una voz nueva cada día, la misma para todos. Adivina de dónde es y compárate con los demás."
   },
   "Dialects": {
     "title": "Dialectos y lenguas regionales",
@@ -734,7 +736,9 @@
     "pointsShort": "{points}",
     "leaderboardNote": "Puntos: por las marcas en «¿De dónde es esta voz?»; quien habla recibe +1 por cada marca a menos de 100 km (hasta 50 por grabación) y +20 cuando la grabación lleva una semana en el juego; +1 por cada respuesta correcta en «Revisa las palabras»; +10 por una palabra añadida y aceptada; +10 por un logro. La semana empieza el lunes (hora de Kyiv). Puedes ocultar tu nombre en el perfil.",
     "leaderboardGuest": "Los puntos son para los miembros.",
-    "signIn": "Iniciar sesión o registrarse"
+    "signIn": "Iniciar sesión o registrarse",
+    "dailyTitle": "La voz del día",
+    "dailyText": "Una voz nueva cada día, la misma para todos. Adivina de dónde es y compárate con los demás."
   },
   "Voice": {
     "title": "¿De dónde es esta voz?",
@@ -865,5 +869,24 @@
     "creditAfterAnswer": "La autoría se indica después de responder",
     "archiveSource": "La grabación completa con su descripción (Wikimedia Commons)",
     "archiveWordsSource": "Todas las grabaciones de esta persona (Lingua Libre, Wikimedia Commons)"
+  },
+  "Daily": {
+    "title": "La voz del día",
+    "metaDescription": "Una voz nueva cada día: escucha y marca en el mapa de dónde es la persona. Un solo intento, la misma voz para todos: compara tu resultado.",
+    "intro": "Una voz nueva cada día, la misma para todos. Escucha, marca en el mapa de dónde es la persona y compara tu resultado con los demás. Tienes un solo intento.",
+    "number": "n.º {number}",
+    "language": "Idioma: {language}",
+    "streak": "🔥 {days} días seguidos",
+    "mine": "¡La voz de hoy es tu grabación! Vuelve más tarde para ver cómo la adivinan los demás.",
+    "players": "Han jugado hoy: {count}",
+    "average": "Distancia media: {km} km",
+    "betterThan": "Lo hiciste mejor que el {percent} % de los jugadores",
+    "firstToday": "Eres de los primeros hoy: aún no hay otros resultados.",
+    "next": "Próxima voz en {hours} h {minutes} min",
+    "share": "Compartir resultado",
+    "copied": "¡Copiado!",
+    "more": "5 voces más",
+    "shareTitle": "Dialectio · La voz del día n.º {number}",
+    "empty": "Hoy no hay voz. ¡Vuelve mañana!"
   }
 }

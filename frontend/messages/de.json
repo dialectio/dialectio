@@ -261,7 +261,9 @@
     "gameText": "Sagt man so oder nicht? Ein Klick pro Wort hilft der Karte.",
     "gamePlay": "Spielen",
     "voiceTitle": "Spiel „Woher kommt diese Stimme?“",
-    "voiceText": "Hör zu, wie jemand ein Bild beschreibt, und tippe auf der Karte, woher die Person kommt."
+    "voiceText": "Hör zu, wie jemand ein Bild beschreibt, und tippe auf der Karte, woher die Person kommt.",
+    "dailyTitle": "Stimme des Tages",
+    "dailyText": "Jeden Tag eine neue Stimme, für alle dieselbe. Rate, woher die Person kommt, und vergleiche dich mit den anderen."
   },
   "Dialects": {
     "title": "Dialekte und Regionalsprachen",
@@ -734,7 +736,9 @@
     "pointsShort": "{points}",
     "leaderboardNote": "Punkte: für Markierungen in „Woher kommt diese Stimme?“; Sprecher·innen bekommen +1 für jede Markierung näher als 100 km (bis 50 pro Aufnahme) und +20, wenn die Aufnahme eine Woche im Spiel ist; +1 für eine richtige Antwort in „Wörter prüfen“; +10 für ein angenommenes Wort; +10 für ein Abzeichen. Die Woche beginnt am Montag (Kyjiwer Zeit). Deinen Namen kannst du im Profil ausblenden.",
     "leaderboardGuest": "Punkte sammeln Mitglieder.",
-    "signIn": "Anmelden oder registrieren"
+    "signIn": "Anmelden oder registrieren",
+    "dailyTitle": "Stimme des Tages",
+    "dailyText": "Jeden Tag eine neue Stimme, für alle dieselbe. Rate, woher die Person kommt, und vergleiche dich mit den anderen."
   },
   "Voice": {
     "title": "Woher kommt diese Stimme?",
@@ -865,5 +869,24 @@
     "creditAfterAnswer": "Die Urheberin oder der Urheber wird nach der Antwort genannt",
     "archiveSource": "Die ganze Aufnahme mit Beschreibung (Wikimedia Commons)",
     "archiveWordsSource": "Alle Aufnahmen dieser Person (Lingua Libre, Wikimedia Commons)"
+  },
+  "Daily": {
+    "title": "Stimme des Tages",
+    "metaDescription": "Jeden Tag eine neue Stimme: hör zu und markiere auf der Karte, woher die Person kommt. Ein Versuch, dieselbe Stimme für alle — vergleiche dein Ergebnis.",
+    "intro": "Jeden Tag eine neue Stimme, für alle dieselbe. Hör zu, markiere auf der Karte, woher die Person kommt, und vergleiche dein Ergebnis mit den anderen. Du hast einen Versuch.",
+    "number": "Nr. {number}",
+    "language": "Sprache: {language}",
+    "streak": "🔥 {days} Tage in Folge",
+    "mine": "Die heutige Stimme ist deine Aufnahme! Schau später, wie andere sie erraten.",
+    "players": "Heute gespielt: {count}",
+    "average": "Durchschnittliche Entfernung: {km} km",
+    "betterThan": "Du warst besser als {percent} % der Spieler",
+    "firstToday": "Du bist heute unter den Ersten — noch keine anderen Ergebnisse.",
+    "next": "Nächste Stimme in {hours} Std. {minutes} Min.",
+    "share": "Ergebnis teilen",
+    "copied": "Kopiert!",
+    "more": "5 weitere Stimmen",
+    "shareTitle": "Dialectio · Stimme des Tages Nr. {number}",
+    "empty": "Heute gibt es keine Stimme. Schau morgen wieder vorbei!"
   }
 }

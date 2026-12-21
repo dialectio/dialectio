@@ -261,7 +261,9 @@
     "gameText": "Mówi się tak czy nie? Jedno kliknięcie na słowo pomaga mapie.",
     "gamePlay": "Graj",
     "voiceTitle": "Gra „Skąd jest ten głos?”",
-    "voiceText": "Posłuchaj, jak ktoś opisuje obrazek, i zgadnij na mapie, skąd pochodzi."
+    "voiceText": "Posłuchaj, jak ktoś opisuje obrazek, i zgadnij na mapie, skąd pochodzi.",
+    "dailyTitle": "Głos dnia",
+    "dailyText": "Jeden nowy głos dziennie, ten sam dla wszystkich. Zgadnij, skąd pochodzi mówca, i porównaj się z innymi."
   },
   "Dialects": {
     "title": "Gwary i języki regionalne",
@@ -734,7 +736,9 @@
     "pointsShort": "{points}",
     "leaderboardNote": "Punkty: za znaczniki w grze „Skąd jest ten głos?”; mówca dostaje +1 za każdy znacznik bliżej niż 100 km (do 50 za nagranie) i +20, gdy nagranie jest w grze tydzień; +1 za dobrą odpowiedź w „Sprawdź słowa”; +10 za przyjęte dodane słowo; +10 za odznakę. Tydzień zaczyna się w poniedziałek (czas kijowski). Swoje imię możesz ukryć w profilu.",
     "leaderboardGuest": "Punkty zbierają uczestnicy.",
-    "signIn": "Zaloguj się lub zarejestruj"
+    "signIn": "Zaloguj się lub zarejestruj",
+    "dailyTitle": "Głos dnia",
+    "dailyText": "Jeden nowy głos dziennie, ten sam dla wszystkich. Zgadnij, skąd pochodzi mówca, i porównaj się z innymi."
   },
   "Voice": {
     "title": "Skąd jest ten głos?",
@@ -865,5 +869,24 @@
     "creditAfterAnswer": "Autor zostanie podany po odpowiedzi",
     "archiveSource": "Całe nagranie z opisem (Wikimedia Commons)",
     "archiveWordsSource": "Wszystkie nagrania tej osoby (Lingua Libre, Wikimedia Commons)"
+  },
+  "Daily": {
+    "title": "Głos dnia",
+    "metaDescription": "Codziennie nowy głos: posłuchaj i zaznacz na mapie, skąd pochodzi mówca. Jedna próba, ten sam głos dla wszystkich — porównaj wynik.",
+    "intro": "Codziennie nowy głos, ten sam dla wszystkich. Posłuchaj, zaznacz na mapie, skąd pochodzi mówca, i porównaj swój wynik z innymi. Masz jedną próbę.",
+    "number": "nr {number}",
+    "language": "Język: {language}",
+    "streak": "🔥 dni z rzędu: {days}",
+    "mine": "Dzisiejszy głos to Twoje nagranie! Wróć później i zobacz, jak inni je zgadują.",
+    "players": "Zagrało dziś: {count}",
+    "average": "Średnia odległość: {km} km",
+    "betterThan": "Poszło Ci lepiej niż {percent}% graczy",
+    "firstToday": "Jesteś dziś wśród pierwszych — innych wyników jeszcze nie ma.",
+    "next": "Następny głos za {hours} godz. {minutes} min",
+    "share": "Udostępnij wynik",
+    "copied": "Skopiowano!",
+    "more": "Jeszcze 5 głosów",
+    "shareTitle": "Dialectio · Głos dnia nr {number}",
+    "empty": "Dziś nie ma głosu. Zajrzyj jutro!"
   }
 }
