@@ -501,6 +501,12 @@ export default function CoinGame() {
         )}
       </section>
 
+      {round.winners > 0 && (
+        <p>
+          <Link href="/games/word/winners">{t("winnersLink")}</Link>
+        </p>
+      )}
+
       <details className="text-sm">
         <summary className="cursor-pointer opacity-70">{t("rulesTitle")}</summary>
         <ul className="mt-2 list-disc space-y-1 pl-5">

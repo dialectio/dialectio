@@ -69,6 +69,10 @@ def word_id(data: dict, word: str) -> int:
     return next(w["id"] for w in data["words"] if w["word"] == word)
 
 
+def winner_ids(browser: TestClient) -> list[int]:
+    return [w["id"] for w in browser.get("/api/coin/winners").json()]
+
+
 def end_stage(round_id: int) -> None:
     past = datetime.now(UTC) - timedelta(minutes=1)
     with SessionLocal() as session:
@@ -174,6 +178,12 @@ def test_a_round_runs_from_words_to_a_winner_on_the_map(round_id: int) -> None:
     assert abs(winner.lng - 34.55) < 0.2 and abs(winner.lat - 49.59) < 0.2
     assert guest.get(f"/api/coin/words/{best}").json()["winner"]["place"] == "Полтава"
     assert guest.get(f"/api/coin/words/{other}").json()["winner"] is None
+    assert winner_ids(guest)[0] == best and other not in winner_ids(guest)
+    assert guest.get("/api/coin/current").json()["winners"] == len(winner_ids(guest))
+    path = f"/api/editor/coin/words/{best}"
+    assert guest.post(f"{path}/hide", headers=EDITOR).is_success
+    assert best not in winner_ids(guest)
+    assert guest.post(f"{path}/restore", headers=EDITOR).is_success
 
     # The search box finds the winner (in Latin letters too), never the other words
     def found(q: str) -> list[tuple[int, bool]]:

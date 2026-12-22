@@ -3,7 +3,7 @@ import { connection } from "next/server";
 
 import { INFO_PAGES } from "@/components/InfoPage";
 import { routing } from "@/i18n/routing";
-import { COIN_LOCALE } from "@/lib/coin";
+import { COIN_LOCALE, coinWinners } from "@/lib/coin";
 import {
   listConceptLinks,
   listDialects,
@@ -20,11 +20,12 @@ function alternates(path: string) {
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   await connection(); // needs the API: render per request, not at build time
-  const [concepts, dialects, dialectWords, falseFriends] = await Promise.all([
+  const [concepts, dialects, dialectWords, falseFriends, winners] = await Promise.all([
     listConceptLinks(),
     listDialects(),
     listDialectWords(),
     listFalseFriendLanguages(),
+    coinWinners(),
   ]);
   const paths = [
     "",
@@ -46,5 +47,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
   );
   // The game of coined words exists in one language
-  return [...pages, { url: `${SITE_URL}/${COIN_LOCALE}/games/word` }];
+  const game = `${SITE_URL}/${COIN_LOCALE}/games/word`;
+  const coined = winners.length > 0 ? ["/winners", ...winners.map((w) => `/${w.id}`)] : [];
+  return [...pages, ...["", ...coined].map((path) => ({ url: `${game}${path}` }))];
 }
