@@ -55,6 +55,8 @@ export type CoinRound = {
     lng: number;
     lat: number;
   } | null;
+  /** Finished rounds with a winner, for the link to "New words" */
+  winners: number;
 };
 
 export type SharedWord = {
@@ -103,6 +105,14 @@ export async function sharedWord(id: string): Promise<SharedWord | null> {
   if (response.status === 404) return null;
   if (!response.ok) throw new Error(`${response.status}`);
   return response.json() as Promise<SharedWord>;
+}
+
+/** The winners of all rounds, the newest first, on the server. */
+export async function coinWinners(): Promise<SharedWord[]> {
+  const base = process.env.API_INTERNAL_URL || API_URL;
+  const response = await fetch(`${base}/api/coin/winners`, { cache: "no-store" });
+  if (!response.ok) throw new Error(`${response.status}`);
+  return response.json() as Promise<SharedWord[]>;
 }
 
 /** The words in an order of the visitor's own, so that no word is first for everybody. */

@@ -211,9 +211,18 @@ class RoundOut(BaseModel):
     takes_words: bool
     words_until: datetime | None
     winner: Winner | None
+    winners: int  # finished rounds with a winner to look at
 
 
 UKRAINE = (31.4, 49.0)
+
+# Every finished round with its winner, the newest first
+WINNERS = (
+    select(CoinRound, CoinedWord)
+    .join(CoinedWord, CoinedWord.id == CoinRound.winner_id)
+    .where(CoinRound.phase == FINISHED, CoinedWord.status == VISIBLE)
+    .order_by(CoinRound.id.desc())
+)
 
 
 def place_name(word: CoinedWord) -> str | None:
@@ -315,6 +324,7 @@ def round_out(session: Session, round_: CoinRound, user: User | None) -> RoundOu
         takes_words=takes_words(round_),
         words_until=words_until(round_),
         winner=winner,
+        winners=session.scalar(select(func.count()).select_from(WINNERS.subquery())),
     )
 
 
@@ -347,10 +357,7 @@ class SharedWord(BaseModel):
     winner: Winner | None
 
 
-@router.get("/words/{word_id}")
-def get_word(word_id: int, session: SessionDep) -> SharedWord:
-    word = visible_word(session, word_id)
-    round_ = advance(session, session.get(CoinRound, word.round_id))
+def shared_word(session: Session, round_: CoinRound, word: CoinedWord) -> SharedWord:
     author = session.get(User, word.user_id) if word.user_id else None
     return SharedWord(
         id=word.id,
@@ -362,6 +369,19 @@ def get_word(word_id: int, session: SessionDep) -> SharedWord:
         foreign_words=[ForeignWord(**w) for w in round_.foreign_words],
         winner=winner_out(session, round_, word, author.name if author else None),
     )
+
+
+@router.get("/words/{word_id}")
+def get_word(word_id: int, session: SessionDep) -> SharedWord:
+    word = visible_word(session, word_id)
+    round_ = advance(session, session.get(CoinRound, word.round_id))
+    return shared_word(session, round_, word)
+
+
+@router.get("/winners")
+def get_winners(session: SessionDep) -> list[SharedWord]:
+    """The words that won, one a round, for the page "New words"."""
+    return [shared_word(session, round_, word) for round_, word in session.execute(WINNERS)]
 
 
 class CoinHit(BaseModel):
