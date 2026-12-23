@@ -18,7 +18,18 @@ function alternates(path: string) {
   };
 }
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+/** One file per interface language (/sitemaps/sitemap/uk.xml ...), listed in /sitemap.xml
+ * (app/sitemap.xml/route.ts): search engines take at most 50 000 addresses a file. */
+export async function generateSitemaps() {
+  return routing.locales.map((id) => ({ id }));
+}
+
+export default async function sitemap({
+  id,
+}: {
+  id: Promise<string>;
+}): Promise<MetadataRoute.Sitemap> {
+  const locale = await id;
   await connection(); // needs the API: render per request, not at build time
   const [concepts, dialects, dialectWords, falseFriends, winners] = await Promise.all([
     listConceptLinks(),
@@ -40,12 +51,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...falseFriends.map((language) => `/false-friends/${language.code}`),
   ];
 
-  const pages = paths.flatMap((path) =>
-    routing.locales.map((locale) => ({
-      url: `${SITE_URL}/${locale}${path}`,
-      alternates: alternates(path),
-    })),
-  );
+  const pages = paths.map((path) => ({
+    url: `${SITE_URL}/${locale}${path}`,
+    alternates: alternates(path),
+  }));
+  if (locale !== COIN_LOCALE) return pages;
   // The game of coined words exists in one language
   const game = `${SITE_URL}/${COIN_LOCALE}/games/word`;
   const coined = winners.length > 0 ? ["/winners", ...winners.map((w) => `/${w.id}`)] : [];
