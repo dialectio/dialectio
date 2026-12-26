@@ -28,6 +28,11 @@ class ConceptLink(ORMModel):
     glosses: dict[str, str] = {}
 
 
+class ConceptPage(ConceptLink):
+    # Interface languages in which search engines may index the page (app/indexing.py)
+    index_locales: list[str]
+
+
 class FeaturedConcept(BaseModel):
     id: int
     slug: str
@@ -99,3 +104,5 @@ class ConceptDetail(ConceptSummary):
     labels: dict[str, Any]
     # Other word pages to link to: words with dialect variants, then alphabetical neighbours
     related: list[ConceptLink] = []
+    # Interface languages in which search engines may index the page (app/indexing.py)
+    index_locales: list[str] = []

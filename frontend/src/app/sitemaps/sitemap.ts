@@ -11,15 +11,11 @@ import {
   listFalseFriendLanguages,
   SITE_URL,
 } from "@/lib/api";
-
-function alternates(path: string) {
-  return {
-    languages: Object.fromEntries(routing.locales.map((l) => [l, `${SITE_URL}/${l}${path}`])),
-  };
-}
+import { hreflang } from "@/lib/metadata";
 
 /** One file per interface language (/sitemaps/sitemap/uk.xml ...), listed in /sitemap.xml
- * (app/sitemap.xml/route.ts): search engines take at most 50 000 addresses a file. */
+ * (app/sitemap.xml/route.ts): search engines take at most 50 000 addresses a file.
+ * Only pages open to search engines (`index_locales`, the API's app/indexing.py). */
 export async function generateSitemaps() {
   return routing.locales.map((id) => ({ id }));
 }
@@ -38,7 +34,7 @@ export default async function sitemap({
     listFalseFriendLanguages(),
     coinWinners(),
   ]);
-  const paths = [
+  const everywhere = [
     "",
     // The Impressum holds the operator's address: reachable from every page, not from search.
     ...INFO_PAGES.filter((page) => page !== "imprint").map((page) => `/${page}`),
@@ -46,15 +42,23 @@ export default async function sitemap({
     "/games/voice",
     "/games/leaderboard",
     ...dialects.filter((d) => d.kind === "dialect").map((d) => `/dialects/${d.code}`),
-    ...concepts.map((c) => `/word/${c.slug}`),
-    ...dialectWords.map((word) => `/slovo/${encodeURIComponent(word)}`),
     ...falseFriends.map((language) => `/false-friends/${language.code}`),
   ];
 
-  const pages = paths.map((path) => ({
-    url: `${SITE_URL}/${locale}${path}`,
-    alternates: alternates(path),
-  }));
+  const words = [
+    ...concepts.map((c) => ({ path: `/word/${c.slug}`, locales: c.index_locales })),
+    ...dialectWords.map((w) => ({
+      path: `/slovo/${encodeURIComponent(w.word)}`,
+      locales: w.index_locales,
+    })),
+  ];
+
+  const pages = [...everywhere.map((path) => ({ path, locales: routing.locales })), ...words]
+    .filter(({ locales }) => (locales as readonly string[]).includes(locale))
+    .map(({ path, locales }) => ({
+      url: `${SITE_URL}/${locale}${path}`,
+      alternates: { languages: hreflang(path, locales) },
+    }));
   if (locale !== COIN_LOCALE) return pages;
   // The game of coined words exists in one language
   const game = `${SITE_URL}/${COIN_LOCALE}/games/word`;

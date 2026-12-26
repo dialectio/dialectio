@@ -103,6 +103,8 @@ export type ConceptDetail = ConceptSummary & {
   labels: FeatureCollection<Point, LabelProps>;
   /** Other word pages to link to */
   related?: ConceptLink[];
+  /** Interface languages in which search engines may index the page */
+  index_locales: string[];
 };
 
 /** UI locale -> ISO 639-3 code used to break ties between identical spellings. */
@@ -156,9 +158,12 @@ export function getConceptBySlug(slug: string) {
   );
 }
 
+/** A page and the interface languages in which search engines may index it. */
+type Indexed = { index_locales: string[] };
+
 /** Server-side: every concept that has a page. */
 export async function listConceptLinks() {
-  return (await getServerJson<ConceptLink[]>("/api/concepts")) ?? [];
+  return (await getServerJson<(ConceptLink & Indexed)[]>("/api/concepts")) ?? [];
 }
 
 /** First letter in upper case: "гуцульський говір" -> "Гуцульський говір" (for headings). */
@@ -334,6 +339,8 @@ export type DialectWordMeaning = {
 
 export type DialectWordDetail = {
   word: string;
+  /** Interface languages in which search engines may index the page */
+  index_locales: string[];
   meanings: DialectWordMeaning[];
   regions: DialectDetail["regions"];
   bounds: number[] | null;
@@ -358,7 +365,7 @@ export function isUkrainianDialectWord(meaning: DialectWordMeaning): boolean {
 
 /** Server-side: every dialect word that has a page. */
 export async function listDialectWords() {
-  return (await getServerJson<string[]>("/api/dialect-words")) ?? [];
+  return (await getServerJson<({ word: string } & Indexed)[]>("/api/dialect-words")) ?? [];
 }
 
 /** Server-side: a dialect word page, or null when the word is unknown. */

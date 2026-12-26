@@ -11,6 +11,7 @@ from app.api.schemas import (
     AudioOut,
     ConceptDetail,
     ConceptLink,
+    ConceptPage,
     ConceptSummary,
     FeaturedConcept,
     FormOut,
@@ -19,6 +20,7 @@ from app.api.schemas import (
 )
 from app.api.votes import Tally, comment_counts, tallies
 from app.db.session import get_session
+from app.indexing import concept_locales
 from app.models import PENDING, PUBLIC_STATUSES, Concept, Form, Region, Variety
 
 router = APIRouter(prefix="/api", tags=["lexicon"])
@@ -144,13 +146,39 @@ def search(
     return hits
 
 
+# What app/indexing.py needs to know about each concept
+COVERAGE = text("""
+    SELECT f.concept_id,
+           count(DISTINCT v.id) FILTER (WHERE v.kind = 'language') AS languages,
+           coalesce(
+               array_agg(DISTINCT split_part(v.code, '-', 1)) FILTER (WHERE v.kind = 'dialect'),
+               '{}'
+           ) AS dialect_languages
+    FROM form f JOIN variety v ON v.id = f.variety_id
+    WHERE f.status IN ('approved', 'pending')
+    GROUP BY f.concept_id
+""")
+
+
 @router.get("/concepts")
-def list_concepts(session: SessionDep) -> list[ConceptLink]:
+def list_concepts(session: SessionDep) -> list[ConceptPage]:
     """All concepts that have a page (used for the sitemap)."""
     concepts = session.scalars(
         select(Concept).where(Concept.slug.is_not(None)).order_by(Concept.slug)
     )
-    return [ConceptLink.model_validate(c) for c in concepts]
+    coverage = {
+        row.concept_id: (row.languages, row.dialect_languages) for row in session.execute(COVERAGE)
+    }
+    return [
+        ConceptPage(
+            slug=c.slug,
+            gloss_en=c.gloss_en,
+            gloss_uk=c.gloss_uk,
+            glosses=c.glosses,
+            index_locales=concept_locales(c, *coverage.get(c.id, (0, []))),
+        )
+        for c in concepts
+    ]
 
 
 # Concepts whose dialect words differ the most in one language: the home page's word of the
@@ -289,6 +317,11 @@ def build_detail(session: Session, concept: Concept) -> ConceptDetail:
         languages=sort_languages(list(languages.values())),
         labels=labels,
         related=related_concepts(session, concept),
+        index_locales=concept_locales(
+            concept,
+            sum(lang.kind == "language" for lang in languages.values()),
+            {lang.code.split("-")[0] for lang in languages.values() if lang.kind == "dialect"},
+        ),
     )
 
 

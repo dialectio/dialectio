@@ -14,6 +14,7 @@ from app.api.dialects import DialectRegion
 from app.api.lexicon import UNVERIFIED_SOURCES, SessionDep
 from app.api.schemas import AudioOut
 from app.api.votes import Tally, comment_counts, tallies
+from app.indexing import dialect_word_locales
 
 router = APIRouter(prefix="/api/dialect-words", tags=["dialect words"])
 
@@ -55,8 +56,13 @@ class Meaning(BaseModel):
     others: list[OtherWord]
 
 
-class DialectWordDetail(BaseModel):
+class DialectWordPage(BaseModel):
     word: str
+    # Interface languages in which search engines may index the page (app/indexing.py)
+    index_locales: list[str]
+
+
+class DialectWordDetail(DialectWordPage):
     meanings: list[Meaning]
     regions: list[DialectRegion]
     bounds: list[float] | None
@@ -77,9 +83,11 @@ DIALECT_FORMS = """
 """
 
 LIST = text(f"""
-    SELECT DISTINCT d.word FROM ({DIALECT_FORMS}) d
+    SELECT d.word, array_agg(DISTINCT split_part(d.code, '-', 1)) AS languages
+    FROM ({DIALECT_FORMS}) d
     JOIN concept c ON c.id = d.concept_id AND c.slug IS NOT NULL
     WHERE d.standard IS NULL OR lower(d.standard) <> d.word
+    GROUP BY d.word
     ORDER BY d.word
 """)
 
@@ -124,9 +132,12 @@ BOUNDS = text("""
 
 
 @router.get("")
-def list_dialect_words(session: SessionDep) -> list[str]:
+def list_dialect_words(session: SessionDep) -> list[DialectWordPage]:
     """Every dialect word that has a page (for the sitemap)."""
-    return list(session.scalars(LIST))
+    return [
+        DialectWordPage(word=row.word, index_locales=dialect_word_locales(row.languages))
+        for row in session.execute(LIST)
+    ]
 
 
 @router.get("/{word}")
@@ -205,6 +216,7 @@ def dialect_word(session: SessionDep, word: str) -> DialectWordDetail:
     return DialectWordDetail(
         # Keep the spelling's own capitalisation when all forms agree (names, etc.)
         word=rows[0]["spelling"] if len({r["spelling"] for r in rows}) == 1 else word,
+        index_locales=dialect_word_locales({row["code"].split("-")[0] for row in rows}),
         meanings=meanings,
         regions=[
             DialectRegion(**r)
