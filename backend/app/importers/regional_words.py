@@ -50,6 +50,13 @@ def load_file(path: Path, language: str, source_info: tuple[str, str, str]) -> N
     strong = source_info[0] != WIKTIONARY_REGIONAL_SOURCE
     with SessionLocal() as session:
         source = upsert_source(session, *source_info)
+        if not words:
+            # Only main words (ukr): the areas' drafts come from `suggestions` under the same
+            # source and must stay
+            fixed = set_main_words(session, language, main_words, source)
+            session.commit()
+            print(f"{path.name}: {fixed} main words set.")
+            return
         areas = {
             v.code: v
             for v in session.scalars(select(Variety).where(Variety.code.like(f"{language}-%")))

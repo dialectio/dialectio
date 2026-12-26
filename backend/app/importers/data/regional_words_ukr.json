@@ -1,0 +1,13 @@
+{
+ "_comment": "Only main words: the dialect drafts of Ukrainian come from the `suggestions` importer.",
+ "_main": {
+  "be": "бути",
+  "bubble": "бульбашка",
+  "hello": "здрастуйте",
+  "mud": "болото",
+  "poverty": "бідність",
+  "region": "регіон",
+  "strawberry": "полуниця",
+  "swim": "плавати"
+ }
+}
