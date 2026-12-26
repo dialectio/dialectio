@@ -184,8 +184,9 @@ def test_regional_languages_have_pages_like_dialects() -> None:
 
 
 def test_dialect_word_page() -> None:
-    words = client.get("/api/dialect-words").json()
-    assert "бараболя" in words
+    words = {w["word"]: w["index_locales"] for w in client.get("/api/dialect-words").json()}
+    assert words["бараболя"] == ["uk"]  # indexed only on pages in its own language
+    assert words["schrippe"] == ["de"]
     assert "картопля" not in words  # standard Ukrainian words have no dialect-word page
 
     page = client.get("/api/dialect-words/Бараболя").json()  # case-insensitive
@@ -196,6 +197,31 @@ def test_dialect_word_page() -> None:
     assert all(isinstance(d["form_id"], int) and "votes_yes" in d for d in meaning["dialects"])
     assert page["regions"] and page["bounds"]
     assert client.get("/api/dialect-words/немаєтакогослова").status_code == 404
+
+
+def test_pages_open_to_search_engines() -> None:
+    pages = {c["slug"]: c["index_locales"] for c in client.get("/api/concepts").json()}
+    assert "uk" in pages["potato"]  # has Ukrainian dialect words
+    assert [] in pages.values()  # few languages, no regional words
+    for slug in ("potato", "water", "bark-q184453"):
+        detail = client.get(f"/api/concepts/by-slug/{slug}").json()
+        assert detail["index_locales"] == pages[slug]
+
+
+def test_index_rules() -> None:
+    from app.indexing import concept_locales, dialect_word_locales
+    from app.models import Concept
+
+    concept = Concept(
+        description_en="a tree",
+        descriptions={"de": "ein Baum", "fr": "un arbre"},
+        description_origins={"fr": "machine"},
+    )
+    assert concept_locales(concept, 60, []) == ["en", "de"]
+    assert concept_locales(concept, 59, []) == []
+    assert concept_locales(concept, 5, ["ukr", "ita"]) == ["uk"]
+    assert dialect_word_locales({"deu", "ukr"}) == ["uk", "de"]
+    assert dialect_word_locales({"ita"}) == ["en"]
 
 
 def test_dialect_word_audio_is_not_repeated() -> None:

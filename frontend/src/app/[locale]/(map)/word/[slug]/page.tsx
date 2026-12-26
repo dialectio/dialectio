@@ -5,8 +5,8 @@ import { cache } from "react";
 
 import JsonLd from "@/components/JsonLd";
 import WordView from "@/components/WordView";
-import { routing } from "@/i18n/routing";
-import { type ConceptDetail, getConceptBySlug, inLocale, localized, SITE_URL } from "@/lib/api";
+import { type ConceptDetail, getConceptBySlug, inLocale, localized } from "@/lib/api";
+import { indexing } from "@/lib/metadata";
 import { conceptData } from "@/lib/structuredData";
 
 // Languages quoted first in the page description (most searched), then the rest.
@@ -44,10 +44,6 @@ function titleWord(concept: ConceptDetail, locale: string): string {
   return `${word} (${hint})`;
 }
 
-function pageUrl(locale: string, slug: string) {
-  return `${SITE_URL}/${locale}/word/${slug}`;
-}
-
 export async function generateMetadata({
   params,
 }: PageProps<"/[locale]/word/[slug]">): Promise<Metadata> {
@@ -64,13 +60,7 @@ export async function generateMetadata({
       examples: examples(concept, locale),
       count: concept.languages.filter((l) => l.kind === "language").length,
     }),
-    alternates: {
-      canonical: pageUrl(locale, slug),
-      languages: {
-        ...Object.fromEntries(routing.locales.map((l) => [l, pageUrl(l, slug)])),
-        "x-default": pageUrl(routing.defaultLocale, slug),
-      },
-    },
+    ...indexing(locale, `/word/${slug}`, concept.index_locales),
   };
 }
 

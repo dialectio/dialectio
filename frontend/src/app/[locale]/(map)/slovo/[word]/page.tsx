@@ -36,6 +36,7 @@ export async function generateMetadata({
       meaning: meanings,
       dialects,
     }),
+    entry.index_locales,
   );
 }
 
